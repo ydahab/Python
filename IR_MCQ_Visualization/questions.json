@@ -1,0 +1,2202 @@
+[
+ {
+  "key": "Q0",
+  "level": "Understand",
+  "text": "What is the core claim of the lecture about the relationship between the interface and the search system?",
+  "c": "The interface is part of the system itself, not a layer on top of it",
+  "w": [
+   "The interface is a cosmetic layer added after the ranking algorithm is finished",
+   "The interface matters only for mobile devices and voice assistants",
+   "The interface can be designed separately because users judge only ranking quality"
+  ],
+  "exp": "Slide 3: “The interface is the system — not a layer on top of it.” Everything the searcher experiences passes through the interface.",
+  "slide": 3,
+  "ans": 0,
+  "opts": [
+   "The interface is part of the system itself, not a layer on top of it",
+   "The interface is a cosmetic layer added after the ranking algorithm is finished",
+   "The interface matters only for mobile devices and voice assistants",
+   "The interface can be designed separately because users judge only ranking quality"
+  ],
+  "n": 1,
+  "letter": "A"
+ },
+ {
+  "key": "Q73",
+  "level": "Evaluate",
+  "text": "A vendor says that a large gain in mean average precision guarantees that users will finish tasks faster. Judge this claim.",
+  "c": "Not supported: large differences in MAP did not make users finish simple search tasks faster",
+  "w": [
+   "Supported: a large MAP gain always makes users finish tasks quickly",
+   "Supported: MAP differences directly measure how fast users complete tasks",
+   "Not supported: large MAP gains always make users complete tasks more slowly"
+  ],
+  "exp": "Slide 3: large differences in mean average precision did not make users finish simple tasks faster (Turpin & Scholer, 2006; Hersh et al., 2000).",
+  "slide": 3,
+  "ans": 0,
+  "opts": [
+   "Not supported: large differences in MAP did not make users finish simple search tasks faster",
+   "Supported: a large MAP gain always makes users finish tasks quickly",
+   "Supported: MAP differences directly measure how fast users complete tasks",
+   "Not supported: large MAP gains always make users complete tasks more slowly"
+  ],
+  "n": 2,
+  "letter": "A"
+ },
+ {
+  "key": "Q1",
+  "level": "Understand",
+  "text": "Which description matches the query-response view of search?",
+  "c": "Query in, ranked list out, with the query arriving fully formed",
+  "w": [
+   "Search inside a larger goal, with a vague need that changes as users read",
+   "Search judged by the outcome of the larger task over several sessions",
+   "Search that needs overview, history, comparison and saving tools"
+  ],
+  "exp": "Slide 4: the query-response view is “query in, ranked list out”, the query arrives fully formed, it optimizes the first page and is evaluated offline, Cranfield-style.",
+  "slide": 4,
+  "ans": 0,
+  "opts": [
+   "Query in, ranked list out, with the query arriving fully formed",
+   "Search inside a larger goal, with a vague need that changes as users read",
+   "Search judged by the outcome of the larger task over several sessions",
+   "Search that needs overview, history, comparison and saving tools"
+  ],
+  "n": 3,
+  "letter": "A"
+ },
+ {
+  "key": "Q2",
+  "level": "Understand",
+  "text": "According to the information-seeking view, how is the success of a search judged?",
+  "c": "By the outcome of the larger task the user is performing",
+  "w": [
+   "By the precision of the first page of results",
+   "By how quickly the query was typed",
+   "By how many results the system returns"
+  ],
+  "exp": "Slide 4: in the information-seeking view the search sits inside a larger goal and success is the outcome of that larger task.",
+  "slide": 4,
+  "ans": 1,
+  "opts": [
+   "By the precision of the first page of results",
+   "By the outcome of the larger task the user is performing",
+   "By how quickly the query was typed",
+   "By how many results the system returns"
+  ],
+  "n": 4,
+  "letter": "B"
+ },
+ {
+  "key": "Q48",
+  "level": "Analyze",
+  "text": "Which pairing correctly separates the two views of search?",
+  "c": "Query-response: evaluated offline, Cranfield-style; information-seeking: evaluated with users over sessions",
+  "w": [
+   "Query-response: needs overview, history and saving; information-seeking: optimizes the first page",
+   "Query-response: the need changes as users read; information-seeking: the query arrives fully formed",
+   "Query-response: success is the outcome of a larger task; information-seeking: success is the first page"
+  ],
+  "exp": "Slide 4 lists the properties of each view side by side.",
+  "slide": 4,
+  "ans": 2,
+  "opts": [
+   "Query-response: needs overview, history and saving; information-seeking: optimizes the first page",
+   "Query-response: the need changes as users read; information-seeking: the query arrives fully formed",
+   "Query-response: evaluated offline, Cranfield-style; information-seeking: evaluated with users over sessions",
+   "Query-response: success is the outcome of a larger task; information-seeking: success is the first page"
+  ],
+  "n": 5,
+  "letter": "C"
+ },
+ {
+  "key": "Q74",
+  "level": "Evaluate",
+  "text": "A team evaluates an exploratory interface only with Cranfield-style offline tests. How adequate is this?",
+  "c": "Inadequate: the information-seeking view is evaluated with users over sessions",
+  "w": [
+   "Adequate: offline tests are designed for exploratory tasks with changing needs",
+   "Adequate: offline tests capture a vague need that changes as users read",
+   "Inadequate: only quick lookups can ever be evaluated with any method at all"
+  ],
+  "exp": "Slide 4: the query-response view is evaluated offline, Cranfield-style; the information-seeking view is evaluated with users, over sessions.",
+  "slide": 4,
+  "ans": 1,
+  "opts": [
+   "Adequate: offline tests are designed for exploratory tasks with changing needs",
+   "Inadequate: the information-seeking view is evaluated with users over sessions",
+   "Adequate: offline tests capture a vague need that changes as users read",
+   "Inadequate: only quick lookups can ever be evaluated with any method at all"
+  ],
+  "n": 6,
+  "letter": "B"
+ },
+ {
+  "key": "Q3",
+  "level": "Understand",
+  "text": "What is the first historical trend described in the “sixty years of search interfaces” slide?",
+  "c": "Query formulation moved from trained intermediaries to end users; interfaces compensated with ranking, spelling correction and suggestions",
+  "w": [
+   "The page moved from a homogeneous list to a composed page, then to a synthesized answer",
+   "Voice assistants replaced the single search box with one single spoken answer for the user",
+   "Command-line Boolean systems were replaced by CD-ROM databases that gave ranked results"
+  ],
+  "exp": "Slide 5, Trend 1. Trend 2 is the move from a list to a composed page and then to a synthesized answer.",
+  "slide": 5,
+  "ans": 3,
+  "opts": [
+   "The page moved from a homogeneous list to a composed page, then to a synthesized answer",
+   "Voice assistants replaced the single search box with one single spoken answer for the user",
+   "Command-line Boolean systems were replaced by CD-ROM databases that gave ranked results",
+   "Query formulation moved from trained intermediaries to end users; interfaces compensated with ranking, spelling correction and suggestions"
+  ],
+  "n": 7,
+  "letter": "D"
+ },
+ {
+  "key": "Q4",
+  "level": "Understand",
+  "text": "What does the second historical trend say about moving from a list to a synthesized answer?",
+  "c": "Lookups become faster, but less evidence is visible",
+  "w": [
+   "Lookups become slower, but more evidence is visible",
+   "Lookups and visible evidence both increase",
+   "Lookups are unchanged, but trained intermediaries return"
+  ],
+  "exp": "Slide 5, Trend 2: the page moved from a homogeneous list to a composed page, and now to a synthesized answer: faster lookups, but less visible evidence.",
+  "slide": 5,
+  "ans": 2,
+  "opts": [
+   "Lookups become slower, but more evidence is visible",
+   "Lookups and visible evidence both increase",
+   "Lookups become faster, but less evidence is visible",
+   "Lookups are unchanged, but trained intermediaries return"
+  ],
+  "n": 8,
+  "letter": "C"
+ },
+ {
+  "key": "Q49",
+  "level": "Analyze",
+  "text": "Which historical shift does the slide describe as trading faster lookups for less visible evidence?",
+  "c": "The move from a composed page to a synthesized answer",
+  "w": [
+   "The move from command-line Boolean to forms and first visuals",
+   "The move from CD-ROM databases to AltaVista and Google",
+   "The move from trained intermediaries to end users"
+  ],
+  "exp": "Slide 5, Trend 2. Trend 1 is the move of query formulation from intermediaries to end users.",
+  "slide": 5,
+  "ans": 0,
+  "opts": [
+   "The move from a composed page to a synthesized answer",
+   "The move from command-line Boolean to forms and first visuals",
+   "The move from CD-ROM databases to AltaVista and Google",
+   "The move from trained intermediaries to end users"
+  ],
+  "n": 9,
+  "letter": "A"
+ },
+ {
+  "key": "Q75",
+  "level": "Evaluate",
+  "text": "A designer argues that replacing the list with a synthesized answer is purely an improvement. Which judgment is best supported?",
+  "c": "Incomplete: answers speed up lookups, but they also make evidence less visible",
+  "w": [
+   "Correct: synthesized answers show more of the evidence than a list of results does",
+   "Correct: lookups become slower, but the answers become safer for every kind of user",
+   "Irrelevant: the trend away from the list has no effect on the design of the interface"
+  ],
+  "exp": "Slide 5, Trend 2: faster lookups, but less visible evidence; slide 13 adds that sources and alternative views can disappear.",
+  "slide": 5,
+  "ans": 0,
+  "opts": [
+   "Incomplete: answers speed up lookups, but they also make evidence less visible",
+   "Correct: synthesized answers show more of the evidence than a list of results does",
+   "Correct: lookups become slower, but the answers become safer for every kind of user",
+   "Irrelevant: the trend away from the list has no effect on the design of the interface"
+  ],
+  "n": 10,
+  "letter": "A"
+ },
+ {
+  "key": "Q5",
+  "level": "Understand",
+  "text": "In MedQuery’s list of requirements, what does “Evidence at a glance” mean?",
+  "c": "Quality and recency of the evidence are made visible",
+  "w": [
+   "Each result explains why it is ranked in its position",
+   "Results are filtered by study type, publication date and journal",
+   "Users can answer drug-interaction questions in one click"
+  ],
+  "exp": "Slide 6: “Evidence at a glance — quality and recency made visible”; “Faceted filtering” covers study type, date and journal; “Explainable ranking” asks why a result is ranked there.",
+  "slide": 6,
+  "ans": 0,
+  "opts": [
+   "Quality and recency of the evidence are made visible",
+   "Each result explains why it is ranked in its position",
+   "Results are filtered by study type, publication date and journal",
+   "Users can answer drug-interaction questions in one click"
+  ],
+  "n": 11,
+  "letter": "A"
+ },
+ {
+  "key": "Q24",
+  "level": "Apply",
+  "text": "A MedQuery physician asks, “Does drug A interact with drug B?” Which design priority best fits this task?",
+  "c": "Speed, precision at rank one and a direct answer",
+  "w": [
+   "Overview, recall and serendipity across sessions",
+   "A visible history of reformulated queries",
+   "A map of the whole collection"
+  ],
+  "exp": "Slides 6 and 12: this is quick lookup, which rewards speed, precision at rank one and direct answers.",
+  "slide": 6,
+  "ans": 0,
+  "opts": [
+   "Speed, precision at rank one and a direct answer",
+   "Overview, recall and serendipity across sessions",
+   "A visible history of reformulated queries",
+   "A map of the whole collection"
+  ],
+  "n": 12,
+  "letter": "A"
+ },
+ {
+  "key": "Q6",
+  "level": "Understand",
+  "text": "What is the core claim of Belkin’s ASK model, and what interface implication does the slide give?",
+  "c": "Users cannot fully state what they lack, so the interface should help them articulate it with suggestions and examples",
+  "w": [
+   "Exploration brings doubt and anxiety, so the interface should provide overviews while users explore",
+   "Queries evolve and value accumulates, so the interface should keep a visible history of the search",
+   "Users follow scent and build representations, so the interface should give honest cues to follow"
+  ],
+  "exp": "Slide 8: ASK — users cannot fully state what they lack → help articulate: suggestions, examples, feedback.",
+  "slide": 8,
+  "ans": 2,
+  "opts": [
+   "Exploration brings doubt and anxiety, so the interface should provide overviews while users explore",
+   "Queries evolve and value accumulates, so the interface should keep a visible history of the search",
+   "Users cannot fully state what they lack, so the interface should help them articulate it with suggestions and examples",
+   "Users follow scent and build representations, so the interface should give honest cues to follow"
+  ],
+  "n": 13,
+  "letter": "C"
+ },
+ {
+  "key": "Q26",
+  "level": "Apply",
+  "text": "MedQuery adds citation links, source facets, alerts and export. Which model’s behaviours do these features support?",
+  "c": "Ellis: chaining, differentiating and monitoring",
+  "w": [
+   "Belkin: articulating a vague need",
+   "Bates: keeping a visible history",
+   "Kuhlthau: the emotional low point of exploration"
+  ],
+  "exp": "Slide 8: Ellis (chaining, differentiating, monitoring) → citation links, source facets, alerts, export.",
+  "slide": 8,
+  "ans": 1,
+  "opts": [
+   "Belkin: articulating a vague need",
+   "Ellis: chaining, differentiating and monitoring",
+   "Bates: keeping a visible history",
+   "Kuhlthau: the emotional low point of exploration"
+  ],
+  "n": 14,
+  "letter": "B"
+ },
+ {
+  "key": "Q27",
+  "level": "Apply",
+  "text": "A designer wants to reflect Bates’s berrypicking claim that queries evolve and value accumulates. Which feature follows from the slide?",
+  "c": "Visible search history and persistent collections",
+  "w": [
+   "A single large search box with no history",
+   "Only the top ten results of the latest query",
+   "Warning messages about the user’s anxiety"
+  ],
+  "exp": "Slide 8: Berrypicking — queries evolve; value accumulates → visible history; persistent collections.",
+  "slide": 8,
+  "ans": 2,
+  "opts": [
+   "A single large search box with no history",
+   "Only the top ten results of the latest query",
+   "Visible search history and persistent collections",
+   "Warning messages about the user’s anxiety"
+  ],
+  "n": 15,
+  "letter": "C"
+ },
+ {
+  "key": "Q50",
+  "level": "Analyze",
+  "text": "A clinician has only ten minutes before an appointment, and the work role constrains the search. Which model of information behaviour best explains this?",
+  "c": "Wilson’s contextual model, where search sits inside work and its limits",
+  "w": [
+   "Belkin’s ASK model, where users cannot fully state what they lack in a query",
+   "Ellis’s behavioural model, with its chaining, differentiating and monitoring",
+   "Kuhlthau’s model, with its stages of exploration, doubt and later collection"
+  ],
+  "exp": "Slide 8: Contextual — Wilson: search sits inside work and its limits → design for time pressure, roles and barriers.",
+  "slide": 8,
+  "ans": 3,
+  "opts": [
+   "Belkin’s ASK model, where users cannot fully state what they lack in a query",
+   "Ellis’s behavioural model, with its chaining, differentiating and monitoring",
+   "Kuhlthau’s model, with its stages of exploration, doubt and later collection",
+   "Wilson’s contextual model, where search sits inside work and its limits"
+  ],
+  "n": 16,
+  "letter": "D"
+ },
+ {
+  "key": "Q51",
+  "level": "Analyze",
+  "text": "Which pair of models and design responses is matched correctly?",
+  "c": "Belkin: suggestions, examples and feedback; Bates: visible history, persistent collections",
+  "w": [
+   "Belkin: visible history and collections; Bates: suggestions, examples and feedback",
+   "Kuhlthau: alerts and export of results; Ellis: overviews while the user is exploring",
+   "Pirolli & Card: time pressure and roles; Wilson: honest scent cues and evidence workspaces"
+  ],
+  "exp": "Slide 8 gives the interface implication of each model.",
+  "slide": 8,
+  "ans": 3,
+  "opts": [
+   "Belkin: visible history and collections; Bates: suggestions, examples and feedback",
+   "Kuhlthau: alerts and export of results; Ellis: overviews while the user is exploring",
+   "Pirolli & Card: time pressure and roles; Wilson: honest scent cues and evidence workspaces",
+   "Belkin: suggestions, examples and feedback; Bates: visible history, persistent collections"
+  ],
+  "n": 17,
+  "letter": "D"
+ },
+ {
+  "key": "Q76",
+  "level": "Evaluate",
+  "text": "A team proposes only a plain ranked list because queries fully describe user needs. Judge this proposal using the models of information behaviour.",
+  "c": "Weak: ASK says users cannot fully state what they lack, so the interface should help",
+  "w": [
+   "Strong: the ASK model says that a query is a complete statement of the information need",
+   "Strong: Bates says that queries never change as the user reads and learns more things",
+   "Weak: because users never need any help with suggestions, examples or other feedback"
+  ],
+  "exp": "Slide 8: ASK — users cannot fully state what they lack → help articulate with suggestions, examples and feedback; slide 4 says the need is vague and changes.",
+  "slide": 8,
+  "ans": 3,
+  "opts": [
+   "Strong: the ASK model says that a query is a complete statement of the information need",
+   "Strong: Bates says that queries never change as the user reads and learns more things",
+   "Weak: because users never need any help with suggestions, examples or other feedback",
+   "Weak: ASK says users cannot fully state what they lack, so the interface should help"
+  ],
+  "n": 18,
+  "letter": "D"
+ },
+ {
+  "key": "Q7",
+  "level": "Understand",
+  "text": "At which stage of Kuhlthau’s Information Search Process does confidence reach its lowest point?",
+  "c": "Exploration",
+  "w": [
+   "Initiation",
+   "Collection",
+   "Presentation"
+  ],
+  "exp": "Slide 9: exploration is the emotional low point of a search, marked by confusion, frustration and doubt.",
+  "slide": 9,
+  "ans": 2,
+  "opts": [
+   "Initiation",
+   "Collection",
+   "Exploration",
+   "Presentation"
+  ],
+  "n": 19,
+  "letter": "C"
+ },
+ {
+  "key": "Q28",
+  "level": "Apply",
+  "text": "Where in Kuhlthau’s process should MedQuery add facets, clusters and overviews, and where should it add saving, annotating and exporting?",
+  "c": "Structure during exploration; saving tools for the collection stage",
+  "w": [
+   "Saving tools during exploration; structure for the presentation stage",
+   "Structure during initiation; saving tools during selection",
+   "Both only at the presentation stage"
+  ],
+  "exp": "Slide 9: show structure while users explore; support collecting later with saving, annotating and exporting.",
+  "slide": 9,
+  "ans": 3,
+  "opts": [
+   "Saving tools during exploration; structure for the presentation stage",
+   "Structure during initiation; saving tools during selection",
+   "Both only at the presentation stage",
+   "Structure during exploration; saving tools for the collection stage"
+  ],
+  "n": 20,
+  "letter": "D"
+ },
+ {
+  "key": "Q52",
+  "level": "Analyze",
+  "text": "Why do facets, clusters and overviews help most during the exploration stage?",
+  "c": "Confusion is highest there; structure turns conflicting material into a map, not noise",
+  "w": [
+   "Confidence is highest there, so users can already handle a complex structure of results",
+   "Users are ready to save and export results at that stage, so the saving tools help most",
+   "Users already know exactly what they need at that stage, so a list of results is enough"
+  ],
+  "exp": "Slide 9: show structure while users explore; facets, clusters and overviews make conflicting material look like a map, not noise.",
+  "slide": 9,
+  "ans": 3,
+  "opts": [
+   "Confidence is highest there, so users can already handle a complex structure of results",
+   "Users are ready to save and export results at that stage, so the saving tools help most",
+   "Users already know exactly what they need at that stage, so a list of results is enough",
+   "Confusion is highest there; structure turns conflicting material into a map, not noise"
+  ],
+  "n": 21,
+  "letter": "D"
+ },
+ {
+  "key": "Q77",
+  "level": "Evaluate",
+  "text": "A team shows nothing but a flat list during exploration and adds structure only at the end. Evaluate this plan using Kuhlthau’s curve.",
+  "c": "Poor: confidence is lowest in exploration, when structure helps most",
+  "w": [
+   "Good: exploration is the stage at which users feel the most confident about the topic",
+   "Good: structure is needed only when the findings are shown in the presentation stage",
+   "Poor: because confidence is at its highest during exploration, so nothing is needed then"
+  ],
+  "exp": "Slide 9: exploration is the emotional low point; show structure then, and support collecting later.",
+  "slide": 9,
+  "ans": 1,
+  "opts": [
+   "Good: exploration is the stage at which users feel the most confident about the topic",
+   "Poor: confidence is lowest in exploration, when structure helps most",
+   "Good: structure is needed only when the findings are shown in the presentation stage",
+   "Poor: because confidence is at its highest during exploration, so nothing is needed then"
+  ],
+  "n": 22,
+  "letter": "B"
+ },
+ {
+  "key": "Q8",
+  "level": "Understand",
+  "text": "What is “information scent”?",
+  "c": "Titles, snippets and labels that signal where value lies",
+  "w": [
+   "The number of documents that a patch contains",
+   "The amount of effort a user is willing to spend on a task",
+   "The set of sources placed in the shoebox"
+  ],
+  "exp": "Slide 10: information scent is made of titles, snippets and labels that signal where value lies; weak scent wastes clicks and misleading scent creates false trails.",
+  "slide": 10,
+  "ans": 0,
+  "opts": [
+   "Titles, snippets and labels that signal where value lies",
+   "The number of documents that a patch contains",
+   "The amount of effort a user is willing to spend on a task",
+   "The set of sources placed in the shoebox"
+  ],
+  "n": 23,
+  "letter": "A"
+ },
+ {
+  "key": "Q9",
+  "level": "Understand",
+  "text": "In the foraging and sensemaking diagram, which part of the process do most search interfaces serve?",
+  "c": "The foraging loop, up to the evidence file",
+  "w": [
+   "The schema and hypotheses stage of the sensemaking loop",
+   "The presentation stage at the end of the sensemaking loop",
+   "The whole sensemaking loop equally"
+  ],
+  "exp": "Slide 10: search tools serve only the first third of sensemaking; the highlighted boxes mark where most search interfaces stop.",
+  "slide": 10,
+  "ans": 1,
+  "opts": [
+   "The schema and hypotheses stage of the sensemaking loop",
+   "The foraging loop, up to the evidence file",
+   "The presentation stage at the end of the sensemaking loop",
+   "The whole sensemaking loop equally"
+  ],
+  "n": 24,
+  "letter": "B"
+ },
+ {
+  "key": "Q29",
+  "level": "Apply",
+  "text": "A result link is labelled “Full text” but opens a page with only an abstract. Which concept does this illustrate?",
+  "c": "Misleading information scent, which creates false trails",
+  "w": [
+   "Weak information scent that wastes no clicks",
+   "Position bias",
+   "Banner blindness"
+  ],
+  "exp": "Slide 10: weak scent wastes clicks; misleading scent creates false trails.",
+  "slide": 10,
+  "ans": 3,
+  "opts": [
+   "Weak information scent that wastes no clicks",
+   "Position bias",
+   "Banner blindness",
+   "Misleading information scent, which creates false trails"
+  ],
+  "n": 25,
+  "letter": "D"
+ },
+ {
+  "key": "Q53",
+  "level": "Analyze",
+  "text": "How do weak scent and misleading scent differ?",
+  "c": "Weak scent wastes clicks; misleading scent creates false trails",
+  "w": [
+   "Weak scent creates false trails; misleading scent wastes clicks",
+   "Weak scent helps users leave a patch; misleading scent keeps them in it",
+   "They are the same thing with different names"
+  ],
+  "exp": "Slide 10: weak scent wastes clicks; misleading scent creates false trails.",
+  "slide": 10,
+  "ans": 1,
+  "opts": [
+   "Weak scent creates false trails; misleading scent wastes clicks",
+   "Weak scent wastes clicks; misleading scent creates false trails",
+   "Weak scent helps users leave a patch; misleading scent keeps them in it",
+   "They are the same thing with different names"
+  ],
+  "n": 26,
+  "letter": "B"
+ },
+ {
+  "key": "Q54",
+  "level": "Analyze",
+  "text": "Which stages of the sensemaking loop are not served by most search interfaces?",
+  "c": "Schema, hypotheses and presentation",
+  "w": [
+   "Sources, shoebox and evidence file",
+   "Only the evidence file",
+   "Only the sources"
+  ],
+  "exp": "Slide 10: the highlighted foraging boxes are where most interfaces stop; schema, hypotheses and presentation belong to the sensemaking loop.",
+  "slide": 10,
+  "ans": 1,
+  "opts": [
+   "Sources, shoebox and evidence file",
+   "Schema, hypotheses and presentation",
+   "Only the evidence file",
+   "Only the sources"
+  ],
+  "n": 27,
+  "letter": "B"
+ },
+ {
+  "key": "Q78",
+  "level": "Evaluate",
+  "text": "A team claims that an interface that only retrieves sources already supports analysts completely. Judge this claim.",
+  "c": "Not supported: search tools serve only the first third of sensemaking",
+  "w": [
+   "Supported: foraging is the whole of sensemaking",
+   "Supported: schema and hypotheses are handled by search boxes",
+   "Not supported: because analysts do not use sources"
+  ],
+  "exp": "Slide 10: search tools serve only the first third of sensemaking; schema, hypotheses and presentation are beyond where most interfaces stop.",
+  "slide": 10,
+  "ans": 0,
+  "opts": [
+   "Not supported: search tools serve only the first third of sensemaking",
+   "Supported: foraging is the whole of sensemaking",
+   "Supported: schema and hypotheses are handled by search boxes",
+   "Not supported: because analysts do not use sources"
+  ],
+  "n": 28,
+  "letter": "A"
+ },
+ {
+  "key": "Q10",
+  "level": "Understand",
+  "text": "According to the slide on Marchionini’s search activities, what does exploratory search reward?",
+  "c": "Overview, recall, serendipity, and comparing and saving across sessions",
+  "w": [
+   "Speed, precision at rank one, and direct answers for a single, well-defined question",
+   "Short queries, known items, navigation and answers that come back in a single step",
+   "Fast first clicks and a low reformulation rate on each of the queries in the session"
+  ],
+  "exp": "Slide 12: lookup rewards speed, precision at rank one and direct answers; exploration rewards overview, recall, serendipity and comparing and saving across sessions.",
+  "slide": 12,
+  "ans": 3,
+  "opts": [
+   "Speed, precision at rank one, and direct answers for a single, well-defined question",
+   "Short queries, known items, navigation and answers that come back in a single step",
+   "Fast first clicks and a low reformulation rate on each of the queries in the session",
+   "Overview, recall, serendipity, and comparing and saving across sessions"
+  ],
+  "n": 29,
+  "letter": "D"
+ },
+ {
+  "key": "Q25",
+  "level": "Apply",
+  "text": "A clinician wants to compare studies and analyse and discover patterns about a rare vasculitis. Which Marchionini activities are involved?",
+  "c": "Learn and investigate, which together make up exploratory search",
+  "w": [
+   "Lookup only",
+   "Lookup and navigation",
+   "Learn only, because investigating is not part of search"
+  ],
+  "exp": "Slide 12: learn (compare, understand) and investigate (analyse, discover) together form exploratory search.",
+  "slide": 12,
+  "ans": 2,
+  "opts": [
+   "Lookup only",
+   "Lookup and navigation",
+   "Learn and investigate, which together make up exploratory search",
+   "Learn only, because investigating is not part of search"
+  ],
+  "n": 30,
+  "letter": "C"
+ },
+ {
+  "key": "Q55",
+  "level": "Analyze",
+  "text": "An engine is tuned only for lookup, and explorers use it. What follows according to the slide?",
+  "c": "Explorers reformulate repeatedly, and logs misread this as ranking failure",
+  "w": [
+   "Explorers find answers faster, and logs show higher precision",
+   "Explorers abandon sources, and logs show better recall",
+   "Explorers use more facets, and logs show greater serendipity"
+  ],
+  "exp": "Slide 12: tuned only for lookup, an engine pushes explorers into repeated reformulation — which logs misread as ranking failure.",
+  "slide": 12,
+  "ans": 2,
+  "opts": [
+   "Explorers find answers faster, and logs show higher precision",
+   "Explorers abandon sources, and logs show better recall",
+   "Explorers reformulate repeatedly, and logs misread this as ranking failure",
+   "Explorers use more facets, and logs show greater serendipity"
+  ],
+  "n": 31,
+  "letter": "C"
+ },
+ {
+  "key": "Q79",
+  "level": "Evaluate",
+  "text": "A product manager says that frequent reformulation proves that the ranking is failing. Judge this claim.",
+  "c": "Not necessarily: reformulation is normal when users are exploring",
+  "w": [
+   "Correct: reformulation always signals failure",
+   "Correct: only lookups need reformulation",
+   "Not necessarily: because reformulation never happens in exploration"
+  ],
+  "exp": "Slides 12 and 24: tuned only for lookup an engine pushes explorers into reformulation that logs misread; reformulation rate is normal when exploring.",
+  "slide": 12,
+  "ans": 2,
+  "opts": [
+   "Correct: reformulation always signals failure",
+   "Correct: only lookups need reformulation",
+   "Not necessarily: reformulation is normal when users are exploring",
+   "Not necessarily: because reformulation never happens in exploration"
+  ],
+  "n": 32,
+  "letter": "C"
+ },
+ {
+  "key": "Q11",
+  "level": "Understand",
+  "text": "Which point belongs to the optimistic case for chat as the interface?",
+  "c": "Clarifying questions and mixed initiative make complex, vague needs easier to express",
+  "w": [
+   "About half of generated sentences are fully supported by their citations",
+   "Sources and alternative views disappear",
+   "A linear chat is poor at showing a space of options"
+  ],
+  "exp": "Slide 13: the optimistic case lists easier expression of complex needs, clarifying questions and mixed initiative, and synthesis that saves opening many documents. The other three are in the skeptical case.",
+  "slide": 13,
+  "ans": 0,
+  "opts": [
+   "Clarifying questions and mixed initiative make complex, vague needs easier to express",
+   "About half of generated sentences are fully supported by their citations",
+   "Sources and alternative views disappear",
+   "A linear chat is poor at showing a space of options"
+  ],
+  "n": 33,
+  "letter": "A"
+ },
+ {
+  "key": "Q56",
+  "level": "Analyze",
+  "text": "Which statement is part of the skeptical case about chat as the interface?",
+  "c": "Sources and alternative views disappear",
+  "w": [
+   "Clarifying questions and mixed initiative",
+   "Synthesis saves opening many documents",
+   "Complex, vague needs are easier to express"
+  ],
+  "exp": "Slide 13: the skeptical case includes disappearing sources and alternatives, about half of generated sentences fully supported by citations, and a linear medium that is poor at showing options.",
+  "slide": 13,
+  "ans": 3,
+  "opts": [
+   "Clarifying questions and mixed initiative",
+   "Synthesis saves opening many documents",
+   "Complex, vague needs are easier to express",
+   "Sources and alternative views disappear"
+  ],
+  "n": 34,
+  "letter": "D"
+ },
+ {
+  "key": "Q57",
+  "level": "Analyze",
+  "text": "Under the “likely outcome” of a division of labour, which task is best assigned to lists, facets and visuals rather than to conversation?",
+  "c": "Overview, comparison and verification",
+  "w": [
+   "Articulation of a vague need",
+   "Synthesis across many documents",
+   "Clarifying questions"
+  ],
+  "exp": "Slide 13: conversation for articulation and synthesis; lists, facets and visuals for overview, comparison and verification.",
+  "slide": 13,
+  "ans": 2,
+  "opts": [
+   "Articulation of a vague need",
+   "Synthesis across many documents",
+   "Overview, comparison and verification",
+   "Clarifying questions"
+  ],
+  "n": 35,
+  "letter": "C"
+ },
+ {
+  "key": "Q80",
+  "level": "Evaluate",
+  "text": "A team proposes that a chat assistant should fully replace the list in MedQuery. Which judgment fits the slides?",
+  "c": "Risky: sources can disappear and citations often fail to support claims; a division of labour is likelier",
+  "w": [
+   "Safe: a chat assistant always shows its sources and the alternative views to the user",
+   "Safe: a chat is good at showing a whole space of options at the same time to the user",
+   "Risky only because a chat is always too slow to be used by clinicians for their searches"
+  ],
+  "exp": "Slides 13 and 26: the skeptical case and chat-assistant failures; the likely outcome is conversation for articulation and synthesis, and lists, facets and visuals for overview, comparison and verification.",
+  "slide": 13,
+  "ans": 0,
+  "opts": [
+   "Risky: sources can disappear and citations often fail to support claims; a division of labour is likelier",
+   "Safe: a chat assistant always shows its sources and the alternative views to the user",
+   "Safe: a chat is good at showing a whole space of options at the same time to the user",
+   "Risky only because a chat is always too slow to be used by clinicians for their searches"
+  ],
+  "n": 36,
+  "letter": "A"
+ },
+ {
+  "key": "Q12",
+  "level": "Understand",
+  "text": "According to the accuracy ranking of visual channels, which channel is the most accurate?",
+  "c": "Position on a common scale",
+  "w": [
+   "Length",
+   "Area",
+   "Colour saturation and shading"
+  ],
+  "exp": "Slide 15: after Cleveland & McGill, position on a common scale is first (most accurate) and colour saturation and shading is last.",
+  "slide": 15,
+  "ans": 2,
+  "opts": [
+   "Length",
+   "Area",
+   "Position on a common scale",
+   "Colour saturation and shading"
+  ],
+  "n": 37,
+  "letter": "C"
+ },
+ {
+  "key": "Q13",
+  "level": "Understand",
+  "text": "Which encoding does the slide recommend for a nominal variable such as document type?",
+  "c": "Hue plus shape",
+  "w": [
+   "Position on a common scale",
+   "Ordered lightness",
+   "Length"
+  ],
+  "exp": "Slide 15: for document type (nominal) the good channel is hue plus shape; evidence level (ordinal) uses position or ordered lightness.",
+  "slide": 15,
+  "ans": 3,
+  "opts": [
+   "Position on a common scale",
+   "Ordered lightness",
+   "Length",
+   "Hue plus shape"
+  ],
+  "n": 38,
+  "letter": "D"
+ },
+ {
+  "key": "Q31",
+  "level": "Apply",
+  "text": "MedQuery wants to show a relevance score so that users can judge it accurately. Which encoding should it use?",
+  "c": "A bar whose length shows the score",
+  "w": [
+   "Colour intensity that gets darker as the score goes higher",
+   "Angle between two lines drawn from one centre point",
+   "Volume of a three-dimensional shape for each of the results"
+  ],
+  "exp": "Slide 15: a score shown as a bar is judged far more accurately than the same score shown as colour intensity.",
+  "slide": 15,
+  "ans": 1,
+  "opts": [
+   "Colour intensity that gets darker as the score goes higher",
+   "A bar whose length shows the score",
+   "Angle between two lines drawn from one centre point",
+   "Volume of a three-dimensional shape for each of the results"
+  ],
+  "n": 39,
+  "letter": "B"
+ },
+ {
+  "key": "Q32",
+  "level": "Apply",
+  "text": "Which channel does the slide give for showing publication year?",
+  "c": "Position on a time axis",
+  "w": [
+   "Hue plus shape, with a different symbol for each year",
+   "Area of a circle that grows with the year of publication",
+   "Colour saturation that fades for older articles in the list"
+  ],
+  "exp": "Slide 15 mapping table: publication year → position on a time axis.",
+  "slide": 15,
+  "ans": 0,
+  "opts": [
+   "Position on a time axis",
+   "Hue plus shape, with a different symbol for each year",
+   "Area of a circle that grows with the year of publication",
+   "Colour saturation that fades for older articles in the list"
+  ],
+  "n": 40,
+  "letter": "A"
+ },
+ {
+  "key": "Q33",
+  "level": "Apply",
+  "text": "MedQuery must show the “evidence level” of each result, an ordinal variable. Which channels are listed as good?",
+  "c": "Position or ordered lightness",
+  "w": [
+   "Hue plus shape, as for the nominal document types",
+   "Proximity and links drawn between the similar documents",
+   "Area and volume of the symbols that stand for each level"
+  ],
+  "exp": "Slide 15: evidence level (ordinal) → position, ordered lightness.",
+  "slide": 15,
+  "ans": 1,
+  "opts": [
+   "Hue plus shape, as for the nominal document types",
+   "Position or ordered lightness",
+   "Proximity and links drawn between the similar documents",
+   "Area and volume of the symbols that stand for each level"
+  ],
+  "n": 41,
+  "letter": "B"
+ },
+ {
+  "key": "Q58",
+  "level": "Analyze",
+  "text": "Why is a score shown as a bar judged more accurately than the same score shown as colour intensity?",
+  "c": "Length is higher than colour saturation in the accuracy ranking of visual channels",
+  "w": [
+   "Colour saturation is higher than length in the accuracy ranking",
+   "Bars use position on non-aligned scales, which is the least accurate",
+   "Colour intensity is judged as an angle"
+  ],
+  "exp": "Slide 15: length ranks third; colour saturation and shading ranks last.",
+  "slide": 15,
+  "ans": 0,
+  "opts": [
+   "Length is higher than colour saturation in the accuracy ranking of visual channels",
+   "Colour saturation is higher than length in the accuracy ranking",
+   "Bars use position on non-aligned scales, which is the least accurate",
+   "Colour intensity is judged as an angle"
+  ],
+  "n": 42,
+  "letter": "A"
+ },
+ {
+  "key": "Q59",
+  "level": "Analyze",
+  "text": "Which list orders channels from most to least accurate?",
+  "c": "Position on a common scale, length, area, colour saturation and shading",
+  "w": [
+   "Length, position on a common scale, colour saturation and shading, area",
+   "Area, length, position on a common scale, colour saturation and shading",
+   "Colour saturation and shading, area, length, position on a common scale"
+  ],
+  "exp": "Slide 15: 1 position on a common scale, 3 length, 5 area, 7 colour saturation and shading.",
+  "slide": 15,
+  "ans": 2,
+  "opts": [
+   "Length, position on a common scale, colour saturation and shading, area",
+   "Area, length, position on a common scale, colour saturation and shading",
+   "Position on a common scale, length, area, colour saturation and shading",
+   "Colour saturation and shading, area, length, position on a common scale"
+  ],
+  "n": 43,
+  "letter": "C"
+ },
+ {
+  "key": "Q81",
+  "level": "Evaluate",
+  "text": "A team encodes the ordinal variable “evidence level” with hue alone. Evaluate the choice.",
+  "c": "Poor: position or ordered lightness fit ordinal data; hue plus shape fits nominal data",
+  "w": [
+   "Good: hue is the most accurate channel that the slide lists for ordinal data",
+   "Good: hue alone is the channel that the slide lists for the evidence level",
+   "Poor: because evidence level should be shown only with the volume of a shape"
+  ],
+  "exp": "Slide 15 mapping table: evidence level (ordinal) → position, ordered lightness; document type (nominal) → hue plus shape.",
+  "slide": 15,
+  "ans": 2,
+  "opts": [
+   "Good: hue is the most accurate channel that the slide lists for ordinal data",
+   "Good: hue alone is the channel that the slide lists for the evidence level",
+   "Poor: position or ordered lightness fit ordinal data; hue plus shape fits nominal data",
+   "Poor: because evidence level should be shown only with the volume of a shape"
+  ],
+  "n": 44,
+  "letter": "C"
+ },
+ {
+  "key": "Q82",
+  "level": "Evaluate",
+  "text": "A designer plans to encode a precise quantity with the area of circles. Evaluate this plan using the accuracy ranking.",
+  "c": "Weak: area ranks below position and length, which judge quantities better",
+  "w": [
+   "Strong: area is the most accurate channel in the accuracy ranking of the channels",
+   "Strong: area ranks above length in the ranking after Cleveland and McGill (1984)",
+   "Weak: area is more accurate than position, but it takes longer to draw on the screen"
+  ],
+  "exp": "Slide 15: area is fifth, below position (1, 2) and length (3); the LDAvis case (slide 26) also warns about area encoding.",
+  "slide": 15,
+  "ans": 1,
+  "opts": [
+   "Strong: area is the most accurate channel in the accuracy ranking of the channels",
+   "Weak: area ranks below position and length, which judge quantities better",
+   "Strong: area ranks above length in the ranking after Cleveland and McGill (1984)",
+   "Weak: area is more accurate than position, but it takes longer to draw on the screen"
+  ],
+  "n": 45,
+  "letter": "B"
+ },
+ {
+  "key": "Q14",
+  "level": "Understand",
+  "text": "In the mapping of Shneiderman’s mantra to search, which items correspond to “details on demand”?",
+  "c": "A preview pane, tooltips and the document itself",
+  "w": [
+   "Facet counts, clusters and a year histogram",
+   "Facets, query refinement and brushing",
+   "Position, length and one pop-out cue"
+  ],
+  "exp": "Slide 16: overview = facet counts, clusters, year histogram; zoom and filter = facets, refinement, brushing; details on demand = preview pane, tooltips, the document.",
+  "slide": 16,
+  "ans": 2,
+  "opts": [
+   "Facet counts, clusters and a year histogram",
+   "Facets, query refinement and brushing",
+   "A preview pane, tooltips and the document itself",
+   "Position, length and one pop-out cue"
+  ],
+  "n": 46,
+  "letter": "C"
+ },
+ {
+  "key": "Q15",
+  "level": "Understand",
+  "text": "In Munzner’s nested model, which threat is attached to the “domain situation” level?",
+  "c": "Solving the wrong problem",
+  "w": [
+   "Showing the wrong thing",
+   "A design that does not communicate",
+   "An algorithm that is too slow"
+  ],
+  "exp": "Slide 16: domain situation → wrong problem; data/task abstraction → wrong thing shown; encoding/interaction → does not communicate; algorithm → too slow.",
+  "slide": 16,
+  "ans": 0,
+  "opts": [
+   "Solving the wrong problem",
+   "Showing the wrong thing",
+   "A design that does not communicate",
+   "An algorithm that is too slow"
+  ],
+  "n": 47,
+  "letter": "A"
+ },
+ {
+  "key": "Q34",
+  "level": "Apply",
+  "text": "In MedQuery, the facet counts and the year histogram support which step of Shneiderman’s mantra?",
+  "c": "Overview first",
+  "w": [
+   "Zoom and filter",
+   "Details on demand",
+   "Brushing"
+  ],
+  "exp": "Slide 16: overview = facet counts, clusters, a year histogram.",
+  "slide": 16,
+  "ans": 0,
+  "opts": [
+   "Overview first",
+   "Zoom and filter",
+   "Details on demand",
+   "Brushing"
+  ],
+  "n": 48,
+  "letter": "A"
+ },
+ {
+  "key": "Q35",
+  "level": "Apply",
+  "text": "A team builds a polished, fast result visualization, but clinicians never needed the question it answers. Which level of Munzner’s model failed?",
+  "c": "The domain situation, where the threat is the wrong problem",
+  "w": [
+   "The algorithm, where the threat is being too slow",
+   "The encoding, where the threat is a design that does not communicate",
+   "Details on demand, which is not a level of the model"
+  ],
+  "exp": "Slide 16: many failed visualizations were well built at the inner levels but answered a question users did not have, which is the domain-situation threat.",
+  "slide": 16,
+  "ans": 3,
+  "opts": [
+   "The algorithm, where the threat is being too slow",
+   "The encoding, where the threat is a design that does not communicate",
+   "Details on demand, which is not a level of the model",
+   "The domain situation, where the threat is the wrong problem"
+  ],
+  "n": 49,
+  "letter": "D"
+ },
+ {
+  "key": "Q60",
+  "level": "Analyze",
+  "text": "How do Shneiderman’s mantra and Munzner’s nested model differ in purpose?",
+  "c": "The mantra says what users see (overview, zoom and filter, details); the nested model says what can go wrong at each level",
+  "w": [
+   "The mantra lists threats at four levels; the nested model orders the three steps of what users see",
+   "Both only describe the speed of the algorithms, one for result lists and one for facets",
+   "Both only describe the choice of colours, one for the overview and one for the details"
+  ],
+  "exp": "Slide 16: the mantra has three steps for what users see; the nested model has four levels, each with a threat.",
+  "slide": 16,
+  "ans": 3,
+  "opts": [
+   "The mantra lists threats at four levels; the nested model orders the three steps of what users see",
+   "Both only describe the speed of the algorithms, one for result lists and one for facets",
+   "Both only describe the choice of colours, one for the overview and one for the details",
+   "The mantra says what users see (overview, zoom and filter, details); the nested model says what can go wrong at each level"
+  ],
+  "n": 50,
+  "letter": "D"
+ },
+ {
+  "key": "Q61",
+  "level": "Analyze",
+  "text": "In Munzner’s nested model, which pairing of level and threat is correct?",
+  "c": "Data/task abstraction: wrong thing shown; algorithm: too slow",
+  "w": [
+   "Data/task abstraction: too slow; algorithm: wrong thing shown",
+   "Encoding/interaction: wrong problem; domain situation: does not communicate",
+   "Algorithm: does not communicate; encoding/interaction: too slow"
+  ],
+  "exp": "Slide 16: domain situation → wrong problem; data/task abstraction → wrong thing shown; encoding/interaction → does not communicate; algorithm → too slow.",
+  "slide": 16,
+  "ans": 2,
+  "opts": [
+   "Data/task abstraction: too slow; algorithm: wrong thing shown",
+   "Encoding/interaction: wrong problem; domain situation: does not communicate",
+   "Data/task abstraction: wrong thing shown; algorithm: too slow",
+   "Algorithm: does not communicate; encoding/interaction: too slow"
+  ],
+  "n": 51,
+  "letter": "C"
+ },
+ {
+  "key": "Q83",
+  "level": "Evaluate",
+  "text": "A team spends months making a visualization algorithm fast, but it shows data the users never asked about. Judge the effort using Munzner’s model.",
+  "c": "Misplaced: the failure is at an outer level, which a fast algorithm cannot fix",
+  "w": [
+   "Well placed: algorithm speed solves the problems at every level of the nested model",
+   "Well placed: the algorithm is the only level of the model whose threat really matters",
+   "Misplaced: because algorithms are not part of the nested model of visualization design"
+  ],
+  "exp": "Slide 16: many failed visualizations were well built at the inner levels but answered a question users did not have; the algorithm level’s threat is only “too slow”.",
+  "slide": 16,
+  "ans": 2,
+  "opts": [
+   "Well placed: algorithm speed solves the problems at every level of the nested model",
+   "Well placed: the algorithm is the only level of the model whose threat really matters",
+   "Misplaced: the failure is at an outer level, which a fast algorithm cannot fix",
+   "Misplaced: because algorithms are not part of the nested model of visualization design"
+  ],
+  "n": 52,
+  "letter": "C"
+ },
+ {
+  "key": "Q16",
+  "level": "Understand",
+  "text": "In the anatomy of a search result, which part is described as the strongest scent?",
+  "c": "The title",
+  "w": [
+   "The site and URL",
+   "The action links such as Save and Cite",
+   "The evidence badge"
+  ],
+  "exp": "Slide 18: “The title is the strongest scent”; a query-biased snippet with highlighted terms shows why it matched.",
+  "slide": 18,
+  "ans": 2,
+  "opts": [
+   "The site and URL",
+   "The action links such as Save and Cite",
+   "The title",
+   "The evidence badge"
+  ],
+  "n": 53,
+  "letter": "C"
+ },
+ {
+  "key": "Q36",
+  "level": "Apply",
+  "text": "A snippet shows the sentence in which the query terms occur, with the terms highlighted. What does the slide say this does?",
+  "c": "It shows why the result matched",
+  "w": [
+   "It identifies the source and trust of the site",
+   "It adds action links for collecting",
+   "It labels the evidence level"
+  ],
+  "exp": "Slide 18: a query-biased snippet with highlighted terms shows why it matched (relevance evidence).",
+  "slide": 18,
+  "ans": 1,
+  "opts": [
+   "It identifies the source and trust of the site",
+   "It shows why the result matched",
+   "It adds action links for collecting",
+   "It labels the evidence level"
+  ],
+  "n": 54,
+  "letter": "B"
+ },
+ {
+  "key": "Q62",
+  "level": "Analyze",
+  "text": "In the anatomy of a result, how are the five parts grouped?",
+  "c": "Identity (1); relevance evidence (2–3); context and action (4–5)",
+  "w": [
+   "Identity (1–2); relevance evidence (3); context and action (4–5)",
+   "Relevance evidence (1); identity (2–3); context and action (4–5)",
+   "Context and action (1–3); relevance evidence (4); identity (5)"
+  ],
+  "exp": "Slide 18: 1 identity; 2–3 relevance evidence (title, snippet); 4–5 context and action (metadata, evidence badges, actions).",
+  "slide": 18,
+  "ans": 1,
+  "opts": [
+   "Identity (1–2); relevance evidence (3); context and action (4–5)",
+   "Identity (1); relevance evidence (2–3); context and action (4–5)",
+   "Relevance evidence (1); identity (2–3); context and action (4–5)",
+   "Context and action (1–3); relevance evidence (4); identity (5)"
+  ],
+  "n": 55,
+  "letter": "B"
+ },
+ {
+  "key": "Q84",
+  "level": "Evaluate",
+  "text": "A designer replaces query-biased snippets with a fixed opening sentence for every result. Judge this change using slide 18.",
+  "c": "Likely worse: highlighted, query-biased snippets show why a result matched",
+  "w": [
+   "Better: a fixed first sentence shows why a result matched the query terms that were typed",
+   "Better: highlighting the query terms hides the relevance evidence that users need to see",
+   "Neutral: the snippet has no effect on how users judge the relevance of each of the results"
+  ],
+  "exp": "Slide 18: a query-biased snippet with highlighted terms shows why it matched; notes cite Tombros & Sanderson (1998) on faster, more accurate relevance judgments.",
+  "slide": 18,
+  "ans": 3,
+  "opts": [
+   "Better: a fixed first sentence shows why a result matched the query terms that were typed",
+   "Better: highlighting the query terms hides the relevance evidence that users need to see",
+   "Neutral: the snippet has no effect on how users judge the relevance of each of the results",
+   "Likely worse: highlighted, query-biased snippets show why a result matched"
+  ],
+  "n": 56,
+  "letter": "D"
+ },
+ {
+  "key": "Q17",
+  "level": "Understand",
+  "text": "What does position bias mean in the eye-tracking findings?",
+  "c": "Users favoured the top result even when results 1 and 2 were swapped",
+  "w": [
+   "Users ignore regions that look like ads",
+   "Fixations cluster in a top-left triangle on ten-link pages",
+   "Users read two horizontal sweeps and then scan down the left edge"
+  ],
+  "exp": "Slide 19: position bias (Joachims et al., 2005); golden triangle, F-pattern and banner blindness are the other three findings.",
+  "slide": 19,
+  "ans": 3,
+  "opts": [
+   "Users ignore regions that look like ads",
+   "Fixations cluster in a top-left triangle on ten-link pages",
+   "Users read two horizontal sweeps and then scan down the left edge",
+   "Users favoured the top result even when results 1 and 2 were swapped"
+  ],
+  "n": 57,
+  "letter": "D"
+ },
+ {
+  "key": "Q37",
+  "level": "Apply",
+  "text": "A designer places the best answer in a box that looks like an advertisement. Which finding predicts the outcome?",
+  "c": "Banner blindness: ad-like regions are ignored even when they hold the answer",
+  "w": [
+   "Position bias, because the box is placed at the top of the page, above the first result",
+   "The golden triangle, because the box is placed at the left of the top of the page",
+   "The F-pattern, because a wide box attracts two horizontal sweeps near the top of the page"
+  ],
+  "exp": "Slide 19: regions that look like ads are ignored, even when they hold the answer (Benway & Lane, 1998).",
+  "slide": 19,
+  "ans": 2,
+  "opts": [
+   "Position bias, because the box is placed at the top of the page, above the first result",
+   "The golden triangle, because the box is placed at the left of the top of the page",
+   "Banner blindness: ad-like regions are ignored even when they hold the answer",
+   "The F-pattern, because a wide box attracts two horizontal sweeps near the top of the page"
+  ],
+  "n": 58,
+  "letter": "C"
+ },
+ {
+  "key": "Q38",
+  "level": "Apply",
+  "text": "In an experiment the first two results are swapped, and users still click the top one more. Which finding does this repeat?",
+  "c": "Position bias",
+  "w": [
+   "Banner blindness",
+   "The golden triangle",
+   "The F-pattern"
+  ],
+  "exp": "Slide 19: “Users favoured the top result even when results 1 and 2 were swapped” (Joachims et al., 2005).",
+  "slide": 19,
+  "ans": 1,
+  "opts": [
+   "Banner blindness",
+   "Position bias",
+   "The golden triangle",
+   "The F-pattern"
+  ],
+  "n": 59,
+  "letter": "B"
+ },
+ {
+  "key": "Q63",
+  "level": "Analyze",
+  "text": "Which description matches the F-pattern rather than the golden triangle?",
+  "c": "Two horizontal sweeps near the top, then a scan down the left edge",
+  "w": [
+   "Fixations cluster at the top left of ten-link pages",
+   "Users favour the top result even when swapped",
+   "Users ignore regions that look like ads"
+  ],
+  "exp": "Slide 19: F-pattern (Nielsen, 2006); the golden triangle is a cluster of fixations at the top left on ten-link pages.",
+  "slide": 19,
+  "ans": 3,
+  "opts": [
+   "Fixations cluster at the top left of ten-link pages",
+   "Users favour the top result even when swapped",
+   "Users ignore regions that look like ads",
+   "Two horizontal sweeps near the top, then a scan down the left edge"
+  ],
+  "n": 60,
+  "letter": "D"
+ },
+ {
+  "key": "Q64",
+  "level": "Analyze",
+  "text": "Why should clicks not be treated as a pure measure of relevance?",
+  "c": "Visually rich elements redistribute attention, so clicks reflect presentation as well as relevance",
+  "w": [
+   "Clicks are always random, so that they carry no information about the results at all",
+   "Users never click on the top result, so the clicks cannot be used as a measure of relevance",
+   "Clicks measure only the speed of the algorithm and not what the users see on the screen"
+  ],
+  "exp": "Slide 19 (notes): clicks mix relevance with presentation effects; visually rich elements redistribute attention, so they act as ranking decisions.",
+  "slide": 19,
+  "ans": 1,
+  "opts": [
+   "Clicks are always random, so that they carry no information about the results at all",
+   "Visually rich elements redistribute attention, so clicks reflect presentation as well as relevance",
+   "Users never click on the top result, so the clicks cannot be used as a measure of relevance",
+   "Clicks measure only the speed of the algorithm and not what the users see on the screen"
+  ],
+  "n": 61,
+  "letter": "B"
+ },
+ {
+  "key": "Q85",
+  "level": "Evaluate",
+  "text": "A team styles an important answer box like an advertisement. Evaluate the decision.",
+  "c": "Poor: ad-like regions are ignored even when they hold the answer",
+  "w": [
+   "Good: ad-like regions attract the greatest share of attention from the users of the page",
+   "Good: users read the ads first, because they sit in the golden triangle of the page",
+   "Neutral: users treat every region of the results page in exactly the same way as any other"
+  ],
+  "exp": "Slide 19: banner blindness — regions that look like ads are ignored, even when they hold the answer.",
+  "slide": 19,
+  "ans": 2,
+  "opts": [
+   "Good: ad-like regions attract the greatest share of attention from the users of the page",
+   "Good: users read the ads first, because they sit in the golden triangle of the page",
+   "Poor: ad-like regions are ignored even when they hold the answer",
+   "Neutral: users treat every region of the results page in exactly the same way as any other"
+  ],
+  "n": 62,
+  "letter": "C"
+ },
+ {
+  "key": "Q86",
+  "level": "Evaluate",
+  "text": "A colleague says that visual decoration of results does not change ranking, because only the ranking algorithm decides. Judge this claim.",
+  "c": "Not supported: visually rich elements redistribute attention, so they act as ranking decisions",
+  "w": [
+   "Supported: only the ranking algorithm decides what users look at on the page of results",
+   "Supported: eye-tracking found that the layout of the page has no effect on attention at all",
+   "Not supported: because eye-tracking studies show that users ignore the top result of the list"
+  ],
+  "exp": "Slide 19 (notes): visually rich elements redistribute attention, so they are in effect ranking decisions the ranking system did not take.",
+  "slide": 19,
+  "ans": 1,
+  "opts": [
+   "Supported: only the ranking algorithm decides what users look at on the page of results",
+   "Not supported: visually rich elements redistribute attention, so they act as ranking decisions",
+   "Supported: eye-tracking found that the layout of the page has no effect on attention at all",
+   "Not supported: because eye-tracking studies show that users ignore the top result of the list"
+  ],
+  "n": 63,
+  "letter": "B"
+ },
+ {
+  "key": "Q18",
+  "level": "Understand",
+  "text": "What is the purpose of a query preview?",
+  "c": "To show counts before users commit, which prevents dead ends",
+  "w": [
+   "To rewrite the query with synonyms without telling the user",
+   "To display the full text of the top result",
+   "To rank facets by publication year"
+  ],
+  "exp": "Slide 20: “Counts before users commit prevent dead ends” (Doan, Plaisant & Shneiderman, 1996).",
+  "slide": 20,
+  "ans": 0,
+  "opts": [
+   "To show counts before users commit, which prevents dead ends",
+   "To rewrite the query with synonyms without telling the user",
+   "To display the full text of the top result",
+   "To rank facets by publication year"
+  ],
+  "n": 64,
+  "letter": "A"
+ },
+ {
+  "key": "Q39",
+  "level": "Apply",
+  "text": "MedQuery rewrites “heart attack” into the chip “Myocardial Infarction (MeSH) ×”. A user does not want the expansion. Which feature lets the user act?",
+  "c": "The editable chip with the × to remove it",
+  "w": [
+   "A hidden setting in the account page",
+   "A longer snippet",
+   "A tag cloud of expansions"
+  ],
+  "exp": "Slide 20: the query is shown as “Interpreted as” chips with × so users can remove an interpretation.",
+  "slide": 20,
+  "ans": 1,
+  "opts": [
+   "A hidden setting in the account page",
+   "The editable chip with the × to remove it",
+   "A longer snippet",
+   "A tag cloud of expansions"
+  ],
+  "n": 65,
+  "letter": "B"
+ },
+ {
+  "key": "Q40",
+  "level": "Apply",
+  "text": "A query returns no results, and the interface says, “No results for X; showing results without Y.” Which principle is applied?",
+  "c": "Honest relaxation, keeping users in control",
+  "w": [
+   "Query preview, which shows the result counts before the user commits to the query",
+   "Position bias, which makes the user prefer the first result even when it is swapped",
+   "Information scent, which signals where the value lies through titles and snippets"
+  ],
+  "exp": "Slide 20: honest relaxation — “No results for X; showing results without Y” keeps users in control.",
+  "slide": 20,
+  "ans": 1,
+  "opts": [
+   "Query preview, which shows the result counts before the user commits to the query",
+   "Honest relaxation, keeping users in control",
+   "Position bias, which makes the user prefer the first result even when it is swapped",
+   "Information scent, which signals where the value lies through titles and snippets"
+  ],
+  "n": 66,
+  "letter": "B"
+ },
+ {
+  "key": "Q65",
+  "level": "Analyze",
+  "text": "How do query previews differ from honest relaxation?",
+  "c": "Previews show counts before users commit; honest relaxation says what was dropped when there are no results",
+  "w": [
+   "Previews tell users what was dropped from the query; honest relaxation shows counts before they commit",
+   "Previews rewrite the query silently with synonyms; honest relaxation hides the counts of the results",
+   "Both are the same technique, which is given two different names in the slides by the authors"
+  ],
+  "exp": "Slide 20: query previews (counts before users commit) versus honest relaxation (“No results for X; showing results without Y”).",
+  "slide": 20,
+  "ans": 2,
+  "opts": [
+   "Previews tell users what was dropped from the query; honest relaxation shows counts before they commit",
+   "Previews rewrite the query silently with synonyms; honest relaxation hides the counts of the results",
+   "Previews show counts before users commit; honest relaxation says what was dropped when there are no results",
+   "Both are the same technique, which is given two different names in the slides by the authors"
+  ],
+  "n": 67,
+  "letter": "C"
+ },
+ {
+  "key": "Q87",
+  "level": "Evaluate",
+  "text": "A team silently rewrites queries with MeSH terms and expansions. Evaluate against slide 20.",
+  "c": "Weak: users should see how the system read the query, with editable chips",
+  "w": [
+   "Strong: users should never be shown how the system has interpreted the query that they typed",
+   "Strong: the expansions and the mappings to MeSH terms should always be hidden from the users",
+   "Weak: because query rewriting is never helpful in a medical collection of the kind MedQuery has"
+  ],
+  "exp": "Slide 20: show users how the system read their query (“Interpreted as” chips with ×).",
+  "slide": 20,
+  "ans": 2,
+  "opts": [
+   "Strong: users should never be shown how the system has interpreted the query that they typed",
+   "Strong: the expansions and the mappings to MeSH terms should always be hidden from the users",
+   "Weak: users should see how the system read the query, with editable chips",
+   "Weak: because query rewriting is never helpful in a medical collection of the kind MedQuery has"
+  ],
+  "n": 68,
+  "letter": "C"
+ },
+ {
+  "key": "Q19",
+  "level": "Understand",
+  "text": "Why does the faceted navigation slide advise showing counts next to facet values?",
+  "c": "They preview results and summarize the set",
+  "w": [
+   "They replace the need for the ranked list",
+   "They allow every facet to be shown at once",
+   "They sort evidence levels by frequency"
+  ],
+  "exp": "Slide 21: DO “show counts: they preview results and summarize the set”; DON’T show every facet at once or sort evidence levels by count.",
+  "slide": 21,
+  "ans": 1,
+  "opts": [
+   "They replace the need for the ranked list",
+   "They preview results and summarize the set",
+   "They allow every facet to be shown at once",
+   "They sort evidence levels by frequency"
+  ],
+  "n": 69,
+  "letter": "B"
+ },
+ {
+  "key": "Q41",
+  "level": "Apply",
+  "text": "How should MedQuery order the study-type facet (meta-analysis, systematic review, RCT, cohort, case report)?",
+  "c": "In evidence order, because it is an ordinal facet",
+  "w": [
+   "By count, with the largest group first",
+   "Alphabetically",
+   "In random order so that no study type is favoured"
+  ],
+  "exp": "Slide 21: keep ordinal facets in their natural order; don’t sort evidence levels by count.",
+  "slide": 21,
+  "ans": 3,
+  "opts": [
+   "By count, with the largest group first",
+   "Alphabetically",
+   "In random order so that no study type is favoured",
+   "In evidence order, because it is an ordinal facet"
+  ],
+  "n": 70,
+  "letter": "D"
+ },
+ {
+  "key": "Q42",
+  "level": "Apply",
+  "text": "MedQuery offers a publication-year range slider. Which addition does the slide recommend?",
+  "c": "A histogram behind the range slider",
+  "w": [
+   "A tag cloud beside the slider",
+   "A second slider for journal names",
+   "A pop-up that hides the counts"
+  ],
+  "exp": "Slide 21: DO put a histogram behind range sliders.",
+  "slide": 21,
+  "ans": 2,
+  "opts": [
+   "A tag cloud beside the slider",
+   "A second slider for journal names",
+   "A histogram behind the range slider",
+   "A pop-up that hides the counts"
+  ],
+  "n": 71,
+  "letter": "C"
+ },
+ {
+  "key": "Q43",
+  "level": "Apply",
+  "text": "Recent articles are not yet indexed, so filters by study type silently drop them. What should the interface do?",
+  "c": "Disclose the metadata gaps that hide documents",
+  "w": [
+   "Hide the facet until all articles are indexed",
+   "Sort the facet values by count",
+   "Show every facet at once"
+  ],
+  "exp": "Slides 21 and 26: disclose metadata gaps (PubMed lesson: filters miss not-yet-indexed papers).",
+  "slide": 21,
+  "ans": 3,
+  "opts": [
+   "Hide the facet until all articles are indexed",
+   "Sort the facet values by count",
+   "Show every facet at once",
+   "Disclose the metadata gaps that hide documents"
+  ],
+  "n": 72,
+  "letter": "D"
+ },
+ {
+  "key": "Q66",
+  "level": "Analyze",
+  "text": "Why does the slide say to keep ordinal facets in their natural order instead of sorting by count?",
+  "c": "An ordinal facet’s order, such as evidence level, carries meaning that a count sort would destroy",
+  "w": [
+   "Counts are never accurate enough, so they cannot be used to order the values of a facet",
+   "Sorting by count makes the list of facet values longer than the natural order of the values",
+   "The natural order shortens the vocabulary of the index that is used to build the facets"
+  ],
+  "exp": "Slide 21: DO keep ordinal facets in their natural order; DON’T sort evidence levels by count (study type is shown in evidence order).",
+  "slide": 21,
+  "ans": 1,
+  "opts": [
+   "Counts are never accurate enough, so they cannot be used to order the values of a facet",
+   "An ordinal facet’s order, such as evidence level, carries meaning that a count sort would destroy",
+   "Sorting by count makes the list of facet values longer than the natural order of the values",
+   "The natural order shortens the vocabulary of the index that is used to build the facets"
+  ],
+  "n": 73,
+  "letter": "B"
+ },
+ {
+  "key": "Q88",
+  "level": "Evaluate",
+  "text": "A team wants to use a tag cloud as the main way to navigate journals. Evaluate this choice.",
+  "c": "Poor: the slide says not to use a tag cloud, because lists are faster",
+  "w": [
+   "Good: the slide says that tag clouds are faster than lists for navigating through journals",
+   "Good: the slide says that tag clouds replace the need to show counts next to each of the values",
+   "Poor: because the slide says that a tag cloud is too long to be displayed on a results page"
+  ],
+  "exp": "Slide 21: DON’T navigate by tag cloud — lists are faster (Halvey & Keane, 2007).",
+  "slide": 21,
+  "ans": 1,
+  "opts": [
+   "Good: the slide says that tag clouds are faster than lists for navigating through journals",
+   "Poor: the slide says not to use a tag cloud, because lists are faster",
+   "Good: the slide says that tag clouds replace the need to show counts next to each of the values",
+   "Poor: because the slide says that a tag cloud is too long to be displayed on a results page"
+  ],
+  "n": 74,
+  "letter": "B"
+ },
+ {
+  "key": "Q89",
+  "level": "Evaluate",
+  "text": "A team displays every available facet at once to give users maximum choice. Evaluate this decision.",
+  "c": "Poor: the slide advises against showing every facet at once",
+  "w": [
+   "Good: the slide says that more facets always help users in their exploration of a topic",
+   "Good: the slide says that facets should never be selected by the users of the interface",
+   "Poor: because the slide says that facets should never have counts shown next to their values"
+  ],
+  "exp": "Slide 21: DON’T show every facet at once.",
+  "slide": 21,
+  "ans": 1,
+  "opts": [
+   "Good: the slide says that more facets always help users in their exploration of a topic",
+   "Poor: the slide advises against showing every facet at once",
+   "Good: the slide says that facets should never be selected by the users of the interface",
+   "Poor: because the slide says that facets should never have counts shown next to their values"
+  ],
+  "n": 75,
+  "letter": "B"
+ },
+ {
+  "key": "Q20",
+  "level": "Understand",
+  "text": "According to the document-map slide, when does a map help?",
+  "c": "When the task is exploratory, users are trained, the encoding shows structure they care about, and the map is linked to the list",
+  "w": [
+   "When the map is the only view of the results, and the users trust the labels of the clusters",
+   "When the projection is read as a geography, and the distances between clusters are interpreted",
+   "When the prominence of a cluster on the map is taken as a sign of how important the cluster is"
+  ],
+  "exp": "Slide 22: the “helps when” conditions are exploratory tasks, trained users, meaningful structure and a map linked to the list; the other options are in the “misleads when” column.",
+  "slide": 22,
+  "ans": 1,
+  "opts": [
+   "When the map is the only view of the results, and the users trust the labels of the clusters",
+   "When the task is exploratory, users are trained, the encoding shows structure they care about, and the map is linked to the list",
+   "When the projection is read as a geography, and the distances between clusters are interpreted",
+   "When the prominence of a cluster on the map is taken as a sign of how important the cluster is"
+  ],
+  "n": 76,
+  "letter": "B"
+ },
+ {
+  "key": "Q67",
+  "level": "Analyze",
+  "text": "On the UMAP-style document map, which reading is a misinterpretation?",
+  "c": "Treating the distances between clusters as meaningful",
+  "w": [
+   "Reading the legend that shows study types by shape",
+   "Using the map together with the linked result list",
+   "Noting that the top ten results lie in one region"
+  ],
+  "exp": "Slide 22: “distances between clusters carry no meaning”; the map misleads when projections are read as geography, cluster labels are trusted or prominence is mistaken for importance.",
+  "slide": 22,
+  "ans": 3,
+  "opts": [
+   "Reading the legend that shows study types by shape",
+   "Using the map together with the linked result list",
+   "Noting that the top ten results lie in one region",
+   "Treating the distances between clusters as meaningful"
+  ],
+  "n": 77,
+  "letter": "D"
+ },
+ {
+  "key": "Q90",
+  "level": "Evaluate",
+  "text": "A team ships a UMAP-style document map as the only results display for untrained users doing quick lookups. Judge the decision.",
+  "c": "Not recommended: maps help exploratory tasks with trained users and a link to the list",
+  "w": [
+   "Recommended: maps always beat good text interfaces for the users of a general search service",
+   "Recommended: maps are the best design for quick lookups by users who have had no training",
+   "Not recommended: because maps cannot show clusters of the results to the users of the system"
+  ],
+  "exp": "Slide 22: a map helps when the task is exploratory, users are trained and the map is linked to the list.",
+  "slide": 22,
+  "ans": 1,
+  "opts": [
+   "Recommended: maps always beat good text interfaces for the users of a general search service",
+   "Not recommended: maps help exploratory tasks with trained users and a link to the list",
+   "Recommended: maps are the best design for quick lookups by users who have had no training",
+   "Not recommended: because maps cannot show clusters of the results to the users of the system"
+  ],
+  "n": 78,
+  "letter": "B"
+ },
+ {
+  "key": "Q21",
+  "level": "Understand",
+  "text": "What do Hersh et al. (2000) and Turpin & Scholer (2006) show about offline metrics, according to the evaluation slide?",
+  "c": "Better rankings did not mean better task performance",
+  "w": [
+   "Better rankings always meant faster task completion",
+   "Offline metrics are the only valid way to evaluate an interface",
+   "Task performance depends only on the interface colours"
+  ],
+  "exp": "Slide 24: offline metrics cannot evaluate an interface; better rankings did not mean better task performance.",
+  "slide": 24,
+  "ans": 2,
+  "opts": [
+   "Better rankings always meant faster task completion",
+   "Offline metrics are the only valid way to evaluate an interface",
+   "Better rankings did not mean better task performance",
+   "Task performance depends only on the interface colours"
+  ],
+  "n": 79,
+  "letter": "C"
+ },
+ {
+  "key": "Q30",
+  "level": "Apply",
+  "text": "MedQuery wants to compare two result-page layouts with real users at scale. Which method listed on the evaluation slide fits?",
+  "c": "A/B testing and interleaving",
+  "w": [
+   "Diary studies",
+   "NASA-TLX alone",
+   "Think-aloud with a single participant"
+  ],
+  "exp": "Slide 24: the listed methods include think-aloud, diary studies, lab experiments, A/B and interleaving, crowdsourcing, NASA-TLX and simulated work tasks; A/B and interleaving compare variants with live use.",
+  "slide": 24,
+  "ans": 3,
+  "opts": [
+   "Diary studies",
+   "NASA-TLX alone",
+   "Think-aloud with a single participant",
+   "A/B testing and interleaving"
+  ],
+  "n": 80,
+  "letter": "D"
+ },
+ {
+  "key": "Q68",
+  "level": "Analyze",
+  "text": "Why is dwell time a measure to interpret with caution?",
+  "c": "It depends on length and task",
+  "w": [
+   "It always means that a result is irrelevant",
+   "It cannot be measured",
+   "It measures only the colour of the page"
+  ],
+  "exp": "Slide 24: dwell time suggests likely relevance; the caution is that it depends on length and task.",
+  "slide": 24,
+  "ans": 0,
+  "opts": [
+   "It depends on length and task",
+   "It always means that a result is irrelevant",
+   "It cannot be measured",
+   "It measures only the colour of the page"
+  ],
+  "n": 81,
+  "letter": "A"
+ },
+ {
+  "key": "Q69",
+  "level": "Analyze",
+  "text": "Which measure is closest to user value, and what is its limitation?",
+  "c": "Session success, which is hard to label at scale",
+  "w": [
+   "Time to first click, which is hard to measure",
+   "Abandonment, which is unambiguous",
+   "Task completion time, which is closest to learning"
+  ],
+  "exp": "Slide 24: session success — closest to user value; caution: hard to label at scale.",
+  "slide": 24,
+  "ans": 0,
+  "opts": [
+   "Session success, which is hard to label at scale",
+   "Time to first click, which is hard to measure",
+   "Abandonment, which is unambiguous",
+   "Task completion time, which is closest to learning"
+  ],
+  "n": 82,
+  "letter": "A"
+ },
+ {
+  "key": "Q91",
+  "level": "Evaluate",
+  "text": "A team measures interface success by abandonment alone and treats it as failure. Judge the approach.",
+  "c": "Flawed: abandonment can be failure or a good answer, and is ambiguous with direct answers",
+  "w": [
+   "Sound: abandonment always means that the user failed to find what he or she was looking for",
+   "Sound: abandonment is unambiguous for any interface that shows direct answers to its users",
+   "Flawed: because abandonment is always a sign of a good answer and never a sign of failure"
+  ],
+  "exp": "Slide 24: abandonment — failure, or a good answer; caution: ambiguous with direct answers.",
+  "slide": 24,
+  "ans": 2,
+  "opts": [
+   "Sound: abandonment always means that the user failed to find what he or she was looking for",
+   "Sound: abandonment is unambiguous for any interface that shows direct answers to its users",
+   "Flawed: abandonment can be failure or a good answer, and is ambiguous with direct answers",
+   "Flawed: because abandonment is always a sign of a good answer and never a sign of failure"
+  ],
+  "n": 83,
+  "letter": "C"
+ },
+ {
+  "key": "Q92",
+  "level": "Evaluate",
+  "text": "A team concludes that the interface with the shortest task time is the best for learning tasks. Judge this conclusion.",
+  "c": "Unsafe: faster is not necessarily better for learning",
+  "w": [
+   "Safe: faster is always better for learning",
+   "Safe: task time measures knowledge gained",
+   "Unsafe: task time cannot be measured"
+  ],
+  "exp": "Slide 24: task completion time suggests overall efficiency; caution: faster ≠ better for learning.",
+  "slide": 24,
+  "ans": 0,
+  "opts": [
+   "Unsafe: faster is not necessarily better for learning",
+   "Safe: faster is always better for learning",
+   "Safe: task time measures knowledge gained",
+   "Unsafe: task time cannot be measured"
+  ],
+  "n": 84,
+  "letter": "A"
+ },
+ {
+  "key": "Q22",
+  "level": "Understand",
+  "text": "What should an explanation show first by default in the layered explanation approach?",
+  "c": "One specific reason, as a label or a plain sentence",
+  "w": [
+   "A structured factor chart with the contribution of each of the factors",
+   "The full method documentation, written for people who want to audit it",
+   "A list that shows every one of the ranking features and its weight"
+  ],
+  "exp": "Slide 25: layer 1 is one specific reason by default, layer 2 structured detail on demand (a factor chart), layer 3 method documentation for those who want to audit.",
+  "slide": 25,
+  "ans": 3,
+  "opts": [
+   "A structured factor chart with the contribution of each of the factors",
+   "The full method documentation, written for people who want to audit it",
+   "A list that shows every one of the ranking features and its weight",
+   "One specific reason, as a label or a plain sentence"
+  ],
+  "n": 85,
+  "letter": "D"
+ },
+ {
+  "key": "Q45",
+  "level": "Apply",
+  "text": "MedQuery shows “Ranked 2nd mainly because it is a 2024 meta-analysis that matches all three of your query concepts.” Which layer of explanation is this?",
+  "c": "The first layer: one specific, checkable reason",
+  "w": [
+   "The second layer: a structured factor chart",
+   "The third layer: method documentation",
+   "None, because it is not an explanation"
+  ],
+  "exp": "Slide 25: layer 1 is one specific reason by default, a label or one plain sentence; the factor chart and documentation are layers 2 and 3.",
+  "slide": 25,
+  "ans": 2,
+  "opts": [
+   "The second layer: a structured factor chart",
+   "The third layer: method documentation",
+   "The first layer: one specific, checkable reason",
+   "None, because it is not an explanation"
+  ],
+  "n": 86,
+  "letter": "C"
+ },
+ {
+  "key": "Q70",
+  "level": "Analyze",
+  "text": "Why does the slide call for explanations to be “checkable”?",
+  "c": "Explanations can raise trust whether the AI is right or wrong",
+  "w": [
+   "Explanations always lower the trust of the users in the answers that are shown",
+   "Users never read the explanations that the system shows next to the answer",
+   "Checkable explanations are always shorter than all of the other kinds of explanation"
+  ],
+  "exp": "Slide 25: explanations can raise trust whether the AI is right or wrong (Bansal et al., 2021), so reasons should be checkable.",
+  "slide": 25,
+  "ans": 0,
+  "opts": [
+   "Explanations can raise trust whether the AI is right or wrong",
+   "Explanations always lower the trust of the users in the answers that are shown",
+   "Users never read the explanations that the system shows next to the answer",
+   "Checkable explanations are always shorter than all of the other kinds of explanation"
+  ],
+  "n": 87,
+  "letter": "A"
+ },
+ {
+  "key": "Q93",
+  "level": "Evaluate",
+  "text": "A team shows every result with a full factor chart and method documentation by default. Evaluate this design against the layered approach.",
+  "c": "Overloaded: one specific reason by default, detail on demand and documentation for auditors",
+  "w": [
+   "Ideal: showing more detail by default is always better for the users of the system",
+   "Ideal: the third layer of documentation should be shown first to all of the users",
+   "Overloaded: because explanations should never be shown next to any of the results at all"
+  ],
+  "exp": "Slide 25: layer 1 one specific reason by default; layer 2 structured detail on demand; layer 3 method documentation for those who want to audit.",
+  "slide": 25,
+  "ans": 0,
+  "opts": [
+   "Overloaded: one specific reason by default, detail on demand and documentation for auditors",
+   "Ideal: showing more detail by default is always better for the users of the system",
+   "Ideal: the third layer of documentation should be shown first to all of the users",
+   "Overloaded: because explanations should never be shown next to any of the results at all"
+  ],
+  "n": 88,
+  "letter": "A"
+ },
+ {
+  "key": "Q94",
+  "level": "Evaluate",
+  "text": "A designer reasons that because explanations raise trust, they are always beneficial. Judge this reasoning.",
+  "c": "Incomplete: explanations can raise trust whether the AI is right or wrong, so they must be checkable",
+  "w": [
+   "Complete: trust that is raised by an explanation is always justified for the user of the system",
+   "Complete: explanations lower the trust of the users whenever the AI turns out to be wrong",
+   "Incomplete: because explanations never change the trust of the users in the answers of the AI"
+  ],
+  "exp": "Slide 25: explanations can raise trust whether the AI is right or wrong (Bansal et al., 2021).",
+  "slide": 25,
+  "ans": 1,
+  "opts": [
+   "Complete: trust that is raised by an explanation is always justified for the user of the system",
+   "Incomplete: explanations can raise trust whether the AI is right or wrong, so they must be checkable",
+   "Complete: explanations lower the trust of the users whenever the AI turns out to be wrong",
+   "Incomplete: because explanations never change the trust of the users in the answers of the AI"
+  ],
+  "n": 89,
+  "letter": "B"
+ },
+ {
+  "key": "Q46",
+  "level": "Apply",
+  "text": "A collection’s search box shows nothing useful until a user types a query. Which case-study lesson applies?",
+  "c": "Overview before search (Europeana)",
+  "w": [
+   "Composition is ranking (Google SERP)",
+   "Expose the interpretive knob (LDAvis)",
+   "Support the whole sensemaking loop (IN-SPIRE, Jigsaw)"
+  ],
+  "exp": "Slide 26: Europeana’s “stingy” search box and inconsistent metadata → lesson: overview before search.",
+  "slide": 26,
+  "ans": 0,
+  "opts": [
+   "Overview before search (Europeana)",
+   "Composition is ranking (Google SERP)",
+   "Expose the interpretive knob (LDAvis)",
+   "Support the whole sensemaking loop (IN-SPIRE, Jigsaw)"
+  ],
+  "n": 90,
+  "letter": "A"
+ },
+ {
+  "key": "Q71",
+  "level": "Analyze",
+  "text": "Which system–problem pairing is correct in the case studies?",
+  "c": "PubMed: filters miss not-yet-indexed papers; chat assistants: citations often do not support claims",
+  "w": [
+   "PubMed: citations often do not support claims; chat assistants: filters miss papers",
+   "LDAvis: filters miss papers; Europeana: citations often do not support claims",
+   "Google SERP: map distances over-read; LDAvis: sources recede"
+  ],
+  "exp": "Slide 26: What failed — PubMed: filters miss not-yet-indexed papers; chat assistants: citations often do not support claims.",
+  "slide": 26,
+  "ans": 0,
+  "opts": [
+   "PubMed: filters miss not-yet-indexed papers; chat assistants: citations often do not support claims",
+   "PubMed: citations often do not support claims; chat assistants: filters miss papers",
+   "LDAvis: filters miss papers; Europeana: citations often do not support claims",
+   "Google SERP: map distances over-read; LDAvis: sources recede"
+  ],
+  "n": 91,
+  "letter": "A"
+ },
+ {
+  "key": "Q95",
+  "level": "Evaluate",
+  "text": "A team argues that placing a direct answer above the result list is merely a layout choice. Judge using the Google SERP case.",
+  "c": "Mistaken: composition is ranking, since sources recede and answer errors look authoritative",
+  "w": [
+   "Correct: composition has no effect on ranking, so the layout is only a matter of looks and style",
+   "Correct: sources always become more visible when a direct answer is placed above the list",
+   "Mistaken: because direct answers never speed up the lookups of the users of a search engine"
+  ],
+  "exp": "Slide 26: Google SERP — direct answers speed up lookups, but sources recede and answer errors look authoritative; lesson: composition is ranking.",
+  "slide": 26,
+  "ans": 3,
+  "opts": [
+   "Correct: composition has no effect on ranking, so the layout is only a matter of looks and style",
+   "Correct: sources always become more visible when a direct answer is placed above the list",
+   "Mistaken: because direct answers never speed up the lookups of the users of a search engine",
+   "Mistaken: composition is ranking, since sources recede and answer errors look authoritative"
+  ],
+  "n": 92,
+  "letter": "D"
+ },
+ {
+  "key": "Q96",
+  "level": "Evaluate",
+  "text": "A chat assistant cites a source after every sentence. A team treats every cited sentence as verified. Judge this assumption.",
+  "c": "Unsafe: citations often do not support claims, so claim-level, checkable citations are needed",
+  "w": [
+   "Safe: a citation placed after a sentence always supports the claim that is made in that sentence",
+   "Safe: chat assistants never make claims that would need to be checked against their sources",
+   "Unsafe: because citations should be removed from the answers that chat assistants generate"
+  ],
+  "exp": "Slide 26: chat assistants — citations often do not support claims; lesson: claim-level, checkable citations.",
+  "slide": 26,
+  "ans": 1,
+  "opts": [
+   "Safe: a citation placed after a sentence always supports the claim that is made in that sentence",
+   "Unsafe: citations often do not support claims, so claim-level, checkable citations are needed",
+   "Safe: chat assistants never make claims that would need to be checked against their sources",
+   "Unsafe: because citations should be removed from the answers that chat assistants generate"
+  ],
+  "n": 93,
+  "letter": "B"
+ },
+ {
+  "key": "Q23",
+  "level": "Understand",
+  "text": "What does the future results page look like according to the slide on the future of the results page?",
+  "c": "Generated answers come first for lookups, and the list moves underneath for verifying and exploring",
+  "w": [
+   "The list stays on top of the page, and the generated answer is hidden below the results",
+   "Generated answers replace the verification of sources and the comparison of results entirely",
+   "Every page is identical for every query, with an answer, a list and a map shown together"
+  ],
+  "exp": "Slide 27: generated answers will increasingly come first for lookups; the list moves underneath them.",
+  "slide": 27,
+  "ans": 2,
+  "opts": [
+   "The list stays on top of the page, and the generated answer is hidden below the results",
+   "Generated answers replace the verification of sources and the comparison of results entirely",
+   "Generated answers come first for lookups, and the list moves underneath for verifying and exploring",
+   "Every page is identical for every query, with an answer, a list and a map shown together"
+  ],
+  "n": 94,
+  "letter": "C"
+ },
+ {
+  "key": "Q72",
+  "level": "Analyze",
+  "text": "Which two open problems determine whether answer-first interfaces are safe in high-risk fields such as medicine?",
+  "c": "Provenance and support, and uncertainty",
+  "w": [
+   "Accessibility, and conversation state",
+   "Embedding-space overviews, and generative UI",
+   "Evaluating new interfaces, and immersive retrieval"
+  ],
+  "exp": "Slide 28 (notes): provenance and support and uncertainty will decide whether answer-first interfaces are safe in high-risk domains such as medicine.",
+  "slide": 28,
+  "ans": 0,
+  "opts": [
+   "Provenance and support, and uncertainty",
+   "Accessibility, and conversation state",
+   "Embedding-space overviews, and generative UI",
+   "Evaluating new interfaces, and immersive retrieval"
+  ],
+  "n": 95,
+  "letter": "A"
+ },
+ {
+  "key": "Q97",
+  "level": "Understand",
+  "text": "Which of the following is one of the six open problems for visualization in IR listed on the slide?",
+  "c": "Accessibility: visual IR that works with screen readers, low vision and cognitive load",
+  "w": [
+   "Replacing every ranked list with a tag cloud, so that users scan all the results at one glance",
+   "Returning to command-line Boolean queries, which only the experts of a field can really use",
+   "Removing all of the generated answers from every one of the interfaces of search systems"
+  ],
+  "exp": "Slide 28: provenance and support, uncertainty, embedding-space overviews, evaluating new interfaces, accessibility and conversation state.",
+  "slide": 28,
+  "ans": 3,
+  "opts": [
+   "Replacing every ranked list with a tag cloud, so that users scan all the results at one glance",
+   "Returning to command-line Boolean queries, which only the experts of a field can really use",
+   "Removing all of the generated answers from every one of the interfaces of search systems",
+   "Accessibility: visual IR that works with screen readers, low vision and cognitive load"
+  ],
+  "n": 96,
+  "letter": "D"
+ },
+ {
+  "key": "Q99",
+  "level": "Evaluate",
+  "text": "A future “answer-first” MedQuery shows generated claims with no indication of how many studies support or contradict each. Evaluate this design.",
+  "c": "Weak: the mock-up marks each claim as supported or conflicting, and provenance is an open problem",
+  "w": [
+   "Strong: claims should never show the amount of support that they have from the studies",
+   "Strong: conflicting evidence should be hidden from the clinicians who read the generated answers",
+   "Weak: because answer-first designs never use claims that are based on studies of the topic"
+  ],
+  "exp": "Slides 28–29: the future MedQuery mock-up marks claims as “Supported: 2 RCT subgroups · 1 meta-analysis” or “Conflicting: 1 cohort study”; showing how well each claim is supported is an open challenge.",
+  "slide": 28,
+  "ans": 3,
+  "opts": [
+   "Strong: claims should never show the amount of support that they have from the studies",
+   "Strong: conflicting evidence should be hidden from the clinicians who read the generated answers",
+   "Weak: because answer-first designs never use claims that are based on studies of the topic",
+   "Weak: the mock-up marks each claim as supported or conflicting, and provenance is an open problem"
+  ],
+  "n": 97,
+  "letter": "D"
+ },
+ {
+  "key": "Q44",
+  "level": "Apply",
+  "text": "Which evaluation does the final MedQuery design use, according to the end-to-end design slide?",
+  "c": "Simulated clinical tasks and NASA-TLX",
+  "w": [
+   "Click counts of the clinicians, taken on its own without any other measure",
+   "Offline mean average precision, computed on a fixed set of queries",
+   "Tag clouds that are built from the free comments written by the users"
+  ],
+  "exp": "Slide 29: §10 — evaluate with simulated clinical tasks and NASA-TLX.",
+  "slide": 29,
+  "ans": 3,
+  "opts": [
+   "Click counts of the clinicians, taken on its own without any other measure",
+   "Offline mean average precision, computed on a fixed set of queries",
+   "Tag clouds that are built from the free comments written by the users",
+   "Simulated clinical tasks and NASA-TLX"
+  ],
+  "n": 98,
+  "letter": "D"
+ },
+ {
+  "key": "Q47",
+  "level": "Apply",
+  "text": "Why does MedQuery’s evidence badge use shape, a text label and ordered lightness?",
+  "c": "So it does not rely on colour alone, which helps clinicians with colour-vision deficiency",
+  "w": [
+   "Because area is the most accurate visual channel for showing the type of a study",
+   "Because hue is the best channel that the slides give for ordinal evidence levels",
+   "Because shapes and labels make the page load faster than a coloured badge would"
+  ],
+  "exp": "Slide 29 (notes): the badge encodes type with shape, text label and ordered lightness, so it does not depend on colour alone, for colour-blind clinicians; slide 15 lists ordered lightness for ordinal data.",
+  "slide": 29,
+  "ans": 0,
+  "opts": [
+   "So it does not rely on colour alone, which helps clinicians with colour-vision deficiency",
+   "Because area is the most accurate visual channel for showing the type of a study",
+   "Because hue is the best channel that the slides give for ordinal evidence levels",
+   "Because shapes and labels make the page load faster than a coloured badge would"
+  ],
+  "n": 99,
+  "letter": "A"
+ },
+ {
+  "key": "Q98",
+  "level": "Apply",
+  "text": "A results page can use only one pop-out cue. Which signal do the slide notes suggest is the usual best candidate?",
+  "c": "The match between result text and the query terms",
+  "w": [
+   "The journal’s logo placed on the right of the title of each result",
+   "The publication year of each result, printed in bold red letters",
+   "A flashing banner that says “new” on every one of the recent results"
+  ],
+  "exp": "Slide 30 (notes): spend perception wisely — keep one pop-out cue for the most important signal, often the match of query terms (slide 30: “position and length for what matters; one pop-out cue”).",
+  "slide": 30,
+  "ans": 3,
+  "opts": [
+   "The journal’s logo placed on the right of the title of each result",
+   "The publication year of each result, printed in bold red letters",
+   "A flashing banner that says “new” on every one of the recent results",
+   "The match between result text and the query terms"
+  ],
+  "n": 100,
+  "letter": "D"
+ }
+]
