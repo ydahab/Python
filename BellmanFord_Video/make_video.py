@@ -112,7 +112,7 @@ def draw_graph(d, current=None, dist=None, prev=None, hl=None, path=None, flash=
         text(d, (x, y), n, font(40, "Bold"), tc, "mm")
         if show_dist and dist is not None:
             ds = "∞" if dist[n] == INF else str(dist[n]).replace("-", "−")
-            bx = (x, y + 78)
+            bx = (x, y - 78 if n in ('B', 'E') and pos is POS else y + 78)
             rrect(d, (bx[0] - 34, bx[1] - 20, bx[0] + 34, bx[1] + 20), 12, fill="0B1220", outline=C["teal"] if n == flash else C["line"], width=2)
             text(d, bx, ds, font(26, "Bold"), C["teal"] if n == flash else C["text"], "mm")
 
