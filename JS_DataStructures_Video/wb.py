@@ -149,7 +149,7 @@ def paper_bg():
     d.rectangle([0, 0, W * SS - 1, H * SS - 1], outline=THEME.get("b2", (226, 223, 215)), width=4 * SS)
     return im
 _BG = None
-def render(sc, t, caption=None, fade=0.0):
+def render(sc, t, caption=None, fade=0.0, notext=False, size=None):
     global _BG
     if _BG is None: _BG = paper_bg()
     im = _BG.copy(); d = ImageDraw.Draw(im); pen = None
@@ -175,6 +175,7 @@ def render(sc, t, caption=None, fade=0.0):
             x0, y0, x1, y1 = el.box
             d.rounded_rectangle([(x0 + ox) * SS, (y0 + oy) * SS, (x1 + ox) * SS, (y1 + oy) * SS], 10 * SS, fill=lerp(el.color, ease(p)))
         elif el.kind == "text":
+            if notext: continue
             m = text_mask(el.s, el.fk, el.size); full = m.size[0]
             cw = int(full * p) if p < 1 else full
             if cw > 0:
@@ -188,7 +189,8 @@ def render(sc, t, caption=None, fade=0.0):
         d.polygon([(px + 3 * SS, py + 4 * SS) for px, py in body], fill=(215, 212, 203))
         d.polygon(body, fill=(55, 65, 81)); d.polygon([(x, y), body[0], body[3]], fill=rgb(lerp(c, 1.0)))
         d.line([body[1], (x + 60 * SS, y - 78 * SS)], fill=(55, 65, 81), width=13 * SS)
-    out = im.resize((W, H), Image.LANCZOS)
+    if notext: pen = None
+    out = im.resize(size or (W, H), Image.LANCZOS)
     if caption: cap_bar(out, caption)
     if fade > 0: out = Image.blend(out, Image.new("RGB", (W, H), PAPER), min(1.0, fade))
     return out
