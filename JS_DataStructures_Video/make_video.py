@@ -5,9 +5,11 @@ import sys, subprocess, json
 from multiprocessing import Pool
 from pathlib import Path
 from wb import *
-import scenes as SC
+import os, importlib
+LANG = os.environ.get("WB_LANG", "en")
+SC = importlib.import_module("scenes_ar" if LANG == "ar" else "scenes")
 
-OUT = HERE / "build"; OUT.mkdir(exist_ok=True)
+OUT = HERE / ("build_ar" if LANG == "ar" else "build"); OUT.mkdir(exist_ok=True)
 FADE = 0.35
 
 def build(i):
@@ -59,6 +61,6 @@ if __name__ == "__main__":
     r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(music),
                         "-filter_complex", f"[1:a]volume=0.5,afade=t=in:st=0:d=2,afade=t=out:st={total - 2.5:.2f}:d=2.5,atrim=0:{total:.2f}[a]",
                         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart",
-                        str(HERE / "JS_Objects_Arrays_Whiteboard.mp4")], capture_output=True, text=True)
+                        str(HERE / ("JS_Objects_Arrays_Whiteboard_AR.mp4" if LANG == "ar" else "JS_Objects_Arrays_Whiteboard.mp4"))], capture_output=True, text=True)
     if r.returncode: sys.exit(r.stderr[-2000:])
     print("scenes", len(idx), "duration %.1fs" % total)

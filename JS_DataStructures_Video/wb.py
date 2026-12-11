@@ -6,6 +6,11 @@ W, H, SS, FPS = 1280, 720, 2, 24
 HERE = __import__("pathlib").Path(__file__).resolve().parent
 FONTS = {"hand": str(HERE / "fonts/Intuitive.ttf"), "head": str(HERE / "fonts/AmaticSC-Bold.ttf"),
          "mono": "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"}
+import os, re
+AR_FONTS = {"hand": str(HERE / "fonts/PlaypenAr.ttf"), "head": str(HERE / "fonts/Rakkas-Regular.ttf")}
+AR_SCALE = {"hand": 0.82, "head": 0.72}
+_AR = re.compile("[\u0600-\u06FF]")
+def has_ar(s): return bool(_AR.search(s))
 PAPER = (250, 249, 244)
 COL = dict(ink="1F2937", blue="2563EB", red="DC2626", green="16A34A", orange="EA580C", purple="7C3AED", teal="0D9488",
            yellow="FDE68A", lblue="DBEAFE", pink="FECACA", lgreen="BBF7D0", grey="9CA3AF", lpurple="E9D5FF")
@@ -14,15 +19,22 @@ def lerp(c, a): c = rgb(COL.get(c, c)) if isinstance(c, str) else c; return tupl
 def ease(p): p = max(0.0, min(1.0, p)); return p * p * (3 - 2 * p)
 
 _fc, _mc = {}, {}
-def font(kind, size):
-    k = (kind, size)
-    if k not in _fc: _fc[k] = ImageFont.truetype(FONTS[kind], int(size * SS))
+def font(kind, size, ar=False):
+    k = (kind, size, ar)
+    if k not in _fc:
+        if ar and kind in AR_FONTS:
+            f = ImageFont.truetype(AR_FONTS[kind], int(size * AR_SCALE[kind] * SS), layout_engine=ImageFont.Layout.RAQM)
+            if kind == "hand":
+                try: f.set_variation_by_axes([600])
+                except Exception: pass
+        else: f = ImageFont.truetype(FONTS[kind], int(size * SS))
+        _fc[k] = f
     return _fc[k]
 def text_mask(s, kind, size):
     k = (s, kind, size)
     if k not in _mc:
-        f = font(kind, size); l, t, r, b = f.getbbox(s)
-        m = Image.new("L", (r + 8 * SS, int(size * 1.5 * SS)), 0)
+        f = font(kind, size, has_ar(s)); l, t, r, b = f.getbbox(s)
+        m = Image.new("L", (max(r, 1) + 8 * SS, int(size * 1.5 * SS)), 0)
         ImageDraw.Draw(m).text((2 * SS, int(size * 0.2 * SS)), s, font=f, fill=255)
         _mc[k] = m
     return _mc[k]
@@ -105,9 +117,10 @@ class Beat:
     def under(s, x0, x1, y, **k): return s.path([[(x0, y), ((x0 + x1) / 2, y + 3), (x1, y - 1)]], **k)
     def fill(s, x0, y0, x1, y1, color="yellow", par=False, at=None, dur=0.4):
         return s._add(El("fill", box=(x0, y0, x1, y1), color=color), dur, par, at)
-    def text(s, x, y, st, size=40, kind="hand", color="ink", anchor="l", par=False, at=None, dur=None):
+    def text(s, x, y, st, size=40, kind="hand", color="ink", anchor="l", par=False, at=None, dur=None, mirror=True):
+        if has_ar(st) and mirror and anchor in ("l", "r"): x = W - x; anchor = "r" if anchor == "l" else "l"
         w = text_width(st, kind, size); x0 = x - w / 2 if anchor == "c" else (x - w if anchor == "r" else x)
-        return s._add(El("text", x=x0, y=y, s=st, size=size, fk=kind, color=color, w=w), dur or max(0.35, len(st) * 0.04 * (size / 40) ** 0.5), par, at)
+        return s._add(El("text", x=x0, y=y, s=st, size=size, fk=kind, color=color, w=w, rtl=has_ar(st)), dur or max(0.35, len(st) * 0.04 * (size / 40) ** 0.5), par, at)
     def pop(s, el, dur=0.01):  # make an element visible instantly (still honours t0)
         return el
     def vanish(s, el, at=None): el.vanish = s.cur if at is None else s.start + at
@@ -151,9 +164,10 @@ def render(sc, t, caption=None, fade=0.0):
             m = text_mask(el.s, el.fk, el.size); full = m.size[0]
             cw = int(full * p) if p < 1 else full
             if cw > 0:
-                piece = m.crop((0, 0, cw, m.size[1]))
-                im.paste(Image.new("RGB", piece.size, lerp(el.color, a)), (int((el.x + ox) * SS) - 2 * SS, int((el.y + oy) * SS - el.size * 0.7 * SS)), piece)
-            if p < 1: pen = ((el.x + ox) + cw / SS - 6, el.y + oy + el.size * 0.1, el.color)
+                if el.rtl: piece = m.crop((full - cw, 0, full, m.size[1])); px0 = int((el.x + ox) * SS) - 2 * SS + (full - cw)
+                else: piece = m.crop((0, 0, cw, m.size[1])); px0 = int((el.x + ox) * SS) - 2 * SS
+                im.paste(Image.new("RGB", piece.size, lerp(el.color, a)), (px0, int((el.y + oy) * SS - el.size * 0.7 * SS)), piece)
+            if p < 1: pen = ((el.x + ox) + ((full - cw) if el.rtl else cw) / SS - 6, el.y + oy + el.size * 0.1, el.color)
     if pen:  # marker pen at the drawing point
         x, y, c = pen; x *= SS; y *= SS
         body = [(x + 4 * SS, y - 3 * SS), (x + 20 * SS, y - 36 * SS), (x + 34 * SS, y - 28 * SS), (x + 14 * SS, y + 2 * SS)]
@@ -166,7 +180,12 @@ def render(sc, t, caption=None, fade=0.0):
     return out
 
 def cap_bar(img, s):
-    d = ImageDraw.Draw(img, "RGBA"); f = ImageFont.truetype(FONTS["hand"], 27)
+    d = ImageDraw.Draw(img, "RGBA"); ar = has_ar(s)
+    if ar:
+        f = ImageFont.truetype(AR_FONTS["hand"], 24, layout_engine=ImageFont.Layout.RAQM)
+        try: f.set_variation_by_axes([500])
+        except Exception: pass
+    else: f = ImageFont.truetype(FONTS["hand"], 27)
     words, lines, cur = s.split(), [], ""
     for w in words:
         t = (cur + " " + w).strip()
