@@ -14,6 +14,16 @@ def has_ar(s): return bool(_AR.search(s))
 PAPER = (250, 249, 244)
 COL = dict(ink="1F2937", blue="2563EB", red="DC2626", green="16A34A", orange="EA580C", purple="7C3AED", teal="0D9488",
            yellow="FDE68A", lblue="DBEAFE", pink="FECACA", lgreen="BBF7D0", grey="9CA3AF", lpurple="E9D5FF")
+THEMES = {
+ "whiteboard": {},
+ "dark": dict(paper=(17, 24, 39), b1=(31, 41, 55), b2=(55, 65, 81), col=dict(ink="F3F4F6", blue="60A5FA", red="F87171", green="4ADE80", orange="FB923C", purple="A78BFA", teal="2DD4BF", yellow="854D0E", lblue="1E3A8A", pink="7F1D1D", lgreen="14532D", lpurple="4C1D95", grey="9CA3AF")),
+ "chalk": dict(paper=(30, 58, 50), b1=(120, 85, 50), b2=(150, 110, 70), col=dict(ink="F5F5F0", blue="8EC5FF", red="FF9A9A", green="A8F0B0", orange="FFC48A", purple="D0B4FF", teal="9AF0E0", yellow="6B6A2F", lblue="2F5D7A", pink="6B3A3A", lgreen="2F6B45", lpurple="4B3A6B", grey="B8C4BE")),
+ "notebook": dict(paper=(253, 253, 250), b1=(214, 222, 238), b2=(232, 236, 246), grid=(205, 219, 242), col=dict(ink="1E3A8A", blue="2563EB", red="DC2626", green="15803D", orange="C2410C", purple="6D28D9", teal="0F766E")),
+ "bold": dict(paper=(255, 214, 10), b1=(17, 24, 39), b2=(17, 24, 39), col=dict(ink="111827", blue="1D4ED8", red="B91C1C", green="166534", orange="C2410C", purple="5B21B6", teal="0F766E", yellow="FFFFFF", lblue="BFDBFE", pink="FCA5A5", lgreen="BBF7D0", lpurple="DDD6FE", grey="6B7280")),
+}
+import os as _os
+THEME = THEMES[_os.environ.get("WB_THEME", "whiteboard")]
+if THEME: PAPER = THEME["paper"]; COL.update(THEME["col"])
 def rgb(c): return c if isinstance(c, tuple) else tuple(int(c[i:i + 2], 16) for i in (0, 2, 4))
 def lerp(c, a): c = rgb(COL.get(c, c)) if isinstance(c, str) else c; return tuple(int(PAPER[i] + (c[i] - PAPER[i]) * a) for i in range(3))
 def ease(p): p = max(0.0, min(1.0, p)); return p * p * (3 - 2 * p)
@@ -131,8 +141,12 @@ class Beat:
 # ---------------- rendering ----------------
 def paper_bg():
     im = Image.new("RGB", (W * SS, H * SS), PAPER); d = ImageDraw.Draw(im)
-    d.rectangle([0, 0, W * SS - 1, H * SS - 1], outline=(210, 207, 198), width=10 * SS)
-    d.rectangle([0, 0, W * SS - 1, H * SS - 1], outline=(226, 223, 215), width=4 * SS)
+    if THEME.get("grid"):
+        for x in range(0, W, 32): d.line([(x * SS, 0), (x * SS, H * SS)], fill=THEME["grid"], width=SS)
+        for y in range(0, H, 32): d.line([(0, y * SS), (W * SS, y * SS)], fill=THEME["grid"], width=SS)
+        d.line([(70 * SS, 0), (70 * SS, H * SS)], fill=(240, 150, 150), width=2 * SS)
+    d.rectangle([0, 0, W * SS - 1, H * SS - 1], outline=THEME.get("b1", (210, 207, 198)), width=10 * SS)
+    d.rectangle([0, 0, W * SS - 1, H * SS - 1], outline=THEME.get("b2", (226, 223, 215)), width=4 * SS)
     return im
 _BG = None
 def render(sc, t, caption=None, fade=0.0):
