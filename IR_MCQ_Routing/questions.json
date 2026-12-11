@@ -1,0 +1,2355 @@
+[
+ {
+  "idx": 24,
+  "lv": 2,
+  "text": "According to the roadmap, which protocols handle intra-ISP routing and routing among ISPs?",
+  "c": "OSPF for intra-ISP routing and BGP for routing among ISPs",
+  "w": [
+   "BGP for intra-ISP routing and OSPF for routing among ISPs",
+   "SNMP for intra-ISP routing and ICMP for routing among ISPs",
+   "OpenFlow for both intra-ISP routing and routing among ISPs"
+  ],
+  "exp": "Slide 3: roadmap items: intra-ISP routing: OSPF; routing among ISPs: BGP.",
+  "slide": 3,
+  "ans": 0,
+  "opts": [
+   "OSPF for intra-ISP routing and BGP for routing among ISPs",
+   "BGP for intra-ISP routing and OSPF for routing among ISPs",
+   "SNMP for intra-ISP routing and ICMP for routing among ISPs",
+   "OpenFlow for both intra-ISP routing and routing among ISPs"
+  ],
+  "n": 1,
+  "letter": "A"
+ },
+ {
+  "idx": 0,
+  "lv": 2,
+  "text": "What are the two approaches to structuring the network control plane named on slide 4?",
+  "c": "Per-router control and logically centralized control (SDN)",
+  "w": [
+   "Hardware control and software control inside each of the routers",
+   "Link-state control and packet-switched control across the links",
+   "Static control and dynamic control that is applied at the hosts"
+  ],
+  "exp": "Slide 4: two approaches to structuring the network control plane: per-router control (traditional) and logically centralized control (software defined networking).",
+  "slide": 4,
+  "ans": 0,
+  "opts": [
+   "Per-router control and logically centralized control (SDN)",
+   "Hardware control and software control inside each of the routers",
+   "Link-state control and packet-switched control across the links",
+   "Static control and dynamic control that is applied at the hosts"
+  ],
+  "n": 2,
+  "letter": "A"
+ },
+ {
+  "idx": 1,
+  "lv": 2,
+  "text": "How does the slide distinguish forwarding from routing?",
+  "c": "Forwarding moves packets to an output; routing determines the source-to-destination route",
+  "w": [
+   "Forwarding determines the source-to-destination route; routing moves packets to an output",
+   "Both terms mean choosing the output link for each arriving packet",
+   "Forwarding is done only by hosts, and routing is done only by links"
+  ],
+  "exp": "Slide 4: forwarding: move packets from the router’s input to the appropriate router output (data plane); routing: determine the route taken by packets from source to destination (control plane).",
+  "slide": 4,
+  "ans": 1,
+  "opts": [
+   "Forwarding determines the source-to-destination route; routing moves packets to an output",
+   "Forwarding moves packets to an output; routing determines the source-to-destination route",
+   "Both terms mean choosing the output link for each arriving packet",
+   "Forwarding is done only by hosts, and routing is done only by links"
+  ],
+  "n": 3,
+  "letter": "B"
+ },
+ {
+  "idx": 2,
+  "lv": 2,
+  "text": "In the per-router control plane, where does the routing algorithm run?",
+  "c": "In components inside each and every router, which interact",
+  "w": [
+   "In one remote server that every router must contact for routes",
+   "In the end hosts located at the edge of the network only",
+   "In the physical layer of each of the links between routers"
+  ],
+  "exp": "Slide 5: individual routing algorithm components in each and every router interact in the control plane.",
+  "slide": 5,
+  "ans": 3,
+  "opts": [
+   "In one remote server that every router must contact for routes",
+   "In the end hosts located at the edge of the network only",
+   "In the physical layer of each of the links between routers",
+   "In components inside each and every router, which interact"
+  ],
+  "n": 4,
+  "letter": "D"
+ },
+ {
+  "idx": 3,
+  "lv": 2,
+  "text": "In the SDN control plane, what does the remote controller do?",
+  "c": "It computes forwarding tables and installs them in routers",
+  "w": [
+   "It forwards each packet itself instead of the routers",
+   "It measures the cost of each link and sends it to the hosts",
+   "It runs the routing algorithm inside each router’s hardware"
+  ],
+  "exp": "Slide 6: the remote controller computes and installs forwarding tables in routers.",
+  "slide": 6,
+  "ans": 0,
+  "opts": [
+   "It computes forwarding tables and installs them in routers",
+   "It forwards each packet itself instead of the routers",
+   "It measures the cost of each link and sends it to the hosts",
+   "It runs the routing algorithm inside each router’s hardware"
+  ],
+  "n": 5,
+  "letter": "A"
+ },
+ {
+  "idx": 4,
+  "lv": 2,
+  "text": "What is the goal of a routing protocol?",
+  "c": "To determine “good” paths from sending hosts to the receiving host",
+  "w": [
+   "To store a copy of every packet that passes through each router",
+   "To assign IP addresses to all of the hosts that are in the network",
+   "To remove all of the links that carry any heavy traffic at all"
+  ],
+  "exp": "Slide 9: routing protocol goal: determine “good” paths (equivalently, routes) from sending hosts to the receiving host, through the network of routers.",
+  "slide": 9,
+  "ans": 3,
+  "opts": [
+   "To store a copy of every packet that passes through each router",
+   "To assign IP addresses to all of the hosts that are in the network",
+   "To remove all of the links that carry any heavy traffic at all",
+   "To determine “good” paths from sending hosts to the receiving host"
+  ],
+  "n": 6,
+  "letter": "D"
+ },
+ {
+  "idx": 5,
+  "lv": 2,
+  "text": "What is a path, according to the slides?",
+  "c": "The sequence of routers traversed from source host to destination host",
+  "w": [
+   "A single link that directly joins two neighboring routers together",
+   "The complete set of all routers that belong to one single ISP",
+   "The time that a packet spends waiting in a router’s output queue"
+  ],
+  "exp": "Slide 9: path: the sequence of routers packets traverse from a given initial source host to the final destination host.",
+  "slide": 9,
+  "ans": 2,
+  "opts": [
+   "A single link that directly joins two neighboring routers together",
+   "The complete set of all routers that belong to one single ISP",
+   "The sequence of routers traversed from source host to destination host",
+   "The time that a packet spends waiting in a router’s output queue"
+  ],
+  "n": 7,
+  "letter": "C"
+ },
+ {
+  "idx": 6,
+  "lv": 2,
+  "text": "Which of these can “good” mean for a path?",
+  "c": "Least cost, fastest, or least congested",
+  "w": [
+   "Shortest packets, oldest routers, or smallest ISP",
+   "Most hops, most routers, or most links",
+   "Highest cost, slowest, or most congested"
+  ],
+  "exp": "Slide 9: “good” can mean least “cost”, “fastest” or “least congested”.",
+  "slide": 9,
+  "ans": 2,
+  "opts": [
+   "Shortest packets, oldest routers, or smallest ISP",
+   "Most hops, most routers, or most links",
+   "Least cost, fastest, or least congested",
+   "Highest cost, slowest, or most congested"
+  ],
+  "n": 8,
+  "letter": "C"
+ },
+ {
+  "idx": 7,
+  "lv": 2,
+  "text": "In the graph abstraction G = (N, E), what do N and E represent?",
+  "c": "N is the set of routers and E is the set of links",
+  "w": [
+   "N is the set of links and E is the set of routers",
+   "N is the set of hosts and E is the set of ISPs",
+   "N is the set of costs and E is the set of paths"
+  ],
+  "exp": "Slide 10: N: the set of routers; E: the set of links.",
+  "slide": 10,
+  "ans": 1,
+  "opts": [
+   "N is the set of links and E is the set of routers",
+   "N is the set of routers and E is the set of links",
+   "N is the set of hosts and E is the set of ISPs",
+   "N is the set of costs and E is the set of paths"
+  ],
+  "n": 9,
+  "letter": "B"
+ },
+ {
+  "idx": 8,
+  "lv": 2,
+  "text": "What does the notation c(a,b) denote in the graph abstraction?",
+  "c": "The cost of the direct link connecting a and b",
+  "w": [
+   "The shortest path cost from a to b through all nodes",
+   "The number of links between a and b",
+   "The total traffic carried by the router a"
+  ],
+  "exp": "Slide 10: c a,b is the cost of the direct link connecting a and b, e.g., c w,z = 5 and c u,z = ∞.",
+  "slide": 10,
+  "ans": 3,
+  "opts": [
+   "The shortest path cost from a to b through all nodes",
+   "The number of links between a and b",
+   "The total traffic carried by the router a",
+   "The cost of the direct link connecting a and b"
+  ],
+  "n": 10,
+  "letter": "D"
+ },
+ {
+  "idx": 9,
+  "lv": 2,
+  "text": "Who defines the link costs, and how might they be defined?",
+  "c": "The network operator, e.g., always 1, or inversely related to bandwidth",
+  "w": [
+   "The hosts, always equal to the packet length measured in bytes",
+   "The routers, always directly proportional to the link bandwidth",
+   "The ISP’s customers, always equal to the age of the link in use"
+  ],
+  "exp": "Slide 10: cost is defined by the network operator: could always be 1, or inversely related to bandwidth, or inversely related to congestion.",
+  "slide": 10,
+  "ans": 0,
+  "opts": [
+   "The network operator, e.g., always 1, or inversely related to bandwidth",
+   "The hosts, always equal to the packet length measured in bytes",
+   "The routers, always directly proportional to the link bandwidth",
+   "The ISP’s customers, always equal to the age of the link in use"
+  ],
+  "n": 11,
+  "letter": "A"
+ },
+ {
+  "idx": 10,
+  "lv": 2,
+  "text": "What do “global” routing algorithms assume?",
+  "c": "All routers have complete topology and link cost information",
+  "w": [
+   "Routers initially know only the link costs to attached neighbors",
+   "Routers know nothing at all about the link costs in the network",
+   "Only one single router in the network knows the whole topology"
+  ],
+  "exp": "Slide 11: global: all routers have complete topology and link cost info — “link state” algorithms.",
+  "slide": 11,
+  "ans": 3,
+  "opts": [
+   "Routers initially know only the link costs to attached neighbors",
+   "Routers know nothing at all about the link costs in the network",
+   "Only one single router in the network knows the whole topology",
+   "All routers have complete topology and link cost information"
+  ],
+  "n": 12,
+  "letter": "D"
+ },
+ {
+  "idx": 11,
+  "lv": 2,
+  "text": "How do “decentralized” routing algorithms compute routes?",
+  "c": "By iterative computation and exchange of information with neighbors",
+  "w": [
+   "By one single router that computes every route for the network",
+   "By reading the topology from a central table that all routers share",
+   "By broadcasting every one of the link costs to all routers at once"
+  ],
+  "exp": "Slide 11: decentralized: an iterative process of computation, exchange of info with neighbors; routers initially only know link costs to attached neighbors — “distance vector” algorithms.",
+  "slide": 11,
+  "ans": 1,
+  "opts": [
+   "By one single router that computes every route for the network",
+   "By iterative computation and exchange of information with neighbors",
+   "By reading the topology from a central table that all routers share",
+   "By broadcasting every one of the link costs to all routers at once"
+  ],
+  "n": 13,
+  "letter": "B"
+ },
+ {
+  "idx": 12,
+  "lv": 2,
+  "text": "What is the difference between dynamic and static routing in the classification slide?",
+  "c": "Dynamic: routes change more quickly; static: they change slowly",
+  "w": [
+   "Dynamic: routes never change at all; static: they change every second",
+   "Dynamic: routes are found by hosts; static: they are found by routers",
+   "Dynamic and static differ only in how the link cost is defined"
+  ],
+  "exp": "Slide 11: static: routes change slowly over time; dynamic: routes change more quickly, with periodic updates or in response to link cost changes.",
+  "slide": 11,
+  "ans": 2,
+  "opts": [
+   "Dynamic: routes never change at all; static: they change every second",
+   "Dynamic: routes are found by hosts; static: they are found by routers",
+   "Dynamic: routes change more quickly; static: they change slowly",
+   "Dynamic and static differ only in how the link cost is defined"
+  ],
+  "n": 14,
+  "letter": "C"
+ },
+ {
+  "idx": 13,
+  "lv": 2,
+  "text": "How does Dijkstra’s link-state algorithm learn the network topology and link costs?",
+  "c": "Through a “link state broadcast”, so all nodes hold the same information",
+  "w": [
+   "Through a request that is sent to each neighbor, one after another",
+   "By guessing the link costs from the delays that packets experience",
+   "By reading the costs from the hosts that sit at the edge of the network"
+  ],
+  "exp": "Slide 13: centralized: topology and link costs known to all nodes, accomplished via link state broadcast; all nodes have the same info.",
+  "slide": 13,
+  "ans": 3,
+  "opts": [
+   "Through a request that is sent to each neighbor, one after another",
+   "By guessing the link costs from the delays that packets experience",
+   "By reading the costs from the hosts that sit at the edge of the network",
+   "Through a “link state broadcast”, so all nodes hold the same information"
+  ],
+  "n": 15,
+  "letter": "D"
+ },
+ {
+  "idx": 14,
+  "lv": 2,
+  "text": "What does Dijkstra’s algorithm compute?",
+  "c": "The least-cost paths from one source to all other nodes, giving its forwarding table",
+  "w": [
+   "The least-cost path between every pair of nodes, all at the same time",
+   "The path with the smallest number of nodes between two given nodes",
+   "The cost of the single most expensive link found in the network"
+  ],
+  "exp": "Slide 13: computes least-cost paths from one node (“source”) to all other nodes and gives the forwarding table for that node.",
+  "slide": 13,
+  "ans": 0,
+  "opts": [
+   "The least-cost paths from one source to all other nodes, giving its forwarding table",
+   "The least-cost path between every pair of nodes, all at the same time",
+   "The path with the smallest number of nodes between two given nodes",
+   "The cost of the single most expensive link found in the network"
+  ],
+  "n": 16,
+  "letter": "A"
+ },
+ {
+  "idx": 15,
+  "lv": 2,
+  "text": "What does it mean that Dijkstra’s algorithm is iterative?",
+  "c": "After k iterations it knows the least-cost paths to k destinations",
+  "w": [
+   "After a single iteration it already knows every least-cost path",
+   "It repeats until the link costs in the network stop changing",
+   "It must be restarted at every other node in turn to finish"
+  ],
+  "exp": "Slide 13: iterative: after k iterations, know the least-cost path to k destinations.",
+  "slide": 13,
+  "ans": 2,
+  "opts": [
+   "After a single iteration it already knows every least-cost path",
+   "It repeats until the link costs in the network stop changing",
+   "After k iterations it knows the least-cost paths to k destinations",
+   "It must be restarted at every other node in turn to finish"
+  ],
+  "n": 17,
+  "letter": "C"
+ },
+ {
+  "idx": 16,
+  "lv": 2,
+  "text": "In Dijkstra’s algorithm, what is D(v)?",
+  "c": "The current estimate of the least-cost path cost from the source to v",
+  "w": [
+   "The direct link cost from the source to each one of its neighbors",
+   "The number of hops that lie between the source and the node v",
+   "The set of the nodes whose least-cost paths are already known"
+  ],
+  "exp": "Slide 13: D(v): current estimate of the cost of the least-cost path from the source to destination v.",
+  "slide": 13,
+  "ans": 0,
+  "opts": [
+   "The current estimate of the least-cost path cost from the source to v",
+   "The direct link cost from the source to each one of its neighbors",
+   "The number of hops that lie between the source and the node v",
+   "The set of the nodes whose least-cost paths are already known"
+  ],
+  "n": 18,
+  "letter": "A"
+ },
+ {
+  "idx": 17,
+  "lv": 2,
+  "text": "In Dijkstra’s algorithm, what is p(v)?",
+  "c": "The predecessor node on the path from the source to v",
+  "w": [
+   "The priority that the node v is given inside of the queue",
+   "The cost of the one link that enters the node v from its neighbor",
+   "The number of different paths that lead from the source to v"
+  ],
+  "exp": "Slide 13: p(v): predecessor node along the path from the source to v.",
+  "slide": 13,
+  "ans": 2,
+  "opts": [
+   "The priority that the node v is given inside of the queue",
+   "The cost of the one link that enters the node v from its neighbor",
+   "The predecessor node on the path from the source to v",
+   "The number of different paths that lead from the source to v"
+  ],
+  "n": 19,
+  "letter": "C"
+ },
+ {
+  "idx": 18,
+  "lv": 2,
+  "text": "In Dijkstra’s algorithm, what does the set N' contain?",
+  "c": "The nodes whose least-cost path is definitively known",
+  "w": [
+   "The nodes that are directly adjacent to the source node only",
+   "The nodes that have the highest current D(v) estimates of all",
+   "The nodes that have not been examined by the algorithm so far"
+  ],
+  "exp": "Slide 13: N': set of nodes whose least-cost path is definitively known.",
+  "slide": 13,
+  "ans": 3,
+  "opts": [
+   "The nodes that are directly adjacent to the source node only",
+   "The nodes that have the highest current D(v) estimates of all",
+   "The nodes that have not been examined by the algorithm so far",
+   "The nodes whose least-cost path is definitively known"
+  ],
+  "n": 20,
+  "letter": "D"
+ },
+ {
+  "idx": 19,
+  "lv": 2,
+  "text": "How does Dijkstra’s initialization set D(v) for each node v?",
+  "c": "D(v) = c(u,v) if v is adjacent to u; else infinity",
+  "w": [
+   "D(v) = 0 for every single node v that is in the network",
+   "D(v) = infinity for each and every direct neighbor of the node u",
+   "D(v) = the number of hops that separate the node u from v"
+  ],
+  "exp": "Slide 14: if v is adjacent to u then D(v) = c u,v, else D(v) = ∞ (u initially knows the direct-path cost only to its direct neighbors).",
+  "slide": 14,
+  "ans": 2,
+  "opts": [
+   "D(v) = 0 for every single node v that is in the network",
+   "D(v) = infinity for each and every direct neighbor of the node u",
+   "D(v) = c(u,v) if v is adjacent to u; else infinity",
+   "D(v) = the number of hops that separate the node u from v"
+  ],
+  "n": 21,
+  "letter": "C"
+ },
+ {
+  "idx": 20,
+  "lv": 2,
+  "text": "What update does Dijkstra’s loop apply after adding node w to N'?",
+  "c": "D(v) = min(D(v), D(w) + c(w,v)) for v adjacent to w, not in N'",
+  "w": [
+   "D(v) = D(w) + c(w,v) for every one of the nodes in the network",
+   "D(v) = max(D(v), D(w) + c(w,v)) for all of the nodes v in N'",
+   "D(w) = min(D(v)) taken over all of the nodes that are in N'"
+  ],
+  "exp": "Slide 14: update D(v) for all v adjacent to w and not in N': D(v) = min(D(v), D(w) + c w,v).",
+  "slide": 14,
+  "ans": 2,
+  "opts": [
+   "D(v) = D(w) + c(w,v) for every one of the nodes in the network",
+   "D(v) = max(D(v), D(w) + c(w,v)) for all of the nodes v in N'",
+   "D(v) = min(D(v), D(w) + c(w,v)) for v adjacent to w, not in N'",
+   "D(w) = min(D(v)) taken over all of the nodes that are in N'"
+  ],
+  "n": 22,
+  "letter": "C"
+ },
+ {
+  "idx": 21,
+  "lv": 2,
+  "text": "What does the Bellman-Ford equation state?",
+  "c": "Dx(y) = min over neighbors v of { c(x,v) + Dv(y) }",
+  "w": [
+   "Dx(y) = max over neighbors v of { c(x,v) + Dv(y) }",
+   "Dx(y) = sum over neighbors v of { c(x,v) }",
+   "Dx(y) = min over all nodes y of { Dv(y) }"
+  ],
+  "exp": "Slide 32: let Dx(y) be the cost of the least-cost path from x to y; then Dx(y) = min v { c x,v + Dv(y) }, the min taken over all neighbors v of x.",
+  "slide": 32,
+  "ans": 2,
+  "opts": [
+   "Dx(y) = max over neighbors v of { c(x,v) + Dv(y) }",
+   "Dx(y) = sum over neighbors v of { c(x,v) }",
+   "Dx(y) = min over neighbors v of { c(x,v) + Dv(y) }",
+   "Dx(y) = min over all nodes y of { Dv(y) }"
+  ],
+  "n": 23,
+  "letter": "C"
+ },
+ {
+  "idx": 22,
+  "lv": 2,
+  "text": "What is the key idea of the distance vector algorithm?",
+  "c": "Each node sends its own distance vector estimate to neighbors from time to time",
+  "w": [
+   "Each node broadcasts the full network topology to all of the nodes",
+   "Each node waits until a central controller hands it its routes",
+   "Each node computes its routes without exchanging any message"
+  ],
+  "exp": "Slide 34: key idea: from time to time, each node sends its own distance vector estimate to its neighbors; the estimates converge to the actual least cost.",
+  "slide": 34,
+  "ans": 3,
+  "opts": [
+   "Each node broadcasts the full network topology to all of the nodes",
+   "Each node waits until a central controller hands it its routes",
+   "Each node computes its routes without exchanging any message",
+   "Each node sends its own distance vector estimate to neighbors from time to time"
+  ],
+  "n": 24,
+  "letter": "D"
+ },
+ {
+  "idx": 23,
+  "lv": 2,
+  "text": "What does it mean that the DV algorithm is “self-stopping”?",
+  "c": "Each node notifies neighbors only when its DV changes; otherwise nothing happens",
+  "w": [
+   "The algorithm stops after a fixed number of iterations have run",
+   "The algorithm stops only when the central controller says so",
+   "Each node sends its updates at fixed intervals and never stops"
+  ],
+  "exp": "Slide 35: distributed, self-stopping: each node notifies neighbors only when its DV changes; if no notification is received, no actions are taken.",
+  "slide": 35,
+  "ans": 0,
+  "opts": [
+   "Each node notifies neighbors only when its DV changes; otherwise nothing happens",
+   "The algorithm stops after a fixed number of iterations have run",
+   "The algorithm stops only when the central controller says so",
+   "Each node sends its updates at fixed intervals and never stops"
+  ],
+  "n": 25,
+  "letter": "A"
+ },
+ {
+  "idx": 40,
+  "lv": 3,
+  "text": "How many nodes and how many links does the graph on slide 10 have?",
+  "c": "6 nodes and 9 links",
+  "w": [
+   "6 nodes and 6 links",
+   "9 nodes and 6 links",
+   "5 nodes and 9 links"
+  ],
+  "exp": "Slide 10: N = {u, v, w, x, y, z} has 6 routers and E lists 9 links: (u,v), (u,x), (v,x), (v,w), (x,w), (x,y), (w,y), (w,z), (y,z).",
+  "fx": {
+   "fixed": [
+    "6 nodes and 9 links",
+    "6 nodes and 6 links",
+    "9 nodes and 6 links",
+    "5 nodes and 9 links"
+   ],
+   "ans": 0
+  },
+  "slide": 10,
+  "ans": 0,
+  "opts": [
+   "6 nodes and 9 links",
+   "6 nodes and 6 links",
+   "9 nodes and 6 links",
+   "5 nodes and 9 links"
+  ],
+  "n": 26,
+  "letter": "A"
+ },
+ {
+  "idx": 41,
+  "lv": 3,
+  "text": "On slide 10, what is the cost c(u,z)?",
+  "c": "Infinity, as u and z are not directly connected",
+  "w": [
+   "5, which is the very same value as c(w,z) on the slide",
+   "0, because u and z are two nodes of one single graph",
+   "1, which is the default link cost in every graph of this kind"
+  ],
+  "exp": "Slide 10: e.g., c w,z = 5 and c u,z = ∞; the cost is ∞ when two nodes are not direct neighbors (slide 13).",
+  "slide": 10,
+  "ans": 1,
+  "opts": [
+   "5, which is the very same value as c(w,z) on the slide",
+   "Infinity, as u and z are not directly connected",
+   "0, because u and z are two nodes of one single graph",
+   "1, which is the default link cost in every graph of this kind"
+  ],
+  "n": 27,
+  "letter": "B"
+ },
+ {
+  "idx": 42,
+  "lv": 3,
+  "text": "A network operator wants low cost for high-bandwidth links. Which cost definition from the slides fits?",
+  "c": "A cost inversely related to bandwidth",
+  "w": [
+   "A cost that is always 1 for every link",
+   "A cost directly related to bandwidth",
+   "A cost equal to the number of routers"
+  ],
+  "exp": "Slide 10: cost may be inversely related to bandwidth, so a high-bandwidth link gets a low cost.",
+  "slide": 10,
+  "ans": 1,
+  "opts": [
+   "A cost that is always 1 for every link",
+   "A cost inversely related to bandwidth",
+   "A cost directly related to bandwidth",
+   "A cost equal to the number of routers"
+  ],
+  "n": 28,
+  "letter": "B"
+ },
+ {
+  "idx": 43,
+  "lv": 3,
+  "text": "A router knows the complete topology and all link costs. Which class of algorithm is it running?",
+  "c": "A link-state algorithm",
+  "w": [
+   "A distance vector algorithm",
+   "A static algorithm that never changes routes",
+   "A decentralized algorithm"
+  ],
+  "exp": "Slide 11: global: all routers have complete topology and link cost info — “link state” algorithms.",
+  "slide": 11,
+  "ans": 2,
+  "opts": [
+   "A distance vector algorithm",
+   "A static algorithm that never changes routes",
+   "A link-state algorithm",
+   "A decentralized algorithm"
+  ],
+  "n": 29,
+  "letter": "C"
+ },
+ {
+  "idx": 44,
+  "lv": 3,
+  "text": "A router initially knows only the link costs to its attached neighbors. Which class of algorithm is it running?",
+  "c": "A distance vector algorithm",
+  "w": [
+   "A link-state algorithm",
+   "A global algorithm",
+   "An algorithm with no message exchange"
+  ],
+  "exp": "Slide 11: decentralized: routers initially only know link costs to attached neighbors — “distance vector” algorithms.",
+  "slide": 11,
+  "ans": 3,
+  "opts": [
+   "A link-state algorithm",
+   "A global algorithm",
+   "An algorithm with no message exchange",
+   "A distance vector algorithm"
+  ],
+  "n": 30,
+  "letter": "D"
+ },
+ {
+  "idx": 48,
+  "lv": 3,
+  "text": "After Dijkstra’s algorithm has run for 4 iterations, to how many destinations does it know the least-cost path?",
+  "c": "4 destinations",
+  "w": [
+   "2 destinations",
+   "3 destinations",
+   "All destinations"
+  ],
+  "exp": "Slide 13: iterative: after k iterations, know the least-cost path to k destinations.",
+  "fx": {
+   "fixed": [
+    "2 destinations",
+    "3 destinations",
+    "4 destinations",
+    "All destinations"
+   ],
+   "ans": 2
+  },
+  "slide": 13,
+  "ans": 2,
+  "opts": [
+   "2 destinations",
+   "3 destinations",
+   "4 destinations",
+   "All destinations"
+  ],
+  "n": 31,
+  "letter": "C"
+ },
+ {
+  "idx": 25,
+  "lv": 3,
+  "text": "In the Dijkstra example from source u, what are D(v), D(w) and D(x) after initialization?",
+  "c": "D(v) = 2, D(w) = 5, D(x) = 1",
+  "w": [
+   "D(v) = 1, D(w) = 2, D(x) = 5",
+   "D(v) = ∞, D(w) = 5, D(x) = 1",
+   "D(v) = 2, D(w) = ∞, D(x) = 3"
+  ],
+  "exp": "Slide 15: initialization: for all adjacent nodes, D(a) = c u,a, which gives 2 for v, 5 for w and 1 for x (y and z are ∞).",
+  "fx": {
+   "fixed": [
+    "D(v) = 2, D(w) = 5, D(x) = 1",
+    "D(v) = 1, D(w) = 2, D(x) = 5",
+    "D(v) = ∞, D(w) = 5, D(x) = 1",
+    "D(v) = 2, D(w) = ∞, D(x) = 3"
+   ],
+   "ans": 0
+  },
+  "slide": 15,
+  "ans": 0,
+  "opts": [
+   "D(v) = 2, D(w) = 5, D(x) = 1",
+   "D(v) = 1, D(w) = 2, D(x) = 5",
+   "D(v) = ∞, D(w) = 5, D(x) = 1",
+   "D(v) = 2, D(w) = ∞, D(x) = 3"
+  ],
+  "n": 32,
+  "letter": "A"
+ },
+ {
+  "idx": 26,
+  "lv": 3,
+  "text": "After initialization in that example, which node is added to N' first?",
+  "c": "x",
+  "w": [
+   "v",
+   "w",
+   "y"
+  ],
+  "exp": "Slides 16–17: find a not in N' such that D(a) is a minimum; D(x) = 1 is the smallest, so x is added, giving N' = {u, x}.",
+  "fx": {
+   "fixed": [
+    "v",
+    "w",
+    "x",
+    "y"
+   ],
+   "ans": 2
+  },
+  "slide": 16,
+  "ans": 2,
+  "opts": [
+   "v",
+   "w",
+   "x",
+   "y"
+  ],
+  "n": 33,
+  "letter": "C"
+ },
+ {
+  "idx": 27,
+  "lv": 3,
+  "text": "In the example, after x is added to N', what is the new D(w)?",
+  "c": "4",
+  "w": [
+   "3",
+   "5",
+   "6"
+  ],
+  "exp": "Slide 17: D(w) = min(D(w), D(x) + c x,w) = min(5, 1+3) = 4.",
+  "fx": {
+   "fixed": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "ans": 1
+  },
+  "slide": 17,
+  "ans": 1,
+  "opts": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "n": 34,
+  "letter": "B"
+ },
+ {
+  "idx": 28,
+  "lv": 3,
+  "text": "After x is added, what is the new D(y)?",
+  "c": "2",
+  "w": [
+   "1",
+   "3",
+   "∞"
+  ],
+  "exp": "Slide 17: D(y) = min(D(y), D(x) + c x,y) = min(∞, 1+1) = 2.",
+  "fx": {
+   "fixed": [
+    "1",
+    "2",
+    "3",
+    "∞"
+   ],
+   "ans": 1
+  },
+  "slide": 17,
+  "ans": 1,
+  "opts": [
+   "1",
+   "2",
+   "3",
+   "∞"
+  ],
+  "n": 35,
+  "letter": "B"
+ },
+ {
+  "idx": 31,
+  "lv": 3,
+  "text": "In what order are nodes added to N' in the example, starting from u?",
+  "c": "u, x, y, v, w, z",
+  "w": [
+   "u, v, w, x, y, z",
+   "u, x, v, y, w, z",
+   "u, y, x, v, w, z"
+  ],
+  "exp": "Slides 17–24: N' grows as ux, uxy, uxyv, uxyvw and finally uxyvwz.",
+  "fx": {
+   "fixed": [
+    "u, v, w, x, y, z",
+    "u, x, y, v, w, z",
+    "u, x, v, y, w, z",
+    "u, y, x, v, w, z"
+   ],
+   "ans": 1
+  },
+  "slide": 17,
+  "ans": 1,
+  "opts": [
+   "u, v, w, x, y, z",
+   "u, x, y, v, w, z",
+   "u, x, v, y, w, z",
+   "u, y, x, v, w, z"
+  ],
+  "n": 36,
+  "letter": "B"
+ },
+ {
+  "idx": 29,
+  "lv": 3,
+  "text": "After y is added to N', what is the new D(w)?",
+  "c": "3",
+  "w": [
+   "2",
+   "4",
+   "5"
+  ],
+  "exp": "Slide 19: D(w) = min(D(w), D(y) + c y,w) = min(4, 2+1) = 3.",
+  "fx": {
+   "fixed": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "ans": 1
+  },
+  "slide": 19,
+  "ans": 1,
+  "opts": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "n": 37,
+  "letter": "B"
+ },
+ {
+  "idx": 30,
+  "lv": 3,
+  "text": "After y is added to N', what is the new D(z)?",
+  "c": "4",
+  "w": [
+   "2",
+   "3",
+   "∞"
+  ],
+  "exp": "Slide 19: D(z) = min(D(z), D(y) + c y,z) = min(∞, 2+2) = 4.",
+  "fx": {
+   "fixed": [
+    "2",
+    "3",
+    "4",
+    "∞"
+   ],
+   "ans": 2
+  },
+  "slide": 19,
+  "ans": 2,
+  "opts": [
+   "2",
+   "3",
+   "4",
+   "∞"
+  ],
+  "n": 38,
+  "letter": "C"
+ },
+ {
+  "idx": 32,
+  "lv": 3,
+  "text": "At the end of the example, what is the least cost from u to w and its predecessor?",
+  "c": "Cost 3, with predecessor y",
+  "w": [
+   "Cost 4, with predecessor x",
+   "Cost 5, with predecessor u",
+   "Cost 3, with predecessor x"
+  ],
+  "exp": "Slides 21–26: D(w) = 3 with p(w) = y, so the least-cost path to w is u, x, y, w.",
+  "fx": {
+   "fixed": [
+    "Cost 3, with predecessor y",
+    "Cost 4, with predecessor x",
+    "Cost 5, with predecessor u",
+    "Cost 3, with predecessor x"
+   ],
+   "ans": 0
+  },
+  "slide": 21,
+  "ans": 0,
+  "opts": [
+   "Cost 3, with predecessor y",
+   "Cost 4, with predecessor x",
+   "Cost 5, with predecessor u",
+   "Cost 3, with predecessor x"
+  ],
+  "n": 39,
+  "letter": "A"
+ },
+ {
+  "idx": 33,
+  "lv": 3,
+  "text": "In the resulting forwarding table of u, which outgoing link is used to reach z?",
+  "c": "(u,x)",
+  "w": [
+   "(u,v)",
+   "(u,w)",
+   "(u,z)"
+  ],
+  "exp": "Slide 27: the forwarding table sends traffic to v directly via (u,v) and to all other destinations via (u,x).",
+  "fx": {
+   "fixed": [
+    "(u,v)",
+    "(u,w)",
+    "(u,x)",
+    "(u,z)"
+   ],
+   "ans": 2
+  },
+  "slide": 27,
+  "ans": 2,
+  "opts": [
+   "(u,v)",
+   "(u,w)",
+   "(u,x)",
+   "(u,z)"
+  ],
+  "n": 40,
+  "letter": "C"
+ },
+ {
+  "idx": 34,
+  "lv": 3,
+  "text": "In the resulting forwarding table of u, how is destination v reached?",
+  "c": "Directly, over the link (u,v)",
+  "w": [
+   "Via x, by using the link (u,x) as the next hop",
+   "Via w, by using the link (u,w) as the next hop",
+   "Via y, by using the link (u,y) as the next hop"
+  ],
+  "exp": "Slide 27: the route from u to v is direct, (u,v); the route to all other destinations is via x.",
+  "slide": 27,
+  "ans": 3,
+  "opts": [
+   "Via x, by using the link (u,x) as the next hop",
+   "Via w, by using the link (u,w) as the next hop",
+   "Via y, by using the link (u,y) as the next hop",
+   "Directly, over the link (u,v)"
+  ],
+  "n": 41,
+  "letter": "D"
+ },
+ {
+  "idx": 38,
+  "lv": 3,
+  "text": "Dijkstra’s algorithm makes n(n+1)/2 comparisons for n nodes. How many comparisons for n = 10?",
+  "c": "55",
+  "w": [
+   "45",
+   "100",
+   "110"
+  ],
+  "exp": "Slide 29: n(n+1)/2 comparisons. Steps: 10 × 11 / 2 = 55.",
+  "fx": {
+   "fixed": [
+    "45",
+    "55",
+    "100",
+    "110"
+   ],
+   "ans": 1
+  },
+  "slide": 29,
+  "ans": 1,
+  "opts": [
+   "45",
+   "55",
+   "100",
+   "110"
+  ],
+  "n": 42,
+  "letter": "B"
+ },
+ {
+  "idx": 39,
+  "lv": 3,
+  "text": "How many comparisons does the same formula give for n = 100?",
+  "c": "5050",
+  "w": [
+   "5000",
+   "10,000",
+   "10,100"
+  ],
+  "exp": "Slide 29: n(n+1)/2. Steps: 100 × 101 / 2 = 5050.",
+  "fx": {
+   "fixed": [
+    "5000",
+    "5050",
+    "10,000",
+    "10,100"
+   ],
+   "ans": 1
+  },
+  "slide": 29,
+  "ans": 1,
+  "opts": [
+   "5000",
+   "5050",
+   "10,000",
+   "10,100"
+  ],
+  "n": 43,
+  "letter": "B"
+ },
+ {
+  "idx": 37,
+  "lv": 3,
+  "text": "In the same example, suppose Dv(z) were 1 instead of 5. What would Du(z) be, and the next hop?",
+  "c": "3, with next hop v",
+  "w": [
+   "4, with next hop x",
+   "1, with next hop v",
+   "8, with next hop w"
+  ],
+  "exp": "Slide 32 (equation) applied to slide 33: min{2+1, 1+3, 5+3} = min{3, 4, 8} = 3, achieved by v.",
+  "fx": {
+   "fixed": [
+    "3, with next hop v",
+    "4, with next hop x",
+    "1, with next hop v",
+    "8, with next hop w"
+   ],
+   "ans": 0
+  },
+  "slide": 32,
+  "ans": 0,
+  "opts": [
+   "3, with next hop v",
+   "4, with next hop x",
+   "1, with next hop v",
+   "8, with next hop w"
+  ],
+  "n": 44,
+  "letter": "A"
+ },
+ {
+  "idx": 35,
+  "lv": 3,
+  "text": "In the Bellman-Ford example, u’s neighbors v, x, w have Dv(z) = 5, Dx(z) = 3 and Dw(z) = 3, with link costs c(u,v) = 2, c(u,x) = 1, c(u,w) = 5. What is Du(z)?",
+  "c": "4",
+  "w": [
+   "3",
+   "7",
+   "8"
+  ],
+  "exp": "Slide 33: Du(z) = min{2+5, 1+3, 5+3} = min{7, 4, 8} = 4.",
+  "fx": {
+   "fixed": [
+    "3",
+    "4",
+    "7",
+    "8"
+   ],
+   "ans": 1
+  },
+  "slide": 33,
+  "ans": 1,
+  "opts": [
+   "3",
+   "4",
+   "7",
+   "8"
+  ],
+  "n": 45,
+  "letter": "B"
+ },
+ {
+  "idx": 36,
+  "lv": 3,
+  "text": "In the same example, which neighbor is u’s next hop toward z?",
+  "c": "x",
+  "w": [
+   "v",
+   "w",
+   "z"
+  ],
+  "exp": "Slide 33: the node achieving the minimum (x) is the next hop on the estimated least-cost path to destination z.",
+  "fx": {
+   "fixed": [
+    "v",
+    "w",
+    "x",
+    "z"
+   ],
+   "ans": 2
+  },
+  "slide": 33,
+  "ans": 2,
+  "opts": [
+   "v",
+   "w",
+   "x",
+   "z"
+  ],
+  "n": 46,
+  "letter": "C"
+ },
+ {
+  "idx": 49,
+  "lv": 3,
+  "text": "A DV node x gets a new estimate from neighbor v. Which equation does it apply for each node y?",
+  "c": "Dx(y) ← min over v of { c(x,v) + Dv(y) }",
+  "w": [
+   "Dx(y) ← c(x,v) for every one of the neighbors v of the node x",
+   "Dx(y) ← Dv(y) − c(x,v) for the neighbor that is the nearest",
+   "Dx(y) ← max over v of { Dv(y) } taken over all neighbors v"
+  ],
+  "exp": "Slide 34: when x receives a new DV estimate from any neighbor, it updates its own DV using the B-F equation: Dx(y) ← min v { c x,v + Dv(y) } for each node y in N.",
+  "slide": 34,
+  "ans": 0,
+  "opts": [
+   "Dx(y) ← min over v of { c(x,v) + Dv(y) }",
+   "Dx(y) ← c(x,v) for every one of the neighbors v of the node x",
+   "Dx(y) ← Dv(y) − c(x,v) for the neighbor that is the nearest",
+   "Dx(y) ← max over v of { Dv(y) } taken over all neighbors v"
+  ],
+  "n": 47,
+  "letter": "A"
+ },
+ {
+  "idx": 47,
+  "lv": 3,
+  "text": "A node receives a neighbor’s DV update but its own DV to every destination stays the same. What does it do?",
+  "c": "Nothing: neighbors are notified only if its DV changed",
+  "w": [
+   "It sends its own DV to all of the nodes in the whole network",
+   "It restarts the algorithm again from the very beginning",
+   "It asks a central controller to supply it with new routes"
+  ],
+  "exp": "Slide 35: recompute DV estimates using the DV received from the neighbor; if the DV to any destination has changed, notify neighbors.",
+  "slide": 35,
+  "ans": 0,
+  "opts": [
+   "Nothing: neighbors are notified only if its DV changed",
+   "It sends its own DV to all of the nodes in the whole network",
+   "It restarts the algorithm again from the very beginning",
+   "It asks a central controller to supply it with new routes"
+  ],
+  "n": 48,
+  "letter": "A"
+ },
+ {
+  "idx": 45,
+  "lv": 3,
+  "text": "In the DV example at t=0, what is node a’s estimate Da(c)?",
+  "c": "Infinity, since a has no direct link to c",
+  "w": [
+   "1, since the node c is only two hops away from the node a",
+   "8, which is the very same value as the estimate Da(b)",
+   "0, since the node a is the source node of the computation"
+  ],
+  "exp": "Slide 36: all nodes have estimates to nearest neighbors only; Da(b) = 8, Da(d) = 1, Da(a) = 0 and Da(c) = ∞.",
+  "slide": 36,
+  "ans": 1,
+  "opts": [
+   "1, since the node c is only two hops away from the node a",
+   "Infinity, since a has no direct link to c",
+   "8, which is the very same value as the estimate Da(b)",
+   "0, since the node a is the source node of the computation"
+  ],
+  "n": 49,
+  "letter": "B"
+ },
+ {
+  "idx": 46,
+  "lv": 3,
+  "text": "In the DV example at t=0, what are a’s estimates to itself and to its neighbors b and d?",
+  "c": "Da(a) = 0, Da(b) = 8, Da(d) = 1",
+  "w": [
+   "Da(a) = 0, Da(b) = 1, Da(d) = 8",
+   "Da(a) = 1, Da(b) = 8, Da(d) = 0",
+   "Da(a) = ∞, Da(b) = 8, Da(d) = 1"
+  ],
+  "exp": "Slide 36: DV in a: Da(a) = 0, Da(b) = 8, Da(d) = 1; all other entries are ∞.",
+  "fx": {
+   "fixed": [
+    "Da(a) = 0, Da(b) = 1, Da(d) = 8",
+    "Da(a) = 0, Da(b) = 8, Da(d) = 1",
+    "Da(a) = 1, Da(b) = 8, Da(d) = 0",
+    "Da(a) = ∞, Da(b) = 8, Da(d) = 1"
+   ],
+   "ans": 1
+  },
+  "slide": 36,
+  "ans": 1,
+  "opts": [
+   "Da(a) = 0, Da(b) = 1, Da(d) = 8",
+   "Da(a) = 0, Da(b) = 8, Da(d) = 1",
+   "Da(a) = 1, Da(b) = 8, Da(d) = 0",
+   "Da(a) = ∞, Da(b) = 8, Da(d) = 1"
+  ],
+  "n": 50,
+  "letter": "B"
+ },
+ {
+  "idx": 51,
+  "lv": 4,
+  "text": "How do the per-router and SDN control planes differ?",
+  "c": "Per-router: an algorithm in each router; SDN: a controller installs tables",
+  "w": [
+   "Per-router: a remote controller installs tables; SDN: algorithms in routers",
+   "Per-router: the hosts compute routes; SDN: the links compute routes",
+   "They are the same, except that SDN is used with wireless links"
+  ],
+  "exp": "Slides 5–6: per-router control plane has algorithm components in each router; SDN has a remote controller that computes and installs forwarding tables.",
+  "slide": 5,
+  "ans": 1,
+  "opts": [
+   "Per-router: a remote controller installs tables; SDN: algorithms in routers",
+   "Per-router: an algorithm in each router; SDN: a controller installs tables",
+   "Per-router: the hosts compute routes; SDN: the links compute routes",
+   "They are the same, except that SDN is used with wireless links"
+  ],
+  "n": 51,
+  "letter": "B"
+ },
+ {
+  "idx": 71,
+  "lv": 4,
+  "text": "Why does a routing algorithm’s cost definition matter for oscillation?",
+  "c": "Congestion-based costs vary with traffic and can make routes oscillate",
+  "w": [
+   "Fixed costs always create oscillations in the routes chosen",
+   "Bandwidth-based costs depend on the clock that a host uses",
+   "Costs never have any effect on how the routes get chosen"
+  ],
+  "exp": "Slides 10 and 30: costs may be inversely related to congestion; when link costs depend on traffic volume, route oscillations are possible.",
+  "slide": 10,
+  "ans": 1,
+  "opts": [
+   "Fixed costs always create oscillations in the routes chosen",
+   "Congestion-based costs vary with traffic and can make routes oscillate",
+   "Bandwidth-based costs depend on the clock that a host uses",
+   "Costs never have any effect on how the routes get chosen"
+  ],
+  "n": 52,
+  "letter": "B"
+ },
+ {
+  "idx": 50,
+  "lv": 4,
+  "text": "Which statement correctly contrasts link-state and distance vector algorithms?",
+  "c": "Link-state: complete topology known; DV: only neighbor costs at the start",
+  "w": [
+   "Link-state: only neighbor costs are known; DV: complete topology",
+   "Both classes need all routers to know the complete topology",
+   "Neither class needs any exchange of information between routers"
+  ],
+  "exp": "Slide 11: global (link state) vs decentralized (distance vector) information.",
+  "slide": 11,
+  "ans": 3,
+  "opts": [
+   "Link-state: only neighbor costs are known; DV: complete topology",
+   "Both classes need all routers to know the complete topology",
+   "Neither class needs any exchange of information between routers",
+   "Link-state: complete topology known; DV: only neighbor costs at the start"
+  ],
+  "n": 53,
+  "letter": "D"
+ },
+ {
+  "idx": 70,
+  "lv": 4,
+  "text": "How do the information needs of Dijkstra’s and the DV algorithm differ at the start?",
+  "c": "Dijkstra needs the whole topology; DV needs only attached neighbors’ costs",
+  "w": [
+   "Dijkstra needs only neighbor costs; DV needs the whole topology",
+   "Both of the algorithms need only the costs of attached neighbors",
+   "Both of the algorithms need the whole topology before they begin"
+  ],
+  "exp": "Slides 11 and 13: link state uses global topology via broadcast; distance vector begins with only neighbors’ link costs.",
+  "slide": 11,
+  "ans": 0,
+  "opts": [
+   "Dijkstra needs the whole topology; DV needs only attached neighbors’ costs",
+   "Dijkstra needs only neighbor costs; DV needs the whole topology",
+   "Both of the algorithms need only the costs of attached neighbors",
+   "Both of the algorithms need the whole topology before they begin"
+  ],
+  "n": 54,
+  "letter": "A"
+ },
+ {
+  "idx": 73,
+  "lv": 4,
+  "text": "How do the slides contrast dynamic and static routing on the speed of change?",
+  "c": "Dynamic routes change faster, with periodic updates; static routes change slowly",
+  "w": [
+   "Static routes change more quickly than any of the dynamic routes",
+   "Both of them change at exactly the very same rate at all times",
+   "Dynamic routes change only when some host is rebooted"
+  ],
+  "exp": "Slide 11: how fast do routes change? dynamic: routes change more quickly, periodic updates or in response to link cost changes; static: routes change slowly over time.",
+  "slide": 11,
+  "ans": 2,
+  "opts": [
+   "Static routes change more quickly than any of the dynamic routes",
+   "Both of them change at exactly the very same rate at all times",
+   "Dynamic routes change faster, with periodic updates; static routes change slowly",
+   "Dynamic routes change only when some host is rebooted"
+  ],
+  "n": 55,
+  "letter": "C"
+ },
+ {
+  "idx": 52,
+  "lv": 4,
+  "text": "Why does Dijkstra’s algorithm need every node to have the same topology information?",
+  "c": "Each node computes least-cost paths from complete link-state information",
+  "w": [
+   "Each node only forwards the results that other nodes computed",
+   "Each node needs the topology information for its neighbors only",
+   "The algorithm stops once every node holds different information"
+  ],
+  "exp": "Slide 13: centralized: network topology and link costs are known to all nodes via link state broadcast; all nodes have the same info.",
+  "slide": 13,
+  "ans": 0,
+  "opts": [
+   "Each node computes least-cost paths from complete link-state information",
+   "Each node only forwards the results that other nodes computed",
+   "Each node needs the topology information for its neighbors only",
+   "The algorithm stops once every node holds different information"
+  ],
+  "n": 56,
+  "letter": "A"
+ },
+ {
+  "idx": 54,
+  "lv": 4,
+  "text": "What does the choice of the node w with minimum D(w) outside N' guarantee?",
+  "c": "Its least-cost path is then definitively known, so it joins N'",
+  "w": [
+   "It is the node that lies closest to the destination host",
+   "It is the node that has the fewest links attached to it",
+   "It is the node whose attached link cost is the highest"
+  ],
+  "exp": "Slides 13–14: N' is the set of nodes whose least-cost path is definitively known; each loop finds the w not in N' with minimum D(w) and adds it.",
+  "slide": 13,
+  "ans": 1,
+  "opts": [
+   "It is the node that lies closest to the destination host",
+   "Its least-cost path is then definitively known, so it joins N'",
+   "It is the node that has the fewest links attached to it",
+   "It is the node whose attached link cost is the highest"
+  ],
+  "n": 57,
+  "letter": "B"
+ },
+ {
+  "idx": 72,
+  "lv": 4,
+  "text": "What is the relationship between the forwarding table and Dijkstra’s result?",
+  "c": "It gives the source’s forwarding table: an outgoing link per destination",
+  "w": [
+   "The forwarding table is simply the list of all the D(v) values",
+   "The forwarding table is built before the algorithm is run",
+   "The forwarding table holds the predecessor of every one of the links"
+  ],
+  "exp": "Slides 13 and 27: Dijkstra gives the forwarding table for that node; slide 27 shows the destination and outgoing link pairs, e.g., (u,v) and (u,x).",
+  "slide": 13,
+  "ans": 3,
+  "opts": [
+   "The forwarding table is simply the list of all the D(v) values",
+   "The forwarding table is built before the algorithm is run",
+   "The forwarding table holds the predecessor of every one of the links",
+   "It gives the source’s forwarding table: an outgoing link per destination"
+  ],
+  "n": 58,
+  "letter": "D"
+ },
+ {
+  "idx": 53,
+  "lv": 4,
+  "text": "Why is D(v) after initialization “but may not be minimum cost”?",
+  "c": "Only neighbor costs are known, and a path through other nodes may be cheaper",
+  "w": [
+   "Costs to neighbors are always larger than the real least cost",
+   "The initialization sets the cost of every node to infinity",
+   "Costs to neighbors are removed from the table at initialization"
+  ],
+  "exp": "Slide 14: u initially knows the direct-path cost only to direct neighbors, but that may not be the minimum cost (example: D(w) improves from 5 to 3 on slides 15–26).",
+  "slide": 14,
+  "ans": 3,
+  "opts": [
+   "Costs to neighbors are always larger than the real least cost",
+   "The initialization sets the cost of every node to infinity",
+   "Costs to neighbors are removed from the table at initialization",
+   "Only neighbor costs are known, and a path through other nodes may be cheaper"
+  ],
+  "n": 59,
+  "letter": "D"
+ },
+ {
+  "idx": 74,
+  "lv": 4,
+  "text": "In the example, why does D(z) stay 4 when w is added to N'?",
+  "c": "The route through w costs 3+5 = 8, more than the current 4",
+  "w": [
+   "The link between w and z does not exist in this network",
+   "The node w has not yet been added to the set N' at all",
+   "Node z is already in the set N' at that step of the loop"
+  ],
+  "exp": "Slide 23: D(z) = min(D(z), D(w) + c w,z) = min(4, 3+5) = 4.",
+  "slide": 23,
+  "ans": 3,
+  "opts": [
+   "The link between w and z does not exist in this network",
+   "The node w has not yet been added to the set N' at all",
+   "Node z is already in the set N' at that step of the loop",
+   "The route through w costs 3+5 = 8, more than the current 4"
+  ],
+  "n": 60,
+  "letter": "D"
+ },
+ {
+  "idx": 55,
+  "lv": 4,
+  "text": "Why can the least-cost path tree be built after the algorithm ends?",
+  "c": "By tracing the predecessor nodes p(v) back to the source",
+  "w": [
+   "By sorting the D(v) values in order from smallest to largest",
+   "By repeating the algorithm from every other node in turn",
+   "By counting how many links there are in the whole topology"
+  ],
+  "exp": "Slide 28: construct the least-cost-path tree by tracing predecessor nodes.",
+  "slide": 28,
+  "ans": 0,
+  "opts": [
+   "By tracing the predecessor nodes p(v) back to the source",
+   "By sorting the D(v) values in order from smallest to largest",
+   "By repeating the algorithm from every other node in turn",
+   "By counting how many links there are in the whole topology"
+  ],
+  "n": 61,
+  "letter": "A"
+ },
+ {
+  "idx": 56,
+  "lv": 4,
+  "text": "What do the slides say about ties in Dijkstra’s algorithm?",
+  "c": "Ties can exist and can be broken arbitrarily",
+  "w": [
+   "Ties cannot exist when link costs are positive",
+   "Ties must be broken by choosing the lowest node name",
+   "Ties make the algorithm run forever"
+  ],
+  "exp": "Slide 28: ties can exist (can be broken arbitrarily).",
+  "slide": 28,
+  "ans": 3,
+  "opts": [
+   "Ties cannot exist when link costs are positive",
+   "Ties must be broken by choosing the lowest node name",
+   "Ties make the algorithm run forever",
+   "Ties can exist and can be broken arbitrarily"
+  ],
+  "n": 62,
+  "letter": "D"
+ },
+ {
+  "idx": 57,
+  "lv": 4,
+  "text": "Why is Dijkstra’s algorithm complexity O(n²) in the basic form?",
+  "c": "Each of n iterations checks nodes not in N: n(n+1)/2 comparisons",
+  "w": [
+   "Each iteration doubles the number of nodes that must be checked",
+   "Each node sends n messages to every one of its neighbors",
+   "The algorithm must be run n times from the very same source"
+  ],
+  "exp": "Slide 29: each of n iterations needs to check all nodes w not in N; n(n+1)/2 comparisons gives O(n²).",
+  "slide": 29,
+  "ans": 1,
+  "opts": [
+   "Each iteration doubles the number of nodes that must be checked",
+   "Each of n iterations checks nodes not in N: n(n+1)/2 comparisons",
+   "Each node sends n messages to every one of its neighbors",
+   "The algorithm must be run n times from the very same source"
+  ],
+  "n": 63,
+  "letter": "B"
+ },
+ {
+  "idx": 58,
+  "lv": 4,
+  "text": "Why is the overall message complexity of link-state routing O(n²)?",
+  "c": "Each router’s message crosses O(n) links, and each of n routers broadcasts",
+  "w": [
+   "Each router sends only one message, to a single neighbor",
+   "Each router’s message crosses only one link in the network",
+   "Each router sends a message for every possible path it knows"
+  ],
+  "exp": "Slide 29: each router must broadcast its link state to the other n routers; each message crosses O(n) links, so overall O(n²).",
+  "slide": 29,
+  "ans": 0,
+  "opts": [
+   "Each router’s message crosses O(n) links, and each of n routers broadcasts",
+   "Each router sends only one message, to a single neighbor",
+   "Each router’s message crosses only one link in the network",
+   "Each router sends a message for every possible path it knows"
+  ],
+  "n": 64,
+  "letter": "A"
+ },
+ {
+  "idx": 59,
+  "lv": 4,
+  "text": "How do the slides relate the cost of an efficient broadcast to the number of link crossings?",
+  "c": "Efficient broadcast takes O(n) link crossings per message from one source",
+  "w": [
+   "It needs O(n²) link crossings for each single message sent",
+   "It needs just one single link crossing for each message",
+   "It needs a number of crossings equal to the number of paths"
+  ],
+  "exp": "Slide 29: efficient broadcast algorithms: O(n) link crossings to disseminate a broadcast message from one source.",
+  "slide": 29,
+  "ans": 1,
+  "opts": [
+   "It needs O(n²) link crossings for each single message sent",
+   "Efficient broadcast takes O(n) link crossings per message from one source",
+   "It needs just one single link crossing for each message",
+   "It needs a number of crossings equal to the number of paths"
+  ],
+  "n": 65,
+  "letter": "B"
+ },
+ {
+  "idx": 60,
+  "lv": 4,
+  "text": "What condition causes route oscillations with Dijkstra’s algorithm?",
+  "c": "Link costs that depend on the traffic volume",
+  "w": [
+   "Link costs that are always fixed at the value of 1",
+   "Link costs that are set to infinity on every link",
+   "Link costs that are set once and by hand by an operator"
+  ],
+  "exp": "Slide 30: when link costs depend on traffic volume, route oscillations are possible.",
+  "slide": 30,
+  "ans": 0,
+  "opts": [
+   "Link costs that depend on the traffic volume",
+   "Link costs that are always fixed at the value of 1",
+   "Link costs that are set to infinity on every link",
+   "Link costs that are set once and by hand by an operator"
+  ],
+  "n": 66,
+  "letter": "A"
+ },
+ {
+  "idx": 61,
+  "lv": 4,
+  "text": "In the oscillation scenario, why do the routes keep switching?",
+  "c": "A new routing changes traffic and so link costs, leading to another routing",
+  "w": [
+   "Each router deletes its own table after one second passes",
+   "The link costs are chosen at random by each of the hosts",
+   "The routers wait for a central controller to approve routes"
+  ],
+  "exp": "Slide 30: given these costs, find new routing, resulting in new costs; the cycle repeats (link costs are directional and volume-dependent).",
+  "slide": 30,
+  "ans": 2,
+  "opts": [
+   "Each router deletes its own table after one second passes",
+   "The link costs are chosen at random by each of the hosts",
+   "A new routing changes traffic and so link costs, leading to another routing",
+   "The routers wait for a central controller to approve routes"
+  ],
+  "n": 67,
+  "letter": "C"
+ },
+ {
+  "idx": 62,
+  "lv": 4,
+  "text": "Which part of the Bellman-Ford equation represents what neighbor v already knows?",
+  "c": "Dv(y), v’s own estimated least-cost to y",
+  "w": [
+   "c(x,v), which is the direct cost from the node x to node v",
+   "min v, which is the minimum taken over all of the nodes",
+   "Dx(y), which is the least cost from y back to the node x"
+  ],
+  "exp": "Slide 32: c x,v is the direct cost of the link from x to v; Dv(y) is v’s estimated least-cost-path cost to y; the min is taken over all neighbors v of x.",
+  "slide": 32,
+  "ans": 2,
+  "opts": [
+   "c(x,v), which is the direct cost from the node x to node v",
+   "min v, which is the minimum taken over all of the nodes",
+   "Dv(y), v’s own estimated least-cost to y",
+   "Dx(y), which is the least cost from y back to the node x"
+  ],
+  "n": 68,
+  "letter": "C"
+ },
+ {
+  "idx": 63,
+  "lv": 4,
+  "text": "Why does the Bellman-Ford equation take the minimum over neighbors only?",
+  "c": "Node x reaches y only via a neighbor, so it picks the cheapest one",
+  "w": [
+   "Node x can reach y only through its own links to some hosts",
+   "Node x has no information about any node that is a neighbor",
+   "Node x must reach every destination by direct links alone"
+  ],
+  "exp": "Slide 32: Dx(y) = min v { c x,v + Dv(y) }, min taken over all neighbors v of x; slide 33: the neighbor achieving the minimum is the next hop.",
+  "slide": 32,
+  "ans": 3,
+  "opts": [
+   "Node x can reach y only through its own links to some hosts",
+   "Node x has no information about any node that is a neighbor",
+   "Node x must reach every destination by direct links alone",
+   "Node x reaches y only via a neighbor, so it picks the cheapest one"
+  ],
+  "n": 69,
+  "letter": "D"
+ },
+ {
+  "idx": 64,
+  "lv": 4,
+  "text": "How does the DV algorithm choose the next hop to a destination?",
+  "c": "The neighbor that achieves the minimum in the equation",
+  "w": [
+   "The neighbor that has the smallest direct link cost to x",
+   "The neighbor that is closest to the destination in hops",
+   "The neighbor that sent its distance vector most recently"
+  ],
+  "exp": "Slide 33: the node achieving the minimum (x) is the next hop on the estimated least-cost path to the destination.",
+  "slide": 33,
+  "ans": 0,
+  "opts": [
+   "The neighbor that achieves the minimum in the equation",
+   "The neighbor that has the smallest direct link cost to x",
+   "The neighbor that is closest to the destination in hops",
+   "The neighbor that sent its distance vector most recently"
+  ],
+  "n": 70,
+  "letter": "A"
+ },
+ {
+  "idx": 67,
+  "lv": 4,
+  "text": "What does the DV key idea say about the estimates Dx(y) over time?",
+  "c": "Under minor, natural conditions they converge to the actual least cost",
+  "w": [
+   "They always equal the actual least cost from the very start",
+   "They grow without any bound as the updates keep arriving",
+   "They converge only when a controller steps in to help them"
+  ],
+  "exp": "Slide 34: under minor, natural conditions, the estimate Dx(y) converges to the actual least cost dx(y).",
+  "slide": 34,
+  "ans": 2,
+  "opts": [
+   "They always equal the actual least cost from the very start",
+   "They grow without any bound as the updates keep arriving",
+   "Under minor, natural conditions they converge to the actual least cost",
+   "They converge only when a controller steps in to help them"
+  ],
+  "n": 71,
+  "letter": "C"
+ },
+ {
+  "idx": 65,
+  "lv": 4,
+  "text": "Which pair of events triggers a local iteration of the DV algorithm?",
+  "c": "A local link cost change, or a DV update from a neighbor",
+  "w": [
+   "The expiry of a global timer that has been set by a controller",
+   "A broadcast of the full topology sent out by every router",
+   "A request that a host makes to the router for a new route"
+  ],
+  "exp": "Slide 35: iterative, asynchronous: each local iteration is caused by a local link cost change or a DV update message from a neighbor.",
+  "slide": 35,
+  "ans": 3,
+  "opts": [
+   "The expiry of a global timer that has been set by a controller",
+   "A broadcast of the full topology sent out by every router",
+   "A request that a host makes to the router for a new route",
+   "A local link cost change, or a DV update from a neighbor"
+  ],
+  "n": 72,
+  "letter": "D"
+ },
+ {
+  "idx": 66,
+  "lv": 4,
+  "text": "Why is the DV algorithm described as distributed?",
+  "c": "Each node uses neighbors’ vectors and notifies them only when its DV changes",
+  "w": [
+   "One single node computes for all of the others and informs them",
+   "Every node broadcasts its results to the whole network always",
+   "Every node waits for the very same time before it computes"
+  ],
+  "exp": "Slide 35: distributed, self-stopping: each node notifies neighbors only when its DV changes; neighbors then notify theirs only if necessary.",
+  "slide": 35,
+  "ans": 0,
+  "opts": [
+   "Each node uses neighbors’ vectors and notifies them only when its DV changes",
+   "One single node computes for all of the others and informs them",
+   "Every node broadcasts its results to the whole network always",
+   "Every node waits for the very same time before it computes"
+  ],
+  "n": 73,
+  "letter": "A"
+ },
+ {
+  "idx": 68,
+  "lv": 4,
+  "text": "What features does the DV example at t=0 include beyond simple symmetric links?",
+  "c": "A few asymmetries: a missing link and a larger cost",
+  "w": [
+   "All links have exactly the same costs in both directions",
+   "Every node already knows every other node",
+   "A controller is attached to all nodes"
+  ],
+  "exp": "Slide 36: all nodes have distance estimates to nearest neighbors only; a few asymmetries: a missing link and a larger cost.",
+  "slide": 36,
+  "ans": 3,
+  "opts": [
+   "All links have exactly the same costs in both directions",
+   "Every node already knows every other node",
+   "A controller is attached to all nodes",
+   "A few asymmetries: a missing link and a larger cost"
+  ],
+  "n": 74,
+  "letter": "D"
+ },
+ {
+  "idx": 69,
+  "lv": 4,
+  "text": "What three steps do all nodes perform at each iteration of the DV example?",
+  "c": "Receive neighbors’ DVs, compute a new local DV, and send it to neighbors",
+  "w": [
+   "Broadcast the whole topology, run Dijkstra, and update the table",
+   "Wait for a controller, install a table, and report to the hosts",
+   "Reset all the estimates, send out a probe, and await the replies"
+  ],
+  "exp": "Slides 37–42: all nodes receive distance vectors from neighbors, compute their new local distance vector, and send their new local distance vector to neighbors.",
+  "slide": 37,
+  "ans": 0,
+  "opts": [
+   "Receive neighbors’ DVs, compute a new local DV, and send it to neighbors",
+   "Broadcast the whole topology, run Dijkstra, and update the table",
+   "Wait for a controller, install a table, and report to the hosts",
+   "Reset all the estimates, send out a probe, and await the replies"
+  ],
+  "n": 75,
+  "letter": "A"
+ },
+ {
+  "idx": 97,
+  "lv": 5,
+  "text": "A trainee says control-plane routing decides how each arriving packet is moved to an output port. Judge it.",
+  "c": "Incorrect: that is forwarding; routing determines the source-to-destination route",
+  "w": [
+   "Correct: routing moves each arriving packet to an output port",
+   "Correct: routing and forwarding are in fact the very same thing",
+   "Incorrect: routing is carried out at the link layer of each node"
+  ],
+  "exp": "Slide 4: forwarding moves packets from the router’s input to the appropriate output; routing determines the route taken by packets from source to destination.",
+  "slide": 4,
+  "ans": 1,
+  "opts": [
+   "Correct: routing moves each arriving packet to an output port",
+   "Incorrect: that is forwarding; routing determines the source-to-destination route",
+   "Correct: routing and forwarding are in fact the very same thing",
+   "Incorrect: routing is carried out at the link layer of each node"
+  ],
+  "n": 76,
+  "letter": "B"
+ },
+ {
+  "idx": 87,
+  "lv": 5,
+  "text": "A student says in SDN each router still runs its own routing algorithm. Judge this.",
+  "c": "Incorrect: a controller computes the tables and installs them in routers",
+  "w": [
+   "Correct: SDN changes only the link costs that each router uses",
+   "Correct: SDN removes the controller from the control plane",
+   "Incorrect: SDN removes the forwarding tables from the routers"
+  ],
+  "exp": "Slide 6: the SDN control plane has a remote controller that computes and installs forwarding tables in routers.",
+  "slide": 6,
+  "ans": 0,
+  "opts": [
+   "Incorrect: a controller computes the tables and installs them in routers",
+   "Correct: SDN changes only the link costs that each router uses",
+   "Correct: SDN removes the controller from the control plane",
+   "Incorrect: SDN removes the forwarding tables from the routers"
+  ],
+  "n": 77,
+  "letter": "A"
+ },
+ {
+  "idx": 75,
+  "lv": 5,
+  "text": "A student says a shortest-hop path is always a “good” path. Judge this claim.",
+  "c": "Not supported: “good” can be least cost, fastest or least congested",
+  "w": [
+   "Supported: good always means that the path has the fewest hops",
+   "Supported: good always means that the path is least congested",
+   "Not supported: because paths in a network have no cost at all"
+  ],
+  "exp": "Slide 9: “good”: least “cost”, “fastest”, “least congested”.",
+  "slide": 9,
+  "ans": 1,
+  "opts": [
+   "Supported: good always means that the path has the fewest hops",
+   "Not supported: “good” can be least cost, fastest or least congested",
+   "Supported: good always means that the path is least congested",
+   "Not supported: because paths in a network have no cost at all"
+  ],
+  "n": 78,
+  "letter": "B"
+ },
+ {
+  "idx": 76,
+  "lv": 5,
+  "text": "An operator wants to steer traffic away from congested links. Which design choice and risk do the slides suggest?",
+  "c": "Cost inversely related to congestion, with a risk of oscillations",
+  "w": [
+   "Costs always equal to 1, which brings no risk of any kind",
+   "Costs inversely related to bandwidth only, risking some loops",
+   "Costs set to infinity on all links, risking that no route exists"
+  ],
+  "exp": "Slides 10 and 30: costs may be related to congestion, and when link costs depend on traffic volume route oscillations are possible.",
+  "slide": 10,
+  "ans": 3,
+  "opts": [
+   "Costs always equal to 1, which brings no risk of any kind",
+   "Costs inversely related to bandwidth only, risking some loops",
+   "Costs set to infinity on all links, risking that no route exists",
+   "Cost inversely related to congestion, with a risk of oscillations"
+  ],
+  "n": 79,
+  "letter": "D"
+ },
+ {
+  "idx": 80,
+  "lv": 5,
+  "text": "Static routing is proposed for a network whose link costs change with traffic every second. Judge it.",
+  "c": "Poor fit: static routes change slowly; dynamic routing tracks cost changes",
+  "w": [
+   "Good fit: static routes change quickly as the traffic changes",
+   "Good fit: static routing does not need any link costs at all",
+   "Poor fit: static routing always oscillates between two routes"
+  ],
+  "exp": "Slide 11: static: routes change slowly over time; dynamic: routes change more quickly, periodic or in response to link cost changes.",
+  "slide": 11,
+  "ans": 2,
+  "opts": [
+   "Good fit: static routes change quickly as the traffic changes",
+   "Good fit: static routing does not need any link costs at all",
+   "Poor fit: static routes change slowly; dynamic routing tracks cost changes",
+   "Poor fit: static routing always oscillates between two routes"
+  ],
+  "n": 80,
+  "letter": "C"
+ },
+ {
+  "idx": 81,
+  "lv": 5,
+  "text": "A student says each DV node must know the full network topology to compute routes. Judge it.",
+  "c": "Incorrect: each node uses its neighbors’ costs and distance vectors",
+  "w": [
+   "Correct: a DV node needs the full topology of the whole network",
+   "Correct: a DV node needs a map that a controller supplies it with",
+   "Incorrect: a DV node needs no information from anywhere at all"
+  ],
+  "exp": "Slides 11 and 34: decentralized; routers start with link costs to neighbors and exchange distance vector estimates.",
+  "slide": 11,
+  "ans": 3,
+  "opts": [
+   "Correct: a DV node needs the full topology of the whole network",
+   "Correct: a DV node needs a map that a controller supplies it with",
+   "Incorrect: a DV node needs no information from anywhere at all",
+   "Incorrect: each node uses its neighbors’ costs and distance vectors"
+  ],
+  "n": 81,
+  "letter": "D"
+ },
+ {
+  "idx": 85,
+  "lv": 5,
+  "text": "A router has limited topology knowledge but can talk to neighbors. Which algorithm class fits this setting?",
+  "c": "Distance vector, which uses neighbor costs and exchanged vectors",
+  "w": [
+   "Link state, which needs complete topology held at every router",
+   "Neither of them, since neighbors cannot exchange any message",
+   "Static routing, in which no updates are ever exchanged"
+  ],
+  "exp": "Slides 11 and 34: decentralized distance vector algorithms start with link costs to attached neighbors.",
+  "slide": 11,
+  "ans": 3,
+  "opts": [
+   "Link state, which needs complete topology held at every router",
+   "Neither of them, since neighbors cannot exchange any message",
+   "Static routing, in which no updates are ever exchanged",
+   "Distance vector, which uses neighbor costs and exchanged vectors"
+  ],
+  "n": 82,
+  "letter": "D"
+ },
+ {
+  "idx": 77,
+  "lv": 5,
+  "text": "A colleague claims link-state routing works without any information broadcast. Judge it.",
+  "c": "Incorrect: all nodes learn the costs via a link state broadcast",
+  "w": [
+   "Correct: each node learns its information only from its neighbors",
+   "Correct: the topology is simply guessed by each one of the nodes",
+   "Incorrect: because link-state routing does not use any costs"
+  ],
+  "exp": "Slide 13: topology and link costs are known to all nodes through link state broadcast.",
+  "slide": 13,
+  "ans": 2,
+  "opts": [
+   "Correct: each node learns its information only from its neighbors",
+   "Correct: the topology is simply guessed by each one of the nodes",
+   "Incorrect: all nodes learn the costs via a link state broadcast",
+   "Incorrect: because link-state routing does not use any costs"
+  ],
+  "n": 83,
+  "letter": "C"
+ },
+ {
+  "idx": 86,
+  "lv": 5,
+  "text": "A network wants every router to hold identical, complete topology information. Which approach fits?",
+  "c": "Link-state routing with a link state broadcast",
+  "w": [
+   "Distance vector routing with a neighbor-only exchange of vectors",
+   "Static routing that is configured without any broadcast at all",
+   "A routing algorithm that runs at the hosts and not the routers"
+  ],
+  "exp": "Slide 13: link-state: topology and link costs are known to all nodes via link state broadcast; all nodes have the same info.",
+  "slide": 13,
+  "ans": 2,
+  "opts": [
+   "Distance vector routing with a neighbor-only exchange of vectors",
+   "Static routing that is configured without any broadcast at all",
+   "Link-state routing with a link state broadcast",
+   "A routing algorithm that runs at the hosts and not the routers"
+  ],
+  "n": 84,
+  "letter": "C"
+ },
+ {
+  "idx": 88,
+  "lv": 5,
+  "text": "A student claims Dijkstra’s algorithm finds routes between all pairs of nodes in one run. Judge this.",
+  "c": "Incorrect: one run finds paths from one source to all other nodes",
+  "w": [
+   "Correct: a single run finds the least-cost paths for all node pairs",
+   "Correct: a single run finds paths only to the source’s neighbors",
+   "Incorrect: a single run finds the path to only one destination"
+  ],
+  "exp": "Slide 13: computes least-cost paths from one node (“source”) to all other nodes.",
+  "slide": 13,
+  "ans": 0,
+  "opts": [
+   "Incorrect: one run finds paths from one source to all other nodes",
+   "Correct: a single run finds the least-cost paths for all node pairs",
+   "Correct: a single run finds paths only to the source’s neighbors",
+   "Incorrect: a single run finds the path to only one destination"
+  ],
+  "n": 85,
+  "letter": "A"
+ },
+ {
+  "idx": 96,
+  "lv": 5,
+  "text": "A student says nodes in N' may still get cheaper paths later in the algorithm. Judge this.",
+  "c": "Incorrect: N' holds nodes whose least-cost path is already known",
+  "w": [
+   "Correct: every node in N' is revised again in each loop pass",
+   "Correct: N' holds only the nodes whose cost is infinity",
+   "Incorrect: N' holds all of the nodes in the graph from the start"
+  ],
+  "exp": "Slide 13: N': set of nodes whose least-cost path is definitively known.",
+  "slide": 13,
+  "ans": 1,
+  "opts": [
+   "Correct: every node in N' is revised again in each loop pass",
+   "Incorrect: N' holds nodes whose least-cost path is already known",
+   "Correct: N' holds only the nodes whose cost is infinity",
+   "Incorrect: N' holds all of the nodes in the graph from the start"
+  ],
+  "n": 86,
+  "letter": "B"
+ },
+ {
+  "idx": 89,
+  "lv": 5,
+  "text": "A student says the initial D(v) of a neighbor is always its final least cost. Judge this using the example.",
+  "c": "Incorrect: D(w) starts at 5 but ends at 3 via y",
+  "w": [
+   "Correct: D(w) stays at 5 from the start through to the end",
+   "Correct: D(w) falls all the way down to 1 by the end",
+   "Incorrect: D(w) rises up to infinity by the end of the run"
+  ],
+  "exp": "Slides 15 and 26: D(w) begins as 5 (via u) and is reduced to 4 and then 3 with predecessor y.",
+  "slide": 15,
+  "ans": 2,
+  "opts": [
+   "Correct: D(w) stays at 5 from the start through to the end",
+   "Correct: D(w) falls all the way down to 1 by the end",
+   "Incorrect: D(w) starts at 5 but ends at 3 via y",
+   "Incorrect: D(w) rises up to infinity by the end of the run"
+  ],
+  "n": 87,
+  "letter": "C"
+ },
+ {
+  "idx": 92,
+  "lv": 5,
+  "text": "A student says D(w) is still 5 after x joins N'. Judge this using the example.",
+  "c": "Incorrect: D(w) becomes min(5, 1+3) = 4",
+  "w": [
+   "Correct: D(w) stays at the value 5 after x joins N'",
+   "Correct: D(w) becomes the value 1 after x has joined N'",
+   "Incorrect: D(w) becomes infinity after x has joined N'"
+  ],
+  "exp": "Slide 17: D(w) = min(D(w), D(x) + c x,w) = min(5, 1+3) = 4.",
+  "slide": 17,
+  "ans": 3,
+  "opts": [
+   "Correct: D(w) stays at the value 5 after x joins N'",
+   "Correct: D(w) becomes the value 1 after x has joined N'",
+   "Incorrect: D(w) becomes infinity after x has joined N'",
+   "Incorrect: D(w) becomes min(5, 1+3) = 4"
+  ],
+  "n": 88,
+  "letter": "D"
+ },
+ {
+  "idx": 99,
+  "lv": 5,
+  "text": "A student says the least-cost path from u to z goes through w, because w is adjacent to z. Judge this using the example.",
+  "c": "Incorrect: u, x, y, z costs 4, while going via w costs 3+5 = 8",
+  "w": [
+   "Correct: the path through w is the cheapest path to the node z",
+   "Correct: the node z can be reached only through the node w",
+   "Incorrect: the node z is not reachable from the node u at all"
+  ],
+  "exp": "Slides 19 and 23: D(z) = 4 with predecessor y, and the update through w gives min(4, 3+5) = 4.",
+  "slide": 19,
+  "ans": 3,
+  "opts": [
+   "Correct: the path through w is the cheapest path to the node z",
+   "Correct: the node z can be reached only through the node w",
+   "Incorrect: the node z is not reachable from the node u at all",
+   "Incorrect: u, x, y, z costs 4, while going via w costs 3+5 = 8"
+  ],
+  "n": 89,
+  "letter": "D"
+ },
+ {
+  "idx": 91,
+  "lv": 5,
+  "text": "A student says u should reach v through x because x is on every path in the example. Judge it using the forwarding table.",
+  "c": "Incorrect: u reaches v directly; only other destinations use x",
+  "w": [
+   "Correct: all of the destinations in the example use the node x",
+   "Correct: the node v is reached through the link (u,w)",
+   "Incorrect: the node v is reached through the link (u,y)"
+  ],
+  "exp": "Slide 27: the route from u to v is direct, and the route to all other destinations is via x.",
+  "slide": 27,
+  "ans": 1,
+  "opts": [
+   "Correct: all of the destinations in the example use the node x",
+   "Incorrect: u reaches v directly; only other destinations use x",
+   "Correct: the node v is reached through the link (u,w)",
+   "Incorrect: the node v is reached through the link (u,y)"
+  ],
+  "n": 90,
+  "letter": "B"
+ },
+ {
+  "idx": 90,
+  "lv": 5,
+  "text": "Two nodes tie for the minimum D during Dijkstra’s loop. Judge the effect on correctness.",
+  "c": "Acceptable: ties may be broken arbitrarily",
+  "w": [
+   "Harmful: the algorithm must stop whenever a tie occurs",
+   "Harmful: the algorithm must be restarted from the beginning",
+   "Acceptable only if the source node is first renamed by hand"
+  ],
+  "exp": "Slide 28: ties can exist (can be broken arbitrarily).",
+  "slide": 28,
+  "ans": 3,
+  "opts": [
+   "Harmful: the algorithm must stop whenever a tie occurs",
+   "Harmful: the algorithm must be restarted from the beginning",
+   "Acceptable only if the source node is first renamed by hand",
+   "Acceptable: ties may be broken arbitrarily"
+  ],
+  "n": 91,
+  "letter": "D"
+ },
+ {
+  "idx": 78,
+  "lv": 5,
+  "text": "A designer says Dijkstra’s algorithm can never be faster than O(n²). Judge this.",
+  "c": "Incorrect: more efficient implementations exist, O(n log n)",
+  "w": [
+   "Correct: O(n²) is the proven optimum for the algorithm in all cases",
+   "Correct: it always takes exactly n(n+1)/2 comparisons to finish",
+   "Incorrect: it can always be done in a time that is only O(n)"
+  ],
+  "exp": "Slide 29: n(n+1)/2 comparisons gives O(n²), but more efficient implementations are possible: O(n log n).",
+  "slide": 29,
+  "ans": 2,
+  "opts": [
+   "Correct: O(n²) is the proven optimum for the algorithm in all cases",
+   "Correct: it always takes exactly n(n+1)/2 comparisons to finish",
+   "Incorrect: more efficient implementations exist, O(n log n)",
+   "Incorrect: it can always be done in a time that is only O(n)"
+  ],
+  "n": 92,
+  "letter": "C"
+ },
+ {
+  "idx": 79,
+  "lv": 5,
+  "text": "A student claims the message complexity of link-state routing is only O(n). Judge it.",
+  "c": "Incorrect: each of n routers’ messages crosses O(n) links, giving O(n²)",
+  "w": [
+   "Correct: a router sends a single message over a single link",
+   "Correct: only one router in the network needs to broadcast",
+   "Incorrect: because the message complexity is exactly O(1)"
+  ],
+  "exp": "Slide 29: each router’s message crosses O(n) links; overall message complexity: O(n²).",
+  "slide": 29,
+  "ans": 1,
+  "opts": [
+   "Correct: a router sends a single message over a single link",
+   "Incorrect: each of n routers’ messages crosses O(n) links, giving O(n²)",
+   "Correct: only one router in the network needs to broadcast",
+   "Incorrect: because the message complexity is exactly O(1)"
+  ],
+  "n": 93,
+  "letter": "B"
+ },
+ {
+  "idx": 93,
+  "lv": 5,
+  "text": "Evaluate the claim that route oscillations could occur if all link costs were fixed at 1.",
+  "c": "Unsupported: oscillations need traffic-dependent link costs",
+  "w": [
+   "Supported: fixed costs of 1 always lead to oscillations",
+   "Supported: any network with all costs equal has loops",
+   "Unsupported: because oscillations can never occur in routing"
+  ],
+  "exp": "Slide 30: when link costs depend on traffic volume, route oscillations are possible; slide 10 notes costs could always be 1.",
+  "slide": 30,
+  "ans": 0,
+  "opts": [
+   "Unsupported: oscillations need traffic-dependent link costs",
+   "Supported: fixed costs of 1 always lead to oscillations",
+   "Supported: any network with all costs equal has loops",
+   "Unsupported: because oscillations can never occur in routing"
+  ],
+  "n": 94,
+  "letter": "A"
+ },
+ {
+  "idx": 95,
+  "lv": 5,
+  "text": "Is it right to say that the Bellman-Ford step uses only neighbors’ estimates and direct link costs?",
+  "c": "Yes: Dx(y) = min v { c(x,v) + Dv(y) } uses just these",
+  "w": [
+   "No: the equation needs the full topology of the whole network",
+   "No: the equation needs the controller’s tables to be applied",
+   "Yes, but it also needs every node’s list of complete paths"
+  ],
+  "exp": "Slide 32: direct cost from x to v plus v’s estimated least-cost-path cost to y, minimized over neighbors.",
+  "slide": 32,
+  "ans": 2,
+  "opts": [
+   "No: the equation needs the full topology of the whole network",
+   "No: the equation needs the controller’s tables to be applied",
+   "Yes: Dx(y) = min v { c(x,v) + Dv(y) } uses just these",
+   "Yes, but it also needs every node’s list of complete paths"
+  ],
+  "n": 95,
+  "letter": "C"
+ },
+ {
+  "idx": 94,
+  "lv": 5,
+  "text": "In the Bellman-Ford example, the neighbor w offers 5+3 = 8. Why is w not chosen as next hop?",
+  "c": "Another neighbor, x, offers a smaller total, 1+3 = 4",
+  "w": [
+   "The node w is not adjacent to the node u in this network",
+   "The total of 8 is the smallest of the three totals shown",
+   "The next hop must always be the neighbor that is closest"
+  ],
+  "exp": "Slide 33: min{2+5, 1+3, 5+3} = 4, achieved by x, which is the next hop toward z.",
+  "slide": 33,
+  "ans": 2,
+  "opts": [
+   "The node w is not adjacent to the node u in this network",
+   "The total of 8 is the smallest of the three totals shown",
+   "Another neighbor, x, offers a smaller total, 1+3 = 4",
+   "The next hop must always be the neighbor that is closest"
+  ],
+  "n": 96,
+  "letter": "C"
+ },
+ {
+  "idx": 84,
+  "lv": 5,
+  "text": "A student says a node’s initial DV already gives the final least costs. Judge this.",
+  "c": "Incorrect: the initial DV has only neighbor costs; estimates then converge",
+  "w": [
+   "Correct: the initial estimates are always the final estimates",
+   "Correct: the final costs are set by hand by the network operator",
+   "Incorrect: the initial DV contains nothing but infinity values"
+  ],
+  "exp": "Slides 34 and 36: at t=0 nodes know only nearest-neighbor costs; estimates converge to the actual least cost under minor natural conditions.",
+  "slide": 34,
+  "ans": 0,
+  "opts": [
+   "Incorrect: the initial DV has only neighbor costs; estimates then converge",
+   "Correct: the initial estimates are always the final estimates",
+   "Correct: the final costs are set by hand by the network operator",
+   "Incorrect: the initial DV contains nothing but infinity values"
+  ],
+  "n": 97,
+  "letter": "A"
+ },
+ {
+  "idx": 82,
+  "lv": 5,
+  "text": "A manager worries that DV nodes must send updates constantly even when nothing changes. Judge this.",
+  "c": "Unfounded: nodes notify neighbors only when their DV changes",
+  "w": [
+   "Justified: updates must be sent out again every single second",
+   "Justified: each node floods all of the nodes on a regular basis",
+   "Unfounded: because DV nodes never send any updates at all"
+  ],
+  "exp": "Slide 35: self-stopping: each node notifies neighbors only when its DV changes; no notification received, no actions taken.",
+  "slide": 35,
+  "ans": 3,
+  "opts": [
+   "Justified: updates must be sent out again every single second",
+   "Justified: each node floods all of the nodes on a regular basis",
+   "Unfounded: because DV nodes never send any updates at all",
+   "Unfounded: nodes notify neighbors only when their DV changes"
+  ],
+  "n": 98,
+  "letter": "D"
+ },
+ {
+  "idx": 83,
+  "lv": 5,
+  "text": "Does the DV algorithm require all nodes to iterate in lockstep?",
+  "c": "No: it is asynchronous, each iteration triggered by a change or an update",
+  "w": [
+   "Yes: every node has to iterate at exactly the very same instant",
+   "Yes: a global clock starts every one of the iterations in turn",
+   "No: because DV nodes never need to iterate at any point"
+  ],
+  "exp": "Slide 35: iterative, asynchronous: each local iteration caused by a local link cost change or a DV update message from a neighbor.",
+  "slide": 35,
+  "ans": 1,
+  "opts": [
+   "Yes: every node has to iterate at exactly the very same instant",
+   "No: it is asynchronous, each iteration triggered by a change or an update",
+   "Yes: a global clock starts every one of the iterations in turn",
+   "No: because DV nodes never need to iterate at any point"
+  ],
+  "n": 99,
+  "letter": "B"
+ },
+ {
+  "idx": 98,
+  "lv": 5,
+  "text": "A student concludes that because DV needs only neighbor information, it needs no iteration. Judge it.",
+  "c": "Incorrect: DV iterates in receive-compute-send rounds until convergence",
+  "w": [
+   "Correct: DV finishes after one single computation at each node",
+   "Correct: DV needs only one single message from each neighbor",
+   "Incorrect: DV iterates only at the hosts and not at the routers"
+  ],
+  "exp": "Slides 35–43: each node recomputes its DV as neighbors’ vectors arrive; the example shows iterations at t=1 and t=2 and “…and so on”.",
+  "slide": 35,
+  "ans": 3,
+  "opts": [
+   "Correct: DV finishes after one single computation at each node",
+   "Correct: DV needs only one single message from each neighbor",
+   "Incorrect: DV iterates only at the hosts and not at the routers",
+   "Incorrect: DV iterates in receive-compute-send rounds until convergence"
+  ],
+  "n": 100,
+  "letter": "D"
+ }
+]
