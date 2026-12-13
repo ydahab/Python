@@ -118,16 +118,33 @@ def person(c, s=64): return M.ico(f"P{c}{s}", lambda d, w, h: ic_person(d, w, h,
 def put_c(base, im, cx, cy, lt, t0, d=0.5, extra=1.0, rot=0.0):
     sc, al = pop(lt, t0, d); put(base, im, cx, cy, sc * extra, al, rot)
 
+# ---------- presenter (user photo) ----------
+PH = Image.open(A / "presenter.jpg").convert("RGB")
+FACE_BOX = (290, 60, 620, 390)
+def pres_card(base, cx, cy, w, h, box, r=44, ring=10, alpha=1.0, scale=1.0):
+    w, h = int(w), int(h); im = PH.crop(tuple(int(v) for v in box)).resize((w, h), Image.BICUBIC).convert("RGBA")
+    m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], r, fill=255); im.putalpha(m)
+    out = Image.new("RGBA", (w + 2 * ring + 40, h + 2 * ring + 60), (0, 0, 0, 0)); sh = Image.new("RGBA", out.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle([20, 34, 20 + w + 2 * ring, 34 + h + 2 * ring], r + ring, fill=(60, 70, 130, 90)); out.alpha_composite(sh.filter(ImageFilter.GaussianBlur(16)))
+    ImageDraw.Draw(out).rounded_rectangle([20, 20, 20 + w + 2 * ring, 20 + h + 2 * ring], r + ring, fill=(255, 255, 255, 255)); out.alpha_composite(im, (20 + ring, 20 + ring))
+    put(base, out, cx, cy, scale, alpha)
+def lerp(a, b, u): return a + (b - a) * u
+def pip(base, lt, i):
+    f = int(M.T_ABS * FPS); lv = VOICE[min(len(VOICE) - 1, f)]
+    u = 1.0 if i > 0 else ease_io((lt - 2.6) / 0.8)
+    cx, cy = lerp(540, W - 60 - 150, u), lerp(1110, 270, u); w, h = lerp(1020, 300, u), lerp(574, 300, u)
+    box = tuple(lerp(a, b, u) for a, b in zip((0, 0, 960, 540), FACE_BOX))
+    sc, al = (1.0, 1.0) if i > 0 else pop(lt, 0.05, 0.5)
+    pres_card(base, cx, cy, w, h, box, 40 if u < 1 else 44, 10, al, sc * (1 + 0.018 * lv))
+    bx, by = cx, cy + h / 2 - 34; d = ImageDraw.Draw(base)
+    for k in range(9):
+        hh = 8 + 40 * lv * (0.45 + 0.55 * abs(math.sin(M.T_ABS * 9 + k * 1.7))) * (0.6 + 0.4 * u)
+        d.rounded_rectangle([bx - 100 * (0.6 + 0.4 * u) + k * 22 * (0.6 + 0.4 * u), by - hh / 2, bx - 100 * (0.6 + 0.4 * u) + k * 22 * (0.6 + 0.4 * u) + 12, by + hh / 2], 6, fill=(255, 255, 255) if k % 2 else (255, 214, 10))
+    lg = art("logo.png", 86, "circle", (255, 255, 255)); put(base, lg, cx - w / 2 + 40, cy - h / 2 + 40, clamp(u * 1.4 + 0.3), 1.0)
+
 # ---------- scene layout ----------
 def header(base, lt, tag, l1, l2, i):
-    # PiP (top-right): logo + voice bars
-    pw = 300; px, py = W - 60 - pw / 2, 270
-    put(base, card(pw, pw, BLUE, False, CARD, 44), px, py, 1, 1)
-    lg = art("logo.png", 190, "circle", (230, 236, 255)); put(base, lg, px, py - 30, 1.0, 1.0)
-    f = int(M.T_ABS * FPS); lv = VOICE[min(len(VOICE) - 1, f)]
-    for k in range(9):
-        hh = 8 + 44 * lv * (0.45 + 0.55 * abs(math.sin(M.T_ABS * 9 + k * 1.7)))
-        ImageDraw.Draw(base).rounded_rectangle([px - 100 + k * 22, py + 106 - hh / 2, px - 100 + k * 22 + 12, py + 106 + hh / 2], 6, fill=BLUE if k % 2 else TEAL)
+    pip(base, lt, i)
     # tag + headline (right aligned)
     tg = tx(tag, 50, (255, 255, 255)); wdt = tg.width + 50; sc, al = sp(lt, 0.1, 0.45)
     put(base, card(wdt - 40, 84, BLUE, False, BLUE, 20), W - 60 - (wdt - 40) / 2 - 330, 230 + 0, sc, al); put(base, tg, W - 60 - (wdt - 40) / 2 - 330, 226, sc, al)
@@ -142,10 +159,10 @@ def caption(base, lt, s):
 
 # ---------- diagrams ----------
 def d_browser_q(base, lt):
-    put_c(base, card(740, 520, BLUE, True), 540, 1080, lt, 0.4); put_c(base, I("browser", 640, 440), 540, 1075, lt, 0.5)
-    qs = tx("؟", 280, ORG); sc, al = sp(lt, 1.1, 0.6); put(base, qs, 540, 1110, sc * (1 + 0.04 * math.sin(lt * 5)), al)
+    put_c(base, card(740, 520, BLUE, True), 540, 1080, lt, 2.8); put_c(base, I("browser", 640, 440), 540, 1075, lt, 2.9)
+    qs = tx("؟", 280, ORG); sc, al = sp(lt, 3.5, 0.6); put(base, qs, 540, 1110, sc * (1 + 0.04 * math.sin(lt * 5)), al)
     for k, nm in enumerate(("tv", "radio", "paper", "phone")):
-        ang = lt * 0.9 + k * math.pi / 2; put_c(base, I(nm, 140), 540 + 440 * math.cos(ang), 1080 + 255 * math.sin(ang), lt, 0.8 + k * 0.2, 0.4)
+        ang = lt * 0.9 + k * math.pi / 2; put_c(base, I(nm, 140), 540 + 440 * math.cos(ang), 1080 + 255 * math.sin(ang), lt, 3.2 + k * 0.2, 0.4)
 def d_news_phone(base, lt):
     put_c(base, card(380, 520, ORG, True), 310, 1080, lt, 0.4); put_c(base, I("paper", 300, 360), 310, 1070, lt, 0.5)
     put_c(base, card(380, 520, BLUE, True), 770, 1080, lt, 0.7); put_c(base, I("phone", 300, 400), 770, 1070, lt, 0.8)
@@ -198,8 +215,10 @@ def d_decide(base, lt):
     sc, al = sp(lt, 2.4, 0.5); put(base, I("check", 120), 540, 1060, sc, al); put(base, tx("الوسيلة المناسبة", 56, INK), 540, 1330, 1, al)
 def d_logo(base, lt):
     put(base, glw((255, 255, 255), 700, 220), 540, 1090, 1, clamp(lt * 3))
-    sc, al = sp(lt, 0.3, 0.6); lg = art("logo.png", 420, "circle", (230, 236, 255)); put(base, lg, 540, 1060, sc * (1 + .02 * math.sin(lt * 3)), al)
-    put_c(base, card(760, 130, BLUE, False, BLUE, 40), 540, 1400, lt, 1.2); put_c(base, tx("طلبة البكالوريا · السنة الثانية", 52, (255, 255, 255)), 540, 1398, lt, 1.25)
+    sc, al = sp(lt, 0.3, 0.6); pres_card(base, 540, 1040, 880, 495, (0, 0, 960, 540), 44, 10, al, sc * (1 + .01 * math.sin(lt * 3)))
+    put_c(base, art("logo.png", 170, "circle", (230, 236, 255)), 170, 1310, lt, 0.9, 0.5)
+    put_c(base, card(660, 120, BLUE, False, BLUE, 40), 600, 1400, lt, 1.2); put_c(base, tx("طلبة البكالوريا · السنة الثانية", 48, (255, 255, 255)), 600, 1398, lt, 1.25)
+
 def d_prog(base, lt):
     put_c(base, card(900, 560, PURP, True), 540, 1030, lt, 0.4)
     put_c(base, I("chip", 230), 300, 960, lt, 0.6, 0.5); put_c(base, art("robot.png", 250, "round", (255, 255, 255)), 780, 960, lt, 0.9, 0.6, 1.0, rot=3 * math.sin(lt * 2))
@@ -215,11 +234,11 @@ def d_online(base, lt):
 
 def s_end(base, lt, t):
     put(base, glw((255, 214, 10), 700, 200), 540, 900, 1, clamp(lt * 2))
-    sc, al = sp(lt, 0.2, 0.6); lg = art("logo.png", 300, "circle", (230, 236, 255)); put(base, lg, 540, 420, sc, al)
-    put_c(base, tx("في إجازة نصف السنة", 100, INK), 540, 700, lt, 0.5); put_c(base, tx("استغل وقتك!", 128, ORG), 540, 880, lt, 0.9)
-    put_c(base, tx("برامج الأكاديمية العربية", 66, INK, TXM), 540, 1090, lt, 1.4); put_c(base, tx("لطلبة البكالوريا · السنة الثانية", 46, INK, TXM), 540, 1165, lt, 1.7); put_c(base, tx("مادة البرمجة والذكاء الاصطناعي", 46, PURP, TXM), 540, 1235, lt, 1.9)
-    sc, al = sp(lt, 2.2, 0.5); pu = 1 + 0.05 * math.sin(lt * 7); put(base, card(780, 190, BLUE, False, BLUE, 95), 540, 1400, sc * pu, al); put(base, tx("سجّل الآن!", 130, (255, 255, 255)), 540, 1392, sc * pu, al)
-    shine(base, (150, 1305, 930, 1495), lt, 1.0, 3.0); M.confetti(base, 0.0, lt)
+    sc, al = sp(lt, 0.2, 0.6); pres_card(base, 540, 400, 820, 462, (0, 0, 960, 540), 44, 10, al, sc); put(base, art("logo.png", 170, "circle", (230, 236, 255)), 190, 640, sc, al)
+    put_c(base, tx("في إجازة نصف السنة", 96, INK), 540, 790, lt, 0.5); put_c(base, tx("استغل وقتك!", 128, ORG), 540, 930, lt, 0.9)
+    put_c(base, tx("برامج الأكاديمية العربية", 62, INK, TXM), 540, 1075, lt, 1.4); put_c(base, tx("لطلبة البكالوريا · السنة الثانية", 46, INK, TXM), 540, 1150, lt, 1.7); put_c(base, tx("مادة البرمجة والذكاء الاصطناعي", 46, PURP, TXM), 540, 1215, lt, 1.9)
+    sc, al = sp(lt, 2.2, 0.5); pu = 1 + 0.05 * math.sin(lt * 7); put(base, card(780, 190, BLUE, False, BLUE, 95), 540, 1420, sc * pu, al); put(base, tx("سجّل الآن!", 130, (255, 255, 255)), 540, 1412, sc * pu, al)
+    shine(base, (150, 1325, 930, 1515), lt, 1.0, 3.0); M.confetti(base, 0.0, lt)
 
 SCENES = [
     dict(tag="برمجة", l1="قبل ما تبني موقع…", l2="اسأل: ليه موقع أصلاً؟", cap="قبل بناء أي موقع، اسأل: لماذا موقع أصلاً؟", fn=d_browser_q),
