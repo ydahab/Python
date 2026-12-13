@@ -201,9 +201,11 @@ def d_logo(base, lt):
     sc, al = sp(lt, 0.3, 0.6); lg = art("logo.png", 420, "circle", (230, 236, 255)); put(base, lg, 540, 1060, sc * (1 + .02 * math.sin(lt * 3)), al)
     put_c(base, card(760, 130, BLUE, False, BLUE, 40), 540, 1400, lt, 1.2); put_c(base, tx("طلبة البكالوريا · السنة الثانية", 52, (255, 255, 255)), 540, 1398, lt, 1.25)
 def d_prog(base, lt):
-    for k, (cx, lab, c, nm) in enumerate(((310, "البرمجة", BLUE, "chip"), (770, "الذكاء الاصطناعي", PURP, "rocket"))):
-        put_c(base, card(420, 400, c, True), cx, 960, lt, 0.4 + k * 0.5); put_c(base, I(nm, 190), cx, 925, lt, 0.5 + k * 0.5, 0.5); put_c(base, tx(lab, 54 if k == 0 else 42, c), cx, 1075, lt, 0.7 + k * 0.5)
-    rb = art("robot.png", 270, "round", (255, 255, 255)); put_c(base, rb, 540, 1330, lt, 1.6, 0.6, 1.0, rot=3 * math.sin(lt * 2))
+    put_c(base, card(900, 560, PURP, True), 540, 1030, lt, 0.4)
+    put_c(base, I("chip", 230), 300, 960, lt, 0.6, 0.5); put_c(base, art("robot.png", 250, "round", (255, 255, 255)), 780, 960, lt, 0.9, 0.6, 1.0, rot=3 * math.sin(lt * 2))
+    put_c(base, tx("مادة واحدة", 44, ORG, TXM), 540, 1130, lt, 1.5); put_c(base, tx("البرمجة والذكاء الاصطناعي", 58, PURP), 540, 1205, lt, 1.8)
+    put_c(base, card(560, 100, BLUE, False, BLUE, 40), 540, 1400, lt, 2.3); put_c(base, tx("لطلبة السنة الثانية", 52, (255, 255, 255)), 540, 1398, lt, 2.35)
+
 def d_aswan(base, lt):
     aw = art("aswan.png", 900, "round", (255, 255, 255)); put_c(base, aw, 540, 1010, lt, 0.4, 0.6)
     put_c(base, I("pin", 120, 150), 540, 1270 + 8 * math.sin(lt * 4), lt, 1.2, 0.5); put_c(base, tx("الأكاديمية العربية · أسوان", 56, INK), 540, 1400, lt, 1.5)
@@ -215,7 +217,7 @@ def s_end(base, lt, t):
     put(base, glw((255, 214, 10), 700, 200), 540, 900, 1, clamp(lt * 2))
     sc, al = sp(lt, 0.2, 0.6); lg = art("logo.png", 300, "circle", (230, 236, 255)); put(base, lg, 540, 420, sc, al)
     put_c(base, tx("في إجازة نصف السنة", 100, INK), 540, 700, lt, 0.5); put_c(base, tx("استغل وقتك!", 128, ORG), 540, 880, lt, 0.9)
-    put_c(base, tx("برامج الأكاديمية العربية", 66, INK, TXM), 540, 1090, lt, 1.4); put_c(base, tx("لطلبة البكالوريا · البرمجة والذكاء الاصطناعي", 44, INK, TXM), 540, 1175, lt, 1.7)
+    put_c(base, tx("برامج الأكاديمية العربية", 66, INK, TXM), 540, 1090, lt, 1.4); put_c(base, tx("لطلبة البكالوريا · السنة الثانية", 46, INK, TXM), 540, 1165, lt, 1.7); put_c(base, tx("مادة البرمجة والذكاء الاصطناعي", 46, PURP, TXM), 540, 1235, lt, 1.9)
     sc, al = sp(lt, 2.2, 0.5); pu = 1 + 0.05 * math.sin(lt * 7); put(base, card(780, 190, BLUE, False, BLUE, 95), 540, 1400, sc * pu, al); put(base, tx("سجّل الآن!", 130, (255, 255, 255)), 540, 1392, sc * pu, al)
     shine(base, (150, 1305, 930, 1495), lt, 1.0, 3.0); M.confetti(base, 0.0, lt)
 
@@ -229,7 +231,7 @@ SCENES = [
     dict(tag="السوشيال ميديا", l1="أسرع وسيلة", l2="لانتشار الأخبار", cap="شبكات التواصل (SNS) تنشر الأخبار أسرع من غيرها", fn=d_social),
     dict(tag="القرار الذكي", l1="لكل وسيلة مميزاتها وقيودها…", l2="والاختيار حسب الرسالة والجمهور", cap="الاختيار الذكي يعتمد على الرسالة والجمهور", fn=d_decide),
     dict(tag="الأكاديمية العربية", l1="وعشان تبني صح…", l2="ابدأ مع الأكاديمية العربية", cap="برامج الأكاديمية العربية لطلبة البكالوريا", fn=d_logo),
-    dict(tag="معسكر تدريبي", l1="للتدريب على الامتحانات", l2="البرمجة والذكاء الاصطناعي", cap="معسكر تدريبي لمادتي البرمجة والذكاء الاصطناعي", fn=d_prog),
+    dict(tag="معسكر تدريبي", l1="للتدريب على امتحان مادة", l2="البرمجة والذكاء الاصطناعي", cap="معسكر تدريبي لمادة البرمجة والذكاء الاصطناعي لطلبة السنة الثانية", fn=d_prog),
     dict(tag="حضوري", l1="في الأكاديمية العربية", l2="بأسوان", cap="حضورياً في الأكاديمية العربية بأسوان", fn=d_aswan),
     dict(tag="أونلاين", l1="أو أونلاين…", l2="اختار اللي يناسبك", cap="أو أونلاين، اختر ما يناسبك", fn=d_online),
 ]
@@ -261,7 +263,10 @@ if __name__ == "__main__":
         for t in [1.5, 3.5, 9.0, 11.5, 14.5, 19.0, 24.5, 29.0, 31.0, 33.5, 37.0, 46.0, 53.0, 59.0, 64.0, 67.5, 71.0, 74.0]: frame(int(t * FPS)).resize((360, 640)).save(B / f"ad2_pv_{t:05.1f}.png")
         sys.exit()
     n = int(TOTAL * FPS); chunks = [(i, min(n, i + 90), k) for k, i in enumerate(range(0, n, 90))]
-    with Pool(4) as p: p.map(chunk, chunks)
+    import os
+    redo = os.environ.get("REDO")
+    todo = [c for c in chunks if (not redo or str(c[2]) in redo.split(","))]
+    with Pool(4) as p: p.map(chunk, todo)
     (B / "ad2_list.txt").write_text("".join(f"file 'ad2_seg{k:02d}.mp4'\n" for _, _, k in chunks))
     voice = "[1:a]adelay=800|800,highpass=f=80,acompressor=threshold=-24dB:ratio=3:attack=5:release=80:makeup=7,loudnorm=I=-15:TP=-1.5:LRA=7,volume=1.0[v];[2:a]volume=1.0[m];[v][m]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.95,atrim=0:77,afade=t=out:st=75.5:d=1.5[a]"
     r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(B / "ad2_list.txt"), "-i", str(A / "pptx_narration.mp3"), "-i", str(B / "ad_bed.wav"),
