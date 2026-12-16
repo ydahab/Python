@@ -1,0 +1,2157 @@
+[
+ {
+  "key": "Q0",
+  "text": "For which situation do the slides recommend sequential (online) search over building an index?",
+  "c": "The text is small (a few megabytes) and the collection changes very often",
+  "w": [
+   "The collection is large and updated at regular intervals such as daily",
+   "The collection is a journal archive queried constantly by many users",
+   "Index space is cheap and the text rarely changes after it is stored"
+  ],
+  "exp": "Slide 2: sequential search suits small texts, very volatile collections, or cases where the space of an index cannot be afforded.",
+  "slide": 2,
+  "ans": 0,
+  "opts": [
+   "The text is small (a few megabytes) and the collection changes very often",
+   "The collection is large and updated at regular intervals such as daily",
+   "The collection is a journal archive queried constantly by many users",
+   "Index space is cheap and the text rarely changes after it is stored"
+  ],
+  "n": 1,
+  "letter": "A"
+ },
+ {
+  "key": "Q1",
+  "text": "What does it mean for a collection to be “semi-static”, as used when deciding to build an index?",
+  "c": "It is updated at regular intervals, such as daily, rather than with constant single-word insertions",
+  "w": [
+   "It never changes once the index has been built, so it is only ever read afterwards",
+   "It receives thousands of single-word insertions every second without any pause",
+   "It is small enough, a few megabytes, that scanning it each time is cheap"
+  ],
+  "exp": "Slide 2 and notes: indices pay off for large, semi-static collections, updated at reasonably regular intervals, not thousands of single-word insertions per second.",
+  "slide": 2,
+  "ans": 0,
+  "opts": [
+   "It is updated at regular intervals, such as daily, rather than with constant single-word insertions",
+   "It never changes once the index has been built, so it is only ever read afterwards",
+   "It receives thousands of single-word insertions every second without any pause",
+   "It is small enough, a few megabytes, that scanning it each time is cheap"
+  ],
+  "n": 2,
+  "letter": "A"
+ },
+ {
+  "key": "Q2",
+  "text": "What approach do the slides say works best for medium databases of up to about 200 MB?",
+  "c": "Techniques that combine indexed and sequential search",
+  "w": [
+   "Purely sequential search with no preprocessing of the text",
+   "A suffix tree over every position of the text",
+   "Only signature files, because they use no extra memory"
+  ],
+  "exp": "Slide 2: for medium databases, up to about 200 MB, the most successful techniques combine the two (the index narrows the search, then online search finishes it).",
+  "slide": 2,
+  "ans": 1,
+  "opts": [
+   "Purely sequential search with no preprocessing of the text",
+   "Techniques that combine indexed and sequential search",
+   "A suffix tree over every position of the text",
+   "Only signature files, because they use no extra memory"
+  ],
+  "n": 3,
+  "letter": "B"
+ },
+ {
+  "key": "Q3",
+  "text": "In the deck’s notation, what does m stand for?",
+  "c": "The length of the pattern, with m much smaller than n",
+  "w": [
+   "The size of the text database being searched",
+   "The main memory available for building the index",
+   "The size of a piece of text added or deleted"
+  ],
+  "exp": "Slide 3: n is the size of the text database, m the pattern length (m much smaller than n), M the main memory, and n′ the size of text added or deleted.",
+  "slide": 3,
+  "ans": 3,
+  "opts": [
+   "The size of the text database being searched",
+   "The main memory available for building the index",
+   "The size of a piece of text added or deleted",
+   "The length of the pattern, with m much smaller than n"
+  ],
+  "n": 4,
+  "letter": "D"
+ },
+ {
+  "key": "Q4",
+  "text": "How long does it take to look up a word of length m in a trie, according to the slides?",
+  "c": "O(m), however many strings are stored",
+  "w": [
+   "O(log n), where n is the number of strings stored",
+   "O(n), because every stored string may be compared",
+   "O(m·n), because each stored string is tried in turn"
+  ],
+  "exp": "Slide 4: the cost of a trie lookup is O(m) for a word of length m, independent of how many strings are stored.",
+  "slide": 4,
+  "ans": 0,
+  "opts": [
+   "O(m), however many strings are stored",
+   "O(log n), where n is the number of strings stored",
+   "O(n), because every stored string may be compared",
+   "O(m·n), because each stored string is tried in turn"
+  ],
+  "n": 5,
+  "letter": "A"
+ },
+ {
+  "key": "Q5",
+  "text": "In an inverted file, what is the “vocabulary”?",
+  "c": "The set of all different words in the text, lower-cased, with stopwords left out",
+  "w": [
+   "The list of all text positions at which each indexed word occurs in the text",
+   "The sorted list of all suffixes, one for each indexed position in the text",
+   "The table of bit masks that records which words occur in each block"
+  ],
+  "exp": "Slide 5: the vocabulary is the set of all different words, lower-cased, with stopwords such as “is” and “a” left out; the occurrences are the position lists.",
+  "slide": 5,
+  "ans": 1,
+  "opts": [
+   "The list of all text positions at which each indexed word occurs in the text",
+   "The set of all different words in the text, lower-cased, with stopwords left out",
+   "The sorted list of all suffixes, one for each indexed position in the text",
+   "The table of bit masks that records which words occur in each block"
+  ],
+  "n": 6,
+  "letter": "B"
+ },
+ {
+  "key": "Q6",
+  "text": "Using the sample inverted index, which word would NOT appear in the vocabulary?",
+  "c": "is",
+  "w": [
+   "made",
+   "letters",
+   "many"
+  ],
+  "exp": "Slide 5: stopwords such as “is” and “a” are left out of the vocabulary; made, letters and many are all indexed.",
+  "slide": 5,
+  "ans": 3,
+  "opts": [
+   "made",
+   "letters",
+   "many",
+   "is"
+  ],
+  "n": 7,
+  "letter": "D"
+ },
+ {
+  "key": "Q7",
+  "text": "According to the sample index, at which character positions does the word “words” occur?",
+  "c": "33 and 40",
+  "w": [
+   "11 and 19",
+   "28 and 33",
+   "50 and 60"
+  ],
+  "exp": "Slide 5: the sample index lists words → 33, 40 (text → 11, 19; many → 28; made → 50; letters → 60).",
+  "slide": 5,
+  "ans": 3,
+  "opts": [
+   "11 and 19",
+   "28 and 33",
+   "50 and 60",
+   "33 and 40"
+  ],
+  "n": 8,
+  "letter": "D"
+ },
+ {
+  "key": "Q8",
+  "text": "What advantage do the slides give for indexing WORD positions instead of character positions?",
+  "c": "Word positions simplify phrase and proximity queries",
+  "w": [
+   "Word positions jump straight to the match in the text",
+   "Word positions make the vocabulary smaller than character positions",
+   "Word positions remove the need to handle stopwords"
+  ],
+  "exp": "Slide 5: word positions simplify phrase and proximity queries; character positions jump straight to the match.",
+  "slide": 5,
+  "ans": 0,
+  "opts": [
+   "Word positions simplify phrase and proximity queries",
+   "Word positions jump straight to the match in the text",
+   "Word positions make the vocabulary smaller than character positions",
+   "Word positions remove the need to handle stopwords"
+  ],
+  "n": 9,
+  "letter": "A"
+ },
+ {
+  "key": "Q9",
+  "text": "How does the size of the vocabulary grow with the text size n, according to the slides?",
+  "c": "Sublinearly, as O(n^β) with β between 0.4 and 0.6 in practice",
+  "w": [
+   "Linearly, as O(n), because every word is new",
+   "Logarithmically, so it never exceeds a few kilobytes",
+   "Quadratically, as O(n²), because of all word pairs"
+  ],
+  "exp": "Slide 6: by Heaps’ law the vocabulary grows as O(n^β), with β between 0.4 and 0.6 (about 5 MB for 1 GB of TREC-2).",
+  "slide": 6,
+  "ans": 2,
+  "opts": [
+   "Linearly, as O(n), because every word is new",
+   "Logarithmically, so it never exceeds a few kilobytes",
+   "Sublinearly, as O(n^β) with β between 0.4 and 0.6 in practice",
+   "Quadratically, as O(n²), because of all word pairs"
+  ],
+  "n": 10,
+  "letter": "C"
+ },
+ {
+  "key": "Q10",
+  "text": "Why does the occurrences part of an inverted index need O(n) extra space?",
+  "c": "Every indexed word in the text is referenced once",
+  "w": [
+   "Every distinct word is stored once for each block",
+   "Every stopword needs its own pointer to the text",
+   "Every suffix of the text needs a pointer in the file"
+  ],
+  "exp": "Slide 6: every indexed word in the text is referenced once, so the extra space is O(n) (30–40% of the text size, even without stopwords).",
+  "slide": 6,
+  "ans": 2,
+  "opts": [
+   "Every distinct word is stored once for each block",
+   "Every stopword needs its own pointer to the text",
+   "Every indexed word in the text is referenced once",
+   "Every suffix of the text needs a pointer in the file"
+  ],
+  "n": 11,
+  "letter": "C"
+ },
+ {
+  "key": "Q11",
+  "text": "A full inverted index is built on a 1 GB text, and the occurrences take 30–40% of the text size. Roughly how large are the occurrences?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 6. Steps: 1 GB ≈ 1,000 MB; 30% × 1,000 MB = 300 MB; 40% × 1,000 MB = 400 MB; so about 300–400 MB (the vocabulary adds only about 5 MB).",
+  "fixed": {
+   "fixed": [
+    "About 5 MB",
+    "About 50 MB",
+    "About 300 to 400 MB",
+    "About 1 GB"
+   ],
+   "ans": 2
+  },
+  "slide": 6,
+  "opts": [
+   "About 5 MB",
+   "About 50 MB",
+   "About 300 to 400 MB",
+   "About 1 GB"
+  ],
+  "ans": 2,
+  "n": 12,
+  "letter": "C"
+ },
+ {
+  "key": "Q12",
+  "text": "Why does block addressing shrink an inverted index to about 5% of the text?",
+  "c": "Pointers get smaller, and repeats inside one block collapse into a single entry",
+  "w": [
+   "Stopwords are replaced by bit masks, and the masks need less space than pointers",
+   "The vocabulary is compressed with a Huffman code, and occurrences are then dropped",
+   "Exact positions are kept only for the rarest words, and the others are removed"
+  ],
+  "exp": "Slides 6 and 8: block addressing points to blocks instead of exact positions, so pointers are smaller (fewer blocks) and repeats in a block become one entry.",
+  "slide": 6,
+  "ans": 0,
+  "opts": [
+   "Pointers get smaller, and repeats inside one block collapse into a single entry",
+   "Stopwords are replaced by bit masks, and the masks need less space than pointers",
+   "The vocabulary is compressed with a Huffman code, and occurrences are then dropped",
+   "Exact positions are kept only for the rarest words, and the others are removed"
+  ],
+  "n": 13,
+  "letter": "A"
+ },
+ {
+  "key": "Q15",
+  "text": "In Table 8.1, for a large (2 GB) text with stopwords not indexed, full word addressing needs 35% of the text and 256 blocks need 0.5%. How many times smaller is the 256-block index?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 7. Steps: 35% ÷ 0.5% = 70, so the 256-block index is about 70 times smaller.",
+  "fixed": {
+   "fixed": [
+    "About 7 times",
+    "About 70 times",
+    "About 700 times",
+    "About 2 times"
+   ],
+   "ans": 1
+  },
+  "slide": 7,
+  "opts": [
+   "About 7 times",
+   "About 70 times",
+   "About 700 times",
+   "About 2 times"
+  ],
+  "ans": 1,
+  "n": 14,
+  "letter": "B"
+ },
+ {
+  "key": "Q16",
+  "text": "What is the catch of using only 256 blocks, according to Table 8.1?",
+  "c": "Beyond about 200 MB it stops working well, as each block becomes too large to scan",
+  "w": [
+   "The index becomes larger than a full inverted index once the text passes 200 MB",
+   "Phrase queries can no longer be answered at all once blocks are used for the text",
+   "The vocabulary can no longer be kept in main memory when only 256 blocks exist"
+  ],
+  "exp": "Slide 7: with 256 blocks, the index stops working well beyond about 200 MB because each block becomes too large to scan.",
+  "slide": 7,
+  "ans": 1,
+  "opts": [
+   "The index becomes larger than a full inverted index once the text passes 200 MB",
+   "Beyond about 200 MB it stops working well, as each block becomes too large to scan",
+   "Phrase queries can no longer be answered at all once blocks are used for the text",
+   "The vocabulary can no longer be kept in main memory when only 256 blocks exist"
+  ],
+  "n": 15,
+  "letter": "B"
+ },
+ {
+  "key": "Q13",
+  "text": "In the block-addressed sample index (four blocks), which blocks does the word “text” point to?",
+  "c": "Blocks 1 and 2",
+  "w": [
+   "Block 3 only",
+   "Blocks 3 and 4",
+   "Blocks 1 and 3"
+  ],
+  "exp": "Slide 8: the entry for text is “1, 2”; words is block 3 (two hits, one entry); letters and made are block 4; many is block 2.",
+  "slide": 8,
+  "ans": 1,
+  "opts": [
+   "Block 3 only",
+   "Blocks 1 and 2",
+   "Blocks 3 and 4",
+   "Blocks 1 and 3"
+  ],
+  "n": 16,
+  "letter": "B"
+ },
+ {
+  "key": "Q14",
+  "text": "Why is block addressing a poor fit for remote text such as the Web?",
+  "c": "The text must be at hand at search time, so matching blocks can be scanned",
+  "w": [
+   "Blocks cannot be created for text that is written in HTML or other markup tags",
+   "The pointers become too large to fit in 16 bits when the text is a remote one",
+   "Block addresses cannot be sorted into text order, so lists could not be merged"
+  ],
+  "exp": "Slide 8: exact positions are lost, so phrase and proximity queries must scan matching blocks online, which requires the text to be available at search time.",
+  "slide": 8,
+  "ans": 2,
+  "opts": [
+   "Blocks cannot be created for text that is written in HTML or other markup tags",
+   "The pointers become too large to fit in 16 bits when the text is a remote one",
+   "The text must be at hand at search time, so matching blocks can be scanned",
+   "Block addresses cannot be sorted into text order, so lists could not be merged"
+  ],
+  "n": 17,
+  "letter": "C"
+ },
+ {
+  "key": "Q17",
+  "text": "Which sequence correctly lists the three steps of searching an inverted index?",
+  "c": "Vocabulary search, retrieve occurrences, manipulate occurrences",
+  "w": [
+   "Retrieve occurrences, vocabulary search, rank documents",
+   "Manipulate occurrences, vocabulary search, retrieve text",
+   "Vocabulary search, scan the text, build the signature"
+  ],
+  "exp": "Slide 9: step 1 vocabulary search, step 2 retrieve occurrences, step 3 manipulate occurrences (phrases, proximity, Boolean operators).",
+  "slide": 9,
+  "ans": 0,
+  "opts": [
+   "Vocabulary search, retrieve occurrences, manipulate occurrences",
+   "Retrieve occurrences, vocabulary search, rank documents",
+   "Manipulate occurrences, vocabulary search, retrieve text",
+   "Vocabulary search, scan the text, build the signature"
+  ],
+  "n": 18,
+  "letter": "A"
+ },
+ {
+  "key": "Q18",
+  "text": "Which vocabulary structure cannot answer prefix or range queries?",
+  "c": "A hash table",
+  "w": [
+   "A trie",
+   "A sorted list searched by binary search",
+   "A suffix array of the vocabulary"
+  ],
+  "exp": "Slide 9: hashing and tries find a word in O(m), but hashing cannot do prefix or range queries; a sorted list with binary search costs O(log n) and is competitive.",
+  "slide": 9,
+  "ans": 2,
+  "opts": [
+   "A trie",
+   "A sorted list searched by binary search",
+   "A hash table",
+   "A suffix array of the vocabulary"
+  ],
+  "n": 19,
+  "letter": "C"
+ },
+ {
+  "key": "Q19",
+  "text": "When solving a phrase query, one occurrence list has 10 positions and the other 1,000,000. What do the slides suggest?",
+  "c": "Binary-search each item of the short list in the long list, not walking both in step",
+  "w": [
+   "Walk both lists in step, which is always the cheapest option for a phrase query",
+   "Discard the long list and scan the text itself for each position of the short list",
+   "Merge both lists into a trie first and then compare every pair of its entries"
+  ],
+  "exp": "Slide 9: if one list is much shorter, as Zipf’s law makes common, binary-search its items in the longer list instead of walking both in step.",
+  "slide": 9,
+  "ans": 0,
+  "opts": [
+   "Binary-search each item of the short list in the long list, not walking both in step",
+   "Walk both lists in step, which is always the cheapest option for a phrase query",
+   "Discard the long list and scan the text itself for each position of the short list",
+   "Merge both lists into a trie first and then compare every pair of its entries"
+  ],
+  "n": 20,
+  "letter": "A"
+ },
+ {
+  "key": "Q20",
+  "text": "A text of 8 GB is indexed with 1 GB of main memory using partial indices merged in pairs. How many partial indices and merge levels result?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 10: there are O(n/M) partial indices and log₂(n/M) merge levels. Steps: n/M = 8 GB ÷ 1 GB = 8 partial indices; log₂ 8 = 3 merge levels.",
+  "fixed": {
+   "fixed": [
+    "8 partial indices and 3 levels",
+    "8 partial indices and 8 levels",
+    "3 partial indices and 8 levels",
+    "16 partial indices and 4 levels"
+   ],
+   "ans": 0
+  },
+  "slide": 10,
+  "opts": [
+   "8 partial indices and 3 levels",
+   "8 partial indices and 8 levels",
+   "3 partial indices and 8 levels",
+   "16 partial indices and 4 levels"
+  ],
+  "ans": 0,
+  "n": 21,
+  "letter": "A"
+ },
+ {
+  "key": "Q21",
+  "text": "Why is merging two partial inverted indices fast, according to the slides?",
+  "c": "The lists only need concatenating",
+  "w": [
+   "Both indices are stored as a single trie in memory",
+   "The posting lists are re-sorted with a linear-time sort",
+   "The text must be read again only for repeated words"
+  ],
+  "exp": "Slide 10: each level above merges pairs, and merging is fast because the lists only need concatenating.",
+  "slide": 10,
+  "ans": 0,
+  "opts": [
+   "The lists only need concatenating",
+   "Both indices are stored as a single trie in memory",
+   "The posting lists are re-sorted with a linear-time sort",
+   "The text must be read again only for repeated words"
+  ],
+  "n": 22,
+  "letter": "A"
+ },
+ {
+  "key": "Q22",
+  "text": "What is a suffix in the context of suffix trees and suffix arrays?",
+  "c": "The string from an indexed position to the end of the text",
+  "w": [
+   "A word that ends at an indexed position of the text",
+   "The last word of each block of the text",
+   "A stem obtained by removing the ending of a word"
+  ],
+  "exp": "Slide 11: a suffix runs from a position to the end of the text; index points select which suffixes are retrievable (indexing only word beginnings behaves like an inverted index).",
+  "slide": 11,
+  "ans": 0,
+  "opts": [
+   "The string from an indexed position to the end of the text",
+   "A word that ends at an indexed position of the text",
+   "The last word of each block of the text",
+   "A stem obtained by removing the ending of a word"
+  ],
+  "n": 23,
+  "letter": "A"
+ },
+ {
+  "key": "Q23",
+  "text": "How does a Patricia tree reduce the size of a suffix tree?",
+  "c": "It compresses unary paths, giving O(n) nodes instead of O(n²)",
+  "w": [
+   "It stores only the suffixes that begin with a vowel",
+   "It replaces each edge label with a signature",
+   "It keeps only word beginnings as index points"
+  ],
+  "exp": "Slide 11: a suffix tree is a trie over all suffixes, compacted into a Patricia tree where unary paths are compressed, so it has O(n) nodes instead of O(n²).",
+  "slide": 11,
+  "ans": 1,
+  "opts": [
+   "It stores only the suffixes that begin with a vowel",
+   "It compresses unary paths, giving O(n) nodes instead of O(n²)",
+   "It replaces each edge label with a signature",
+   "It keeps only word beginnings as index points"
+  ],
+  "n": 24,
+  "letter": "B"
+ },
+ {
+  "key": "Q24",
+  "text": "A suffix tree needs 12–24 bytes per node, giving 120–240% overhead. For a 50 MB text, roughly how much space does the tree need?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 11. Steps: 120% × 50 MB = 60 MB; 240% × 50 MB = 120 MB; so about 60–120 MB, more than the text itself.",
+  "fixed": {
+   "fixed": [
+    "About 5 to 10 MB",
+    "About 20 MB",
+    "About 60 to 120 MB",
+    "About 600 to 1,200 MB"
+   ],
+   "ans": 2
+  },
+  "slide": 11,
+  "opts": [
+   "About 5 to 10 MB",
+   "About 20 MB",
+   "About 60 to 120 MB",
+   "About 600 to 1,200 MB"
+  ],
+  "ans": 2,
+  "n": 25,
+  "letter": "C"
+ },
+ {
+  "key": "Q25",
+  "text": "For which applications do the slides recommend suffix structures over inverted files?",
+  "c": "Complex queries, phrases, and texts with no notion of “word”, such as DNA data",
+  "w": [
+   "Small texts that change thousands of times per second and cannot afford any index",
+   "Natural-language collections whose users query only single words, most of the time",
+   "Office systems whose text is small and rarely queried, where space matters most"
+  ],
+  "exp": "Slide 11: use suffix structures for complex queries, phrases, and texts with no notion of word; for word queries, inverted files win. Signature files suit office systems (slide 29).",
+  "slide": 11,
+  "ans": 2,
+  "opts": [
+   "Small texts that change thousands of times per second and cannot afford any index",
+   "Natural-language collections whose users query only single words, most of the time",
+   "Complex queries, phrases, and texts with no notion of “word”, such as DNA data",
+   "Office systems whose text is small and rarely queried, where space matters most"
+  ],
+  "n": 26,
+  "letter": "C"
+ },
+ {
+  "key": "Q51",
+  "text": "A team must index DNA sequences, in which there are no words and any substring may be queried. Which index fits best?",
+  "c": "A suffix array (or tree), which sees the text as one long string",
+  "w": [
+   "A word-oriented inverted file, in which every key is a word of the text vocabulary",
+   "A signature file with one mask per word, in which the false drops are checked online",
+   "Sequential search only, since a text of DNA symbols cannot be indexed in any way"
+  ],
+  "exp": "Slides 11 and 16: inverted files assume words; suffix structures suit texts with no notion of word, such as genetic databases.",
+  "slide": 11,
+  "ans": 2,
+  "opts": [
+   "A word-oriented inverted file, in which every key is a word of the text vocabulary",
+   "A signature file with one mask per word, in which the false drops are checked online",
+   "A suffix array (or tree), which sees the text as one long string",
+   "Sequential search only, since a text of DNA symbols cannot be indexed in any way"
+  ],
+  "n": 27,
+  "letter": "C"
+ },
+ {
+  "key": "Q26",
+  "text": "What exactly is a suffix array?",
+  "c": "The sorted list of pointers to the suffixes, from the suffix tree’s leaves read left to right",
+  "w": [
+   "A table of bit masks, one for each block, each built by OR-ing the signatures of its words",
+   "A vocabulary of the different words, each with a list of the positions where it occurs",
+   "A trie over all the suffixes in which the unary paths have been compressed into one edge"
+  ],
+  "exp": "Slide 12: a suffix array is just the pointers, sorted by the suffix they point to; one pointer per suffix means about 40% overhead.",
+  "slide": 12,
+  "ans": 2,
+  "opts": [
+   "A table of bit masks, one for each block, each built by OR-ing the signatures of its words",
+   "A vocabulary of the different words, each with a list of the positions where it occurs",
+   "The sorted list of pointers to the suffixes, from the suffix tree’s leaves read left to right",
+   "A trie over all the suffixes in which the unary paths have been compressed into one edge"
+  ],
+  "n": 28,
+  "letter": "C"
+ },
+ {
+  "key": "Q27",
+  "text": "In the sample suffix array, “text has many…” (pointer 19) comes before “text. A text…” (pointer 11). What does this show?",
+  "c": "Suffixes are stored in lexicographic order of the text they point to",
+  "w": [
+   "Pointers are stored in increasing order of their text position",
+   "Words that occur more often are placed first in the array",
+   "The array is ordered by the length of each suffix"
+  ],
+  "exp": "Slide 12: the array lists the suffixes in sorted order (… text 19, text 11 …), unlike an inverted list, which stores 11, 19 sorted by position.",
+  "slide": 12,
+  "ans": 1,
+  "opts": [
+   "Pointers are stored in increasing order of their text position",
+   "Suffixes are stored in lexicographic order of the text they point to",
+   "Words that occur more often are placed first in the array",
+   "The array is ordered by the length of each suffix"
+  ],
+  "n": 29,
+  "letter": "B"
+ },
+ {
+  "key": "Q28",
+  "text": "What is the purpose of the supra-index of a suffix array?",
+  "c": "A sample of one entry in every b, with its first ℓ characters, kept in memory",
+  "w": [
+   "A compressed copy of the whole suffix array that is kept in main memory at all times",
+   "A set of bit masks that rejects every block that cannot contain the searched pattern",
+   "A trie over the vocabulary that replaces the array when the text is a large collection"
+  ],
+  "exp": "Slide 12: the supra-index samples one entry in b with its first ℓ characters; it fits in memory and cuts disk accesses.",
+  "slide": 12,
+  "ans": 3,
+  "opts": [
+   "A compressed copy of the whole suffix array that is kept in main memory at all times",
+   "A set of bit masks that rejects every block that cannot contain the searched pattern",
+   "A trie over the vocabulary that replaces the array when the text is a large collection",
+   "A sample of one entry in every b, with its first ℓ characters, kept in memory"
+  ],
+  "n": 30,
+  "letter": "D"
+ },
+ {
+  "key": "Q29",
+  "text": "A suffix array has 1,200 entries and a supra-index samples one entry in every b = 3. How many entries does the supra-index hold?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 12: the supra-index samples one entry in b. Steps: 1,200 ÷ 3 = 400 entries.",
+  "fixed": {
+   "fixed": [
+    "120 entries",
+    "400 entries",
+    "1,200 entries",
+    "3,600 entries"
+   ],
+   "ans": 1
+  },
+  "slide": 12,
+  "opts": [
+   "120 entries",
+   "400 entries",
+   "1,200 entries",
+   "3,600 entries"
+  ],
+  "ans": 1,
+  "n": 31,
+  "letter": "B"
+ },
+ {
+  "key": "Q30",
+  "text": "How does a suffix array with a vocabulary supra-index differ from an inverted index?",
+  "c": "Only in the order of each word’s occurrences: following text, or by position",
+  "w": [
+   "The suffix array can find only substrings, while the inverted file can find only words",
+   "The inverted file stores the suffixes of the text, while the array stores its words",
+   "The suffix array needs no pointers into the text, while the inverted file needs them"
+  ],
+  "exp": "Slide 12: “text” points to 19, 11 in the suffix array (sorted by following text) and to 11, 19 in an inverted list (sorted by position).",
+  "slide": 12,
+  "ans": 1,
+  "opts": [
+   "The suffix array can find only substrings, while the inverted file can find only words",
+   "Only in the order of each word’s occurrences: following text, or by position",
+   "The inverted file stores the suffixes of the text, while the array stores its words",
+   "The suffix array needs no pointers into the text, while the inverted file needs them"
+  ],
+  "n": 32,
+  "letter": "B"
+ },
+ {
+  "key": "Q31",
+  "text": "To find all suffixes starting with “made”, which pair of limits do two binary searches use?",
+  "c": "Suffixes S with “made” ≤ S < “madf”",
+  "w": [
+   "Suffixes S with “made” ≤ S < “mada”",
+   "Suffixes S with “mad” ≤ S < “made”",
+   "Suffixes S with “made” ≤ S < “makers”"
+  ],
+  "exp": "Slide 13: to find “text” the array is searched for suffixes with “text” ≤ S < “texu”; the upper limit is the next possible string (here, “madf”).",
+  "slide": 13,
+  "ans": 1,
+  "opts": [
+   "Suffixes S with “made” ≤ S < “mada”",
+   "Suffixes S with “made” ≤ S < “madf”",
+   "Suffixes S with “mad” ≤ S < “made”",
+   "Suffixes S with “made” ≤ S < “makers”"
+  ],
+  "n": 33,
+  "letter": "B"
+ },
+ {
+  "key": "Q32",
+  "text": "Compare how a suffix tree and a suffix array search for a word of length m in a text of size n.",
+  "c": "The tree takes O(m); the array takes O(log n) by binary search",
+  "w": [
+   "The tree takes O(log n) by binary search; the array takes O(m) with a simple trie",
+   "Both take O(n), because both of them must scan the whole text for every query word",
+   "The tree takes O(m·n); the array takes O(n) because its pointers are sorted in order"
+  ],
+  "exp": "Slide 13: suffix tree O(m), suffix array O(log n); a phrase is searched as one pattern.",
+  "slide": 13,
+  "ans": 2,
+  "opts": [
+   "The tree takes O(log n) by binary search; the array takes O(m) with a simple trie",
+   "Both take O(n), because both of them must scan the whole text for every query word",
+   "The tree takes O(m); the array takes O(log n) by binary search",
+   "The tree takes O(m·n); the array takes O(n) because its pointers are sorted in order"
+  ],
+  "n": 34,
+  "letter": "C"
+ },
+ {
+  "key": "Q33",
+  "text": "Why is disk the bottleneck when searching a suffix array, and how is it eased?",
+  "c": "Each binary-search step is a random seek; an in-memory supra-index cuts disk time to ~25%",
+  "w": [
+   "The array must be sorted again for each query; building a vocabulary avoids that cost",
+   "Pointers must be decoded from gaps at each step; a Huffman code removes the decoding",
+   "The text must be decompressed for each probe; a Hu-Tucker code removes that decoding"
+  ],
+  "exp": "Slide 13: each probe of the binary search is a random seek; starting in the in-memory supra-index cuts disk time to about 25%, and head-aware binary search saves another 40–60%.",
+  "slide": 13,
+  "ans": 3,
+  "opts": [
+   "The array must be sorted again for each query; building a vocabulary avoids that cost",
+   "Pointers must be decoded from gaps at each step; a Huffman code removes the decoding",
+   "The text must be decompressed for each probe; a Hu-Tucker code removes that decoding",
+   "Each binary-search step is a random seek; an in-memory supra-index cuts disk time to ~25%"
+  ],
+  "n": 35,
+  "letter": "D"
+ },
+ {
+  "key": "Q34",
+  "text": "How does the prefix-doubling method improve on sorting suffix pointers directly in main memory?",
+  "c": "It bucket-sorts by 1, 2, 4, 8… letters: average O(n log log n), text read only first",
+  "w": [
+   "It sorts only the word beginnings of the text, so the worst case is O(n) as a result",
+   "It builds a trie and reads its leaves, so that no access to the text is ever needed",
+   "It merges blocks using counters, so that no sorting at all is needed for the array"
+  ],
+  "exp": "Slide 14: direct sorting is O(n log n) string comparisons with random text accesses; prefix doubling makes each round O(n), with worst case O(n log n) and average O(n log log n).",
+  "slide": 14,
+  "ans": 3,
+  "opts": [
+   "It sorts only the word beginnings of the text, so the worst case is O(n) as a result",
+   "It builds a trie and reads its leaves, so that no access to the text is ever needed",
+   "It merges blocks using counters, so that no sorting at all is needed for the array",
+   "It bucket-sorts by 1, 2, 4, 8… letters: average O(n log log n), text read only first"
+  ],
+  "n": 36,
+  "letter": "D"
+ },
+ {
+  "key": "Q35",
+  "text": "How is a suffix array built for a text larger than memory, and how fast is it?",
+  "c": "Block by block: build, count suffixes between entries, merge by counters; 0.8 MB/min, 5–10× slower than inverted",
+  "w": [
+   "Block by block with a trie, then merge the tries; about 8 MB/min, as fast as an inverted index",
+   "In a single pass that builds a signature for every suffix; about 12 MB/min, no slower than the other indices",
+   "By sorting all the pointers directly on disk with no blocks; about 80 MB/min on the 250 MB text"
+  ],
+  "exp": "Slide 14: steps a–c build, count and merge without touching the text; speed 0.8 MB/min on 250 MB, which is 5–10 times slower than building an inverted index.",
+  "slide": 14,
+  "ans": 2,
+  "opts": [
+   "Block by block with a trie, then merge the tries; about 8 MB/min, as fast as an inverted index",
+   "In a single pass that builds a signature for every suffix; about 12 MB/min, no slower than the other indices",
+   "Block by block: build, count suffixes between entries, merge by counters; 0.8 MB/min, 5–10× slower than inverted",
+   "By sorting all the pointers directly on disk with no blocks; about 80 MB/min on the 250 MB text"
+  ],
+  "n": 37,
+  "letter": "C"
+ },
+ {
+  "key": "Q36",
+  "text": "How is the signature of a block of text built in a signature file?",
+  "c": "Each word is hashed to a B-bit mask; the block’s mask is the OR of its b words’ masks",
+  "w": [
+   "Each word is hashed to a B-bit mask; the block’s mask is the AND of its b words’ masks",
+   "Each block stores the exact positions of every one of the words that it contains in it",
+   "The block’s mask is the hash of the whole block of text taken as a single long string"
+  ],
+  "exp": "Slide 15: each block of b words gets a B-bit mask that is the OR of its words’ signatures.",
+  "slide": 15,
+  "ans": 3,
+  "opts": [
+   "Each word is hashed to a B-bit mask; the block’s mask is the AND of its b words’ masks",
+   "Each block stores the exact positions of every one of the words that it contains in it",
+   "The block’s mask is the hash of the whole block of text taken as a single long string",
+   "Each word is hashed to a B-bit mask; the block’s mask is the OR of its b words’ masks"
+  ],
+  "n": 38,
+  "letter": "D"
+ },
+ {
+  "key": "Q37",
+  "text": "A query word has signature W. When does a block pass the signature test?",
+  "c": "When W & Bᵢ = W: every bit set in W is also set in the block mask Bᵢ",
+  "w": [
+   "When W & Bᵢ = 0, that is, the query mask and the block mask have no bit in common",
+   "When W = Bᵢ, that is, the two masks are exactly equal to each other, bit for bit",
+   "When W | Bᵢ = W, that is, the block mask adds no new bit to the query signature"
+  ],
+  "exp": "Slide 15: keep blocks where W & Bᵢ = W; if a query bit is missing from a block’s mask, the word is not there.",
+  "slide": 15,
+  "ans": 1,
+  "opts": [
+   "When W & Bᵢ = 0, that is, the query mask and the block mask have no bit in common",
+   "When W & Bᵢ = W: every bit set in W is also set in the block mask Bᵢ",
+   "When W = Bᵢ, that is, the two masks are exactly equal to each other, bit for bit",
+   "When W | Bᵢ = W, that is, the block mask adds no new bit to the query signature"
+  ],
+  "n": 39,
+  "letter": "B"
+ },
+ {
+  "key": "Q38",
+  "text": "What is a “false drop” in a signature file?",
+  "c": "A block whose mask has all the query bits although the word is not in the block",
+  "w": [
+   "A block that really contains the query word but fails the signature test on its mask",
+   "A word that is dropped from the index because it is a stopword with a common mask",
+   "A query bit that is missing from the masks of every block of text in the whole file"
+  ],
+  "exp": "Slide 15: all bits present does not prove the word is there; such a block is a false drop, so every candidate block is checked online.",
+  "slide": 15,
+  "ans": 0,
+  "opts": [
+   "A block whose mask has all the query bits although the word is not in the block",
+   "A block that really contains the query word but fails the signature test on its mask",
+   "A word that is dropped from the index because it is a stopword with a common mask",
+   "A query bit that is missing from the masks of every block of text in the whole file"
+  ],
+  "n": 40,
+  "letter": "A"
+ },
+ {
+  "key": "Q39",
+  "text": "Using the sample masks (made = 001100; blocks B1 = 000101, B2 = 110101, B3 = 100100, B4 = 101101), which blocks pass the test for “made”?",
+  "c": "Only B4",
+  "w": [
+   "B1 and B2",
+   "B2 and B4",
+   "B3 only"
+  ],
+  "exp": "Slide 15. Steps: W = 001100. B1: 000101 & 001100 = 000100 ≠ W; B2: 110101 & 001100 = 000100 ≠ W; B3: 100100 & 001100 = 000100 ≠ W; B4: 101101 & 001100 = 001100 = W. Only B4 passes (a real match).",
+  "slide": 15,
+  "ans": 0,
+  "opts": [
+   "Only B4",
+   "B1 and B2",
+   "B2 and B4",
+   "B3 only"
+  ],
+  "n": 41,
+  "letter": "A"
+ },
+ {
+  "key": "Q40",
+  "text": "For the query “letters” (signature 100001), which blocks pass the test and which of them is a false drop? (Masks as on the slide; “letters” occurs only in block 4.)",
+  "c": "B2 and B4 pass; B2 is a false drop",
+  "w": [
+   "B1 and B3 pass; B1 is a false drop",
+   "Only B4 passes; there is no false drop",
+   "B2, B3 and B4 pass; B3 is a false drop"
+  ],
+  "exp": "Slide 15. Steps: W = 100001. B2: 110101 & 100001 = 100001 = W → passes; B4: 101101 & 100001 = 100001 = W → passes; B1: 000101 & 100001 = 000001 ≠ W; B3: 100100 & 100001 = 100000 ≠ W. The word is only in block 4, so B2 is a false drop.",
+  "slide": 15,
+  "ans": 1,
+  "opts": [
+   "B1 and B3 pass; B1 is a false drop",
+   "B2 and B4 pass; B2 is a false drop",
+   "Only B4 passes; there is no false drop",
+   "B2, B3 and B4 pass; B3 is a false drop"
+  ],
+  "n": 42,
+  "letter": "B"
+ },
+ {
+  "key": "Q41",
+  "text": "For the query “text” (signature 000101), the word occurs in blocks 1 and 2. How many false drops occur?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 15. Steps: W = 000101. B1 = 000101 → passes (real); B2 = 110101: 110101 & 000101 = 000101 → passes (real); B3 = 100100: & = 000100 ≠ W; B4 = 101101: & = 000101 → passes, but “text” is not in block 4. One false drop (B4).",
+  "fixed": {
+   "fixed": [
+    "None",
+    "One",
+    "Two",
+    "Three"
+   ],
+   "ans": 1
+  },
+  "slide": 15,
+  "opts": [
+   "None",
+   "One",
+   "Two",
+   "Three"
+  ],
+  "ans": 1,
+  "n": 43,
+  "letter": "B"
+ },
+ {
+  "key": "Q42",
+  "text": "The slide reports a 10% overhead giving about 2% false drops and 20% overhead giving 0.046%. What trade-off does this show?",
+  "c": "A larger signature file lowers the false-drop rate, but costs more space",
+  "w": [
+   "A larger signature file raises the false-drop rate but searches faster",
+   "A smaller signature file removes all false drops but needs more blocks",
+   "Overhead and false drops are unrelated to the size of the masks"
+  ],
+  "exp": "Slide 15: more bits per block means fewer false drops (2% at 10% overhead, 0.046% at 20%); the design problem is keeping false drops rare while keeping the file short.",
+  "slide": 15,
+  "ans": 1,
+  "opts": [
+   "A larger signature file raises the false-drop rate but searches faster",
+   "A larger signature file lowers the false-drop rate, but costs more space",
+   "A smaller signature file removes all false drops but needs more blocks",
+   "Overhead and false drops are unrelated to the size of the masks"
+  ],
+  "n": 44,
+  "letter": "B"
+ },
+ {
+  "key": "Q43",
+  "text": "At the best setting each word sets ℓ bits and the false-drop rate is (1/2)^ℓ. What is the rate when ℓ = 5?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 15: false-drop rate = (1/2)^ℓ. Steps: (1/2)^5 = 1/32 = 0.03125, about 3.1%.",
+  "fixed": {
+   "fixed": [
+    "1/5 = 20%",
+    "1/10 = 10%",
+    "1/32 ≈ 3.1%",
+    "1/64 ≈ 1.6%"
+   ],
+   "ans": 2
+  },
+  "slide": 15,
+  "opts": [
+   "1/5 = 20%",
+   "1/10 = 10%",
+   "1/32 ≈ 3.1%",
+   "1/64 ≈ 1.6%"
+  ],
+  "ans": 2,
+  "n": 45,
+  "letter": "C"
+ },
+ {
+  "key": "Q44",
+  "text": "Why do phrase queries get better, not worse, with signature files?",
+  "c": "A phrase’s words must share a block, so OR-ing their masks filters more; blocks overlap by j words",
+  "w": [
+   "Phrases are stored as a single word in the vocabulary, so the same test applies to them",
+   "Phrase signatures are shorter than word signatures, which reduces the number of false drops",
+   "The blocks are always chosen to be exactly one phrase long, so no false drop can happen"
+  ],
+  "exp": "Slide 15: phrases improve because the query masks are OR-ed and all the words must be in one block; blocks overlap by j words so no phrase is split.",
+  "slide": 15,
+  "ans": 0,
+  "opts": [
+   "A phrase’s words must share a block, so OR-ing their masks filters more; blocks overlap by j words",
+   "Phrases are stored as a single word in the vocabulary, so the same test applies to them",
+   "Phrase signatures are shorter than word signatures, which reduces the number of false drops",
+   "The blocks are always chosen to be exactly one phrase long, so no false drop can happen"
+  ],
+  "n": 46,
+  "letter": "A"
+ },
+ {
+  "key": "Q45",
+  "text": "What is the main weakness of signature files compared with the other indices?",
+  "c": "Search is a linear scan, about 12 seconds for 250 MB",
+  "w": [
+   "Construction needs 4–8 MB per minute of merging",
+   "The index is 120–240% of the text size",
+   "Phrase queries are slower as phrases get longer"
+  ],
+  "exp": "Slides 15–16: signature files have a low overhead (10–20%) and are trivial to build, but search is linear (about 12 s for 250 MB).",
+  "slide": 15,
+  "ans": 1,
+  "opts": [
+   "Construction needs 4–8 MB per minute of merging",
+   "Search is a linear scan, about 12 seconds for 250 MB",
+   "The index is 120–240% of the text size",
+   "Phrase queries are slower as phrases get longer"
+  ],
+  "n": 47,
+  "letter": "B"
+ },
+ {
+  "key": "Q46",
+  "text": "According to the verdict of the three-index comparison, which index is the most adequate in practice?",
+  "c": "The inverted file; the others survive in niches",
+  "w": [
+   "The suffix array, because it has no false drops",
+   "The signature file, because it needs the least space",
+   "The suffix tree, because it searches in O(m)"
+  ],
+  "exp": "Slide 16: inverted files are the most adequate index in practice; the others survive in niches.",
+  "slide": 16,
+  "ans": 0,
+  "opts": [
+   "The inverted file; the others survive in niches",
+   "The suffix array, because it has no false drops",
+   "The signature file, because it needs the least space",
+   "The suffix tree, because it searches in O(m)"
+  ],
+  "n": 48,
+  "letter": "A"
+ },
+ {
+  "key": "Q48",
+  "text": "How does phrase searching behave as phrases get longer in the three indices?",
+  "c": "Inverted file: slower; suffix array: no slowdown; signature file: fewer false drops",
+  "w": [
+   "Inverted file: no slowdown; suffix array: slower; signature file: more false drops",
+   "Inverted file: faster; suffix array: slower; signature file: slower",
+   "All three behave the same, because a phrase is always one pattern"
+  ],
+  "exp": "Slide 16: inverted files merge lists and are slower as phrases grow; suffix arrays search one pattern with no slowdown; signature files improve (fewer false drops).",
+  "slide": 16,
+  "ans": 0,
+  "opts": [
+   "Inverted file: slower; suffix array: no slowdown; signature file: fewer false drops",
+   "Inverted file: no slowdown; suffix array: slower; signature file: more false drops",
+   "Inverted file: faster; suffix array: slower; signature file: slower",
+   "All three behave the same, because a phrase is always one pattern"
+  ],
+  "n": 49,
+  "letter": "A"
+ },
+ {
+  "key": "Q49",
+  "text": "Match each index with its “best for” niche in the comparison.",
+  "c": "Suffix array: complex queries and genetic data; signature file: small, rarely queried text",
+  "w": [
+   "Suffix array: small, rarely queried text; signature file: complex queries and genetic data",
+   "Suffix array: most applications; signature file: complex queries and phrases of any length",
+   "Suffix array: Web search engines; signature file: journal archives of regular, daily updates"
+  ],
+  "exp": "Slide 16 (and 29): suffix arrays suit complex queries and genetic data; signature files suit small, rarely queried text such as office systems.",
+  "slide": 16,
+  "ans": 3,
+  "opts": [
+   "Suffix array: small, rarely queried text; signature file: complex queries and genetic data",
+   "Suffix array: most applications; signature file: complex queries and phrases of any length",
+   "Suffix array: Web search engines; signature file: journal archives of regular, daily updates",
+   "Suffix array: complex queries and genetic data; signature file: small, rarely queried text"
+  ],
+  "n": 50,
+  "letter": "D"
+ },
+ {
+  "key": "Q53",
+  "text": "Why can union and intersection of two index results be done in one linear pass?",
+  "c": "The leaves are sorted document lists, so each operation outputs another sorted list",
+  "w": [
+   "Each leaf is stored as a bit mask that can be OR-ed directly with the mask of the next one",
+   "The lists are first converted into a trie, and the trie is then walked once for each query",
+   "Only the first document of each list needs to be compared, since the rest follow in order"
+  ],
+  "exp": "Slide 17: leaves are sorted document lists, so every union or intersection is one linear pass that outputs another sorted list.",
+  "slide": 17,
+  "ans": 0,
+  "opts": [
+   "The leaves are sorted document lists, so each operation outputs another sorted list",
+   "Each leaf is stored as a bit mask that can be OR-ed directly with the mask of the next one",
+   "The lists are first converted into a trie, and the trie is then walked once for each query",
+   "Only the first document of each list needs to be compared, since the rest follow in order"
+  ],
+  "n": 51,
+  "letter": "A"
+ },
+ {
+  "key": "Q54",
+  "text": "With a = {1, 4, 6}, b = {2, 4} and c = {4, 6, 7}, what does (a OR b) AND c return?",
+  "c": "{4, 6}",
+  "w": [
+   "{1, 2, 4, 6}",
+   "{4}",
+   "{4, 6, 7}"
+  ],
+  "exp": "Slide 17. Steps: a OR b = {1, 2, 4, 6}; intersect with c = {4, 6, 7} gives {4, 6}.",
+  "slide": 17,
+  "ans": 2,
+  "opts": [
+   "{1, 2, 4, 6}",
+   "{4}",
+   "{4, 6}",
+   "{4, 6, 7}"
+  ],
+  "n": 52,
+  "letter": "C"
+ },
+ {
+  "key": "Q55",
+  "text": "With a = {1, 4, 6}, b = {2, 4} and c = {4, 6, 7}, what does (a AND b) OR c return?",
+  "c": "{4, 6, 7}",
+  "w": [
+   "{4}",
+   "{1, 2, 4, 6, 7}",
+   "{6, 7}"
+  ],
+  "exp": "Slide 17 sets. Steps: a AND b = {1, 4, 6} ∩ {2, 4} = {4}; OR with c = {4, 6, 7} gives {4, 6, 7}.",
+  "slide": 17,
+  "ans": 2,
+  "opts": [
+   "{4}",
+   "{1, 2, 4, 6, 7}",
+   "{4, 6, 7}",
+   "{6, 7}"
+  ],
+  "n": 53,
+  "letter": "C"
+ },
+ {
+  "key": "Q56",
+  "text": "The slides say a Boolean tree can be simplified before evaluation. Which simplification is given?",
+  "c": "a OR (a AND b) = a",
+  "w": [
+   "a AND (a OR b) = b",
+   "a OR (a AND b) = a AND b",
+   "a AND (a AND b) = a OR b"
+  ],
+  "exp": "Slide 17: trees can be simplified first, for example a OR (a AND b) = a.",
+  "slide": 17,
+  "ans": 0,
+  "opts": [
+   "a OR (a AND b) = a",
+   "a AND (a OR b) = b",
+   "a OR (a AND b) = a AND b",
+   "a AND (a AND b) = a OR b"
+  ],
+  "n": 54,
+  "letter": "A"
+ },
+ {
+  "key": "Q57",
+  "text": "In which order do the three phases of Boolean search proceed?",
+  "c": "Find qualifying documents, rank them, then find exact positions in opened documents",
+  "w": [
+   "Rank all documents, find the exact positions, then filter the qualifying ones afterwards",
+   "Find exact positions in all documents, then rank them, and filter them at the very end",
+   "Find qualifying documents, find exact positions in all of them, and then rank the results"
+  ],
+  "exp": "Slide 17: phase 1 decides which documents qualify, phase 2 ranks them, phase 3 finds exact positions only in documents the user opens, so no work is wasted.",
+  "slide": 17,
+  "ans": 1,
+  "opts": [
+   "Rank all documents, find the exact positions, then filter the qualifying ones afterwards",
+   "Find qualifying documents, rank them, then find exact positions in opened documents",
+   "Find exact positions in all documents, then rank them, and filter them at the very end",
+   "Find qualifying documents, find exact positions in all of them, and then rank the results"
+  ],
+  "n": 55,
+  "letter": "B"
+ },
+ {
+  "key": "Q58",
+  "text": "How do full evaluation and lazy evaluation of Boolean queries differ?",
+  "c": "Full evaluation computes both operands; lazy evaluation delivers results on demand",
+  "w": [
+   "Full evaluation delivers results on demand; lazy evaluation computes both operands at once",
+   "Full evaluation uses signatures for the leaves; lazy evaluation uses only the vocabulary",
+   "Full evaluation needs sorted lists as its input; lazy evaluation requires unsorted lists"
+  ],
+  "exp": "Slide 17: full evaluation computes both operands completely (sizes are known, so a short list can be binary-searched in a long one); lazy evaluation delivers results on demand.",
+  "slide": 17,
+  "ans": 2,
+  "opts": [
+   "Full evaluation delivers results on demand; lazy evaluation computes both operands at once",
+   "Full evaluation uses signatures for the leaves; lazy evaluation uses only the vocabulary",
+   "Full evaluation computes both operands; lazy evaluation delivers results on demand",
+   "Full evaluation needs sorted lists as its input; lazy evaluation requires unsorted lists"
+  ],
+  "n": 56,
+  "letter": "C"
+ },
+ {
+  "key": "Q59",
+  "text": "When does the cost of Boolean evaluation hurt users most?",
+  "c": "When intermediate results are huge but the final answer is small",
+  "w": [
+   "When the final answer is as large as the intermediate results",
+   "When all lists are binary-searched into each other",
+   "When the query tree has been simplified beforehand"
+  ],
+  "exp": "Slide 17: the cost is linear in the intermediate results, which can dominate when the final answer is small.",
+  "slide": 17,
+  "ans": 3,
+  "opts": [
+   "When the final answer is as large as the intermediate results",
+   "When all lists are binary-searched into each other",
+   "When the query tree has been simplified beforehand",
+   "When intermediate results are huge but the final answer is small"
+  ],
+  "n": 57,
+  "letter": "D"
+ },
+ {
+  "key": "Q60",
+  "text": "What is the cost of the brute-force search algorithm for a pattern of length m in a text of length n?",
+  "c": "Worst case O(mn); average O(n): a mismatch usually comes after O(1) comparisons",
+  "w": [
+   "Worst case O(n); average O(n/m), because it skips characters of the text while searching",
+   "Worst case O(m + n); average O(m), because the pattern is compared against a prefix",
+   "Worst case O(mn) and average O(mn) as well, since every window needs m comparisons"
+  ],
+  "exp": "Slide 18: brute force tries every window position; worst case O(mn), average O(n).",
+  "slide": 18,
+  "ans": 1,
+  "opts": [
+   "Worst case O(n); average O(n/m), because it skips characters of the text while searching",
+   "Worst case O(mn); average O(n): a mismatch usually comes after O(1) comparisons",
+   "Worst case O(m + n); average O(m), because the pattern is compared against a prefix",
+   "Worst case O(mn) and average O(mn) as well, since every window needs m comparisons"
+  ],
+  "n": 58,
+  "letter": "B"
+ },
+ {
+  "key": "Q61",
+  "text": "What property distinguishes Knuth-Morris-Pratt (KMP) from brute force in the worst case?",
+  "c": "The text pointer never moves back: at most 2n comparisons, the first linear worst case",
+  "w": [
+   "It inspects only one text character in every m, which gives O(n/m) even in the worst case",
+   "It reads the window backwards and shifts by the longest prefix recognized by an automaton",
+   "It uses a bit mask per character to check the whole window in parallel in a machine word"
+  ],
+  "exp": "Slide 19: KMP reuses what already matched; the text pointer never moves back, so at most 2n comparisons.",
+  "slide": 19,
+  "ans": 0,
+  "opts": [
+   "The text pointer never moves back: at most 2n comparisons, the first linear worst case",
+   "It inspects only one text character in every m, which gives O(n/m) even in the worst case",
+   "It reads the window backwards and shifts by the longest prefix recognized by an automaton",
+   "It uses a bit mask per character to check the whole window in parallel in a machine word"
+  ],
+  "n": 59,
+  "letter": "A"
+ },
+ {
+  "key": "Q62",
+  "text": "For the pattern “abracadabra”, what is the KMP value next[7]?",
+  "c": "1",
+  "w": [
+   "0",
+   "4",
+   "7"
+  ],
+  "exp": "Slide 19: the next table for abracadabra is 0 0 0 0 1 0 1 0 0 0 0 4 for j = 1…12, so next[7] = 1.",
+  "slide": 19,
+  "ans": 1,
+  "opts": [
+   "0",
+   "1",
+   "4",
+   "7"
+  ],
+  "n": 60,
+  "letter": "B"
+ },
+ {
+  "key": "Q63",
+  "text": "The window matched “abracab” and failed at j = 7, where next[7] = 1. According to the slide, how many window positions can be skipped safely?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 19: matched “abracab” and failed at j = 7; since next[7] = 1, 5 window positions can be skipped safely.",
+  "fixed": {
+   "fixed": [
+    "1",
+    "4",
+    "5",
+    "7"
+   ],
+   "ans": 2
+  },
+  "slide": 19,
+  "opts": [
+   "1",
+   "4",
+   "5",
+   "7"
+  ],
+  "ans": 2,
+  "n": 61,
+  "letter": "C"
+ },
+ {
+  "key": "Q64",
+  "text": "The KMP next function depends on what, and what does it cost to build?",
+  "c": "Only on the pattern, in O(m) time",
+  "w": [
+   "On the text and the pattern, in O(mn) time",
+   "Only on the text, in O(n) time",
+   "On the alphabet size, in O(σ) time"
+  ],
+  "exp": "Slide 19: next[j] depends only on the pattern: O(m) to build.",
+  "slide": 19,
+  "ans": 0,
+  "opts": [
+   "Only on the pattern, in O(m) time",
+   "On the text and the pattern, in O(mn) time",
+   "Only on the text, in O(n) time",
+   "On the alphabet size, in O(σ) time"
+  ],
+  "n": 62,
+  "letter": "A"
+ },
+ {
+  "key": "Q65",
+  "text": "What does Aho-Corasick add to KMP, and what is its search cost?",
+  "c": "It handles many patterns in a trie with failure transitions: O(n) for any number",
+  "w": [
+   "It handles errors in the pattern by dynamic programming, and searches in O(kn) overall",
+   "It checks the window backwards with two heuristics, and searches in O(n log(m)/m) overall",
+   "It simulates an automaton with bits inside a word, and searches in O(mn/w) in the worst case"
+  ],
+  "exp": "Slide 19: Aho-Corasick puts all patterns in a trie; build O(m) total, search O(n) with at most 2n inspections.",
+  "slide": 19,
+  "ans": 3,
+  "opts": [
+   "It handles errors in the pattern by dynamic programming, and searches in O(kn) overall",
+   "It checks the window backwards with two heuristics, and searches in O(n log(m)/m) overall",
+   "It simulates an automaton with bits inside a word, and searches in O(mn/w) in the worst case",
+   "It handles many patterns in a trie with failure transitions: O(n) for any number"
+  ],
+  "n": 63,
+  "letter": "D"
+ },
+ {
+  "key": "Q66",
+  "text": "Aho-Corasick searches a text of n = 5,000 characters for 40 patterns. By the slide’s bound, at most how many inspections?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 19: search is O(n) however many patterns there are, at most 2n inspections. Steps: 2 × 5,000 = 10,000 (the number of patterns does not matter).",
+  "fixed": {
+   "fixed": [
+    "5,000",
+    "10,000",
+    "200,000",
+    "400,000"
+   ],
+   "ans": 1
+  },
+  "slide": 19,
+  "opts": [
+   "5,000",
+   "10,000",
+   "200,000",
+   "400,000"
+  ],
+  "ans": 1,
+  "n": 64,
+  "letter": "B"
+ },
+ {
+  "key": "Q67",
+  "text": "Searching “abracadabra”, after matching the suffix “abra” a “b” mismatches. The match heuristic allows a shift of 7 and the occurrence heuristic a shift of 5. What does Boyer-Moore do?",
+  "c": "Shifts by 7, the longer of the two",
+  "w": [
+   "Shifts by 5, the shorter, to be safe",
+   "Shifts by 12, the sum of both",
+   "Shifts by 2, the difference of both"
+  ],
+  "exp": "Slide 20: the algorithm takes whichever shift is longer; the match heuristic says shift 7, occurrence says 5, so shift by 7.",
+  "slide": 20,
+  "ans": 2,
+  "opts": [
+   "Shifts by 5, the shorter, to be safe",
+   "Shifts by 12, the sum of both",
+   "Shifts by 7, the longer of the two",
+   "Shifts by 2, the difference of both"
+  ],
+  "n": 65,
+  "letter": "C"
+ },
+ {
+  "key": "Q68",
+  "text": "Which Boyer-Moore variant uses the character just AFTER the window, and when is it best?",
+  "c": "BM-Sunday, which is best for short patterns",
+  "w": [
+   "BM-Horspool, which is best for long patterns",
+   "Simplified BM, which is best for many patterns",
+   "Commentz-Walter, which is best for short patterns"
+  ],
+  "exp": "Slide 20: BM-Horspool uses the window’s last character; BM-Sunday uses the character after the window (best for short patterns); Commentz-Walter handles many patterns.",
+  "slide": 20,
+  "ans": 3,
+  "opts": [
+   "BM-Horspool, which is best for long patterns",
+   "Simplified BM, which is best for many patterns",
+   "Commentz-Walter, which is best for short patterns",
+   "BM-Sunday, which is best for short patterns"
+  ],
+  "n": 66,
+  "letter": "D"
+ },
+ {
+  "key": "Q69",
+  "text": "Why is the average Boyer-Moore time O(n log(m)/m) called “sublinear”?",
+  "c": "Many text characters are never inspected at all",
+  "w": [
+   "The preprocessing takes less than O(m) time",
+   "The worst case is O(n) rather than O(mn)",
+   "The algorithm works only for alphabets of size log m"
+  ],
+  "exp": "Slide 20: on average many text characters are never inspected; the worst case is still O(mn) and preprocessing is O(m + σ).",
+  "slide": 20,
+  "ans": 0,
+  "opts": [
+   "Many text characters are never inspected at all",
+   "The preprocessing takes less than O(m) time",
+   "The worst case is O(n) rather than O(mn)",
+   "The algorithm works only for alphabets of size log m"
+  ],
+  "n": 67,
+  "letter": "A"
+ },
+ {
+  "key": "Q70",
+  "text": "In Shift-Or, how is a match reported, and what speedup does bit-parallelism give?",
+  "c": "A match is reported when bit m of D is 0; worst case O(mn/w), a speedup up to w",
+  "w": [
+   "A match is reported when bit 1 of D is 1; the worst case is O(mn/m), a speedup up to m",
+   "A match is reported when D is all ones; the worst case is O(n/w), a speedup up to n",
+   "A match is reported when D equals B[c]; the worst case is O(mnw), a slowdown of up to w"
+  ],
+  "exp": "Slide 21: D′ = (D << 1) | B[Tⱼ], D starts as all ones, and a match is reported when bit m is 0; worst case O(mn/w), a speedup of up to w = 32 or 64.",
+  "slide": 21,
+  "ans": 3,
+  "opts": [
+   "A match is reported when bit 1 of D is 1; the worst case is O(mn/m), a speedup up to m",
+   "A match is reported when D is all ones; the worst case is O(n/w), a speedup up to n",
+   "A match is reported when D equals B[c]; the worst case is O(mnw), a slowdown of up to w",
+   "A match is reported when bit m of D is 0; worst case O(mn/w), a speedup up to w"
+  ],
+  "n": 68,
+  "letter": "D"
+ },
+ {
+  "key": "Q71",
+  "text": "How do BDM and BNDM find the shift of the window?",
+  "c": "They read the window backwards in a suffix automaton of the reversed pattern, shifting to the longest prefix",
+  "w": [
+   "They read the window forwards and shift by the failure transition of the node they reached",
+   "They compare the first and last characters of the window and shift by the pattern length m",
+   "They compute a signature of the window and shift the window to the next block of the text"
+  ],
+  "exp": "Slide 21: build the suffix automaton of the reversed pattern, read the window backwards, each final state marks a pattern prefix; BNDM is the bit-parallel version.",
+  "slide": 21,
+  "ans": 2,
+  "opts": [
+   "They read the window forwards and shift by the failure transition of the node they reached",
+   "They compare the first and last characters of the window and shift by the pattern length m",
+   "They read the window backwards in a suffix automaton of the reversed pattern, shifting to the longest prefix",
+   "They compute a signature of the window and shift the window to the next block of the text"
+  ],
+  "n": 69,
+  "letter": "C"
+ },
+ {
+  "key": "Q72",
+  "text": "On random text over 64 letters, which algorithms came out best, and how did KMP fare?",
+  "c": "BNDM and BM-Sunday were best; KMP was slower than brute force",
+  "w": [
+   "KMP and Shift-Or were best; BNDM was slower than brute force",
+   "BM-Sunday and KMP were best; Shift-Or was slowest",
+   "Agrep was best; BNDM was slower than brute force"
+  ],
+  "exp": "Slide 22: random text, 64 letters: BNDM and BM-Sunday lead, with BM and BDM close behind; KMP is slower than brute force.",
+  "slide": 22,
+  "ans": 1,
+  "opts": [
+   "KMP and Shift-Or were best; BNDM was slower than brute force",
+   "BNDM and BM-Sunday were best; KMP was slower than brute force",
+   "BM-Sunday and KMP were best; Shift-Or was slowest",
+   "Agrep was best; BNDM was slower than brute force"
+  ],
+  "n": 70,
+  "letter": "B"
+ },
+ {
+  "key": "Q73",
+  "text": "On English text, why did Agrep beat all the other algorithms by far?",
+  "c": "Careful coding of a BM-family algorithm, not a special algorithm",
+  "w": [
+   "It uses a signature file over the text",
+   "It uses a suffix array built on compressed text",
+   "It is the only algorithm that supports character classes"
+  ],
+  "exp": "Slide 22: Agrep uses a BM-family algorithm; the edge comes from careful coding.",
+  "slide": 22,
+  "ans": 3,
+  "opts": [
+   "It uses a signature file over the text",
+   "It uses a suffix array built on compressed text",
+   "It is the only algorithm that supports character classes",
+   "Careful coding of a BM-family algorithm, not a special algorithm"
+  ],
+  "n": 71,
+  "letter": "D"
+ },
+ {
+  "key": "Q74",
+  "text": "For long patterns on DNA, which algorithms were best, and why does the BM family suffer?",
+  "c": "BNDM, then BDM once m > w; the small alphabet hurts the BM family",
+  "w": [
+   "BM-Sunday, then KMP; the long alphabet hurts the BNDM family",
+   "Shift-Or, then Aho-Corasick; the small alphabet hurts BNDM",
+   "KMP, then brute force; the repeated symbols hurt Shift-Or"
+  ],
+  "exp": "Slide 22: DNA with long patterns: BNDM for moderate lengths, BDM once m > w; the small alphabet hurts the BM family.",
+  "slide": 22,
+  "ans": 3,
+  "opts": [
+   "BM-Sunday, then KMP; the long alphabet hurts the BNDM family",
+   "Shift-Or, then Aho-Corasick; the small alphabet hurts BNDM",
+   "KMP, then brute force; the repeated symbols hurt Shift-Or",
+   "BNDM, then BDM once m > w; the small alphabet hurts the BM family"
+  ],
+  "n": 72,
+  "letter": "D"
+ },
+ {
+  "key": "Q75",
+  "text": "Which algorithm do the slides recommend for extended patterns, and what is its limitation?",
+  "c": "BNDM where it applies (classes, not wildcards); otherwise Shift-Or",
+  "w": [
+   "Aho-Corasick, which supports wildcards in the pattern but not classes of characters",
+   "KMP, which supports both wildcards and classes of characters through its next table",
+   "BM-Sunday, which supports only exact patterns but is the fastest for short patterns"
+  ],
+  "exp": "Slide 22: for extended patterns use BNDM when it applies; it supports character classes but not wildcards. Otherwise use Shift-Or.",
+  "slide": 22,
+  "ans": 3,
+  "opts": [
+   "Aho-Corasick, which supports wildcards in the pattern but not classes of characters",
+   "KMP, which supports both wildcards and classes of characters through its next table",
+   "BM-Sunday, which supports only exact patterns but is the fastest for short patterns",
+   "BNDM where it applies (classes, not wildcards); otherwise Shift-Or"
+  ],
+  "n": 73,
+  "letter": "D"
+ },
+ {
+  "key": "Q76",
+  "text": "For a phrase whose words are separated in different ways, what search strategy do the slides recommend?",
+  "c": "Search the rarest or fastest element first (e.g., the longest word), then check neighbours",
+  "w": [
+   "Search every word with Aho-Corasick and then intersect the lists of all of the words",
+   "Search the most frequent word first, and then check each of the other words nearby it",
+   "Always search the whole phrase as one single pattern, whatever its separators may be"
+  ],
+  "exp": "Slide 22: if separators are the same, search the phrase as one pattern; otherwise search the rarest or fastest element first, then check its neighbours.",
+  "slide": 22,
+  "ans": 3,
+  "opts": [
+   "Search every word with Aho-Corasick and then intersect the lists of all of the words",
+   "Search the most frequent word first, and then check each of the other words nearby it",
+   "Always search the whole phrase as one single pattern, whatever its separators may be",
+   "Search the rarest or fastest element first (e.g., the longest word), then check neighbours"
+  ],
+  "n": 74,
+  "letter": "D"
+ },
+ {
+  "key": "Q77",
+  "text": "Which operations count as errors in matching with errors (Levenshtein distance)?",
+  "c": "Insertions, deletions and replacements",
+  "w": [
+   "Only insertions and deletions",
+   "Only replacements of one character",
+   "Reversals of adjacent characters and deletions"
+  ],
+  "exp": "Slide 23: errors are insertions, deletions and replacements, the Levenshtein (edit) distance; the example is “survey” in “surgery” with k = 2.",
+  "slide": 23,
+  "ans": 1,
+  "opts": [
+   "Only insertions and deletions",
+   "Insertions, deletions and replacements",
+   "Only replacements of one character",
+   "Reversals of adjacent characters and deletions"
+  ],
+  "n": 75,
+  "letter": "B"
+ },
+ {
+  "key": "Q78",
+  "text": "In the dynamic-programming matrix, why is the first row C[0, j] = 0?",
+  "c": "Because a match may start at any text position",
+  "w": [
+   "Because the text is assumed to start with an empty pattern",
+   "Because deleting a character costs nothing",
+   "Because the first row stores the number of insertions"
+  ],
+  "exp": "Slide 23: C[0,j] = 0 and C[i,0] = i; position j is reported when C[m, j] ≤ k (and notes: the first row is zero because a match can start anywhere).",
+  "slide": 23,
+  "ans": 0,
+  "opts": [
+   "Because a match may start at any text position",
+   "Because the text is assumed to start with an empty pattern",
+   "Because deleting a character costs nothing",
+   "Because the first row stores the number of insertions"
+  ],
+  "n": 76,
+  "letter": "A"
+ },
+ {
+  "key": "Q79",
+  "text": "Pattern P = “ab” is searched in text T = “ac” with k = 1. Using the dynamic-programming recurrence, at which text positions is a match reported?",
+  "c": "At positions 1 and 2",
+  "w": [
+   "Only at position 1",
+   "Only at position 2",
+   "At no position"
+  ],
+  "exp": "Slide 23. Steps: C[0,j] = 0, C[i,0] = i. j = 1 (T = a): C[1,1] = C[0,0] = 0; C[2,1] = 1 + min(0, 2, 1) = 1. j = 2 (T = c): C[1,2] = 1 + min(0, 0, 0) = 1; C[2,2] = 1 + min(1, 1, 0) = 1. C[2,j] ≤ 1 for j = 1 and 2.",
+  "slide": 23,
+  "ans": 3,
+  "opts": [
+   "Only at position 1",
+   "Only at position 2",
+   "At no position",
+   "At positions 1 and 2"
+  ],
+  "n": 77,
+  "letter": "D"
+ },
+ {
+  "key": "Q80",
+  "text": "What are the time and space of the dynamic-programming algorithm for approximate matching, and how can it be improved?",
+  "c": "O(mn) time, O(m) space (one column kept); neighbouring cells differ by ≤ 1, giving O(kn)",
+  "w": [
+   "O(n) time and O(1) space, because the matrix is never built, and no column is ever kept",
+   "O(m²) time and O(n) space, and filtering then improves the space to O(m) in the end",
+   "O(kn) time and O(mn) space, and automata then improve the time to O(n) in the end"
+  ],
+  "exp": "Slide 23: time O(mn), only one column is kept so space is O(m); the faster version exploits that neighbouring cells differ by at most one: O(kn) worst case.",
+  "slide": 23,
+  "ans": 0,
+  "opts": [
+   "O(mn) time, O(m) space (one column kept); neighbouring cells differ by ≤ 1, giving O(kn)",
+   "O(n) time and O(1) space, because the matrix is never built, and no column is ever kept",
+   "O(m²) time and O(n) space, and filtering then improves the space to O(m) in the end",
+   "O(kn) time and O(mn) space, and automata then improve the time to O(n) in the end"
+  ],
+  "n": 78,
+  "letter": "A"
+ },
+ {
+  "key": "Q81",
+  "text": "A pattern must be found with at most k = 3 errors using filtering. Into how many pieces is it split, and why does this work?",
+  "c": "4 pieces: k errors cannot destroy all k + 1 pieces, so one appears exactly",
+  "w": [
+   "3 pieces: each of the pieces may contain at most one error, so none can be missed",
+   "4 pieces: each of the pieces appears exactly in every match, so the pieces are searched",
+   "6 pieces: every error destroys exactly two of the pieces, so six pieces are required"
+  ],
+  "exp": "Slide 23: split P into k + 1 pieces: one must appear exactly. Steps: k = 3, so 3 + 1 = 4 pieces; find them, then verify around them.",
+  "slide": 23,
+  "ans": 3,
+  "opts": [
+   "3 pieces: each of the pieces may contain at most one error, so none can be missed",
+   "4 pieces: each of the pieces appears exactly in every match, so the pieces are searched",
+   "6 pieces: every error destroys exactly two of the pieces, so six pieces are required",
+   "4 pieces: k errors cannot destroy all k + 1 pieces, so one appears exactly"
+  ],
+  "n": 79,
+  "letter": "D"
+ },
+ {
+  "key": "Q82",
+  "text": "How do the automaton approach and the bit-parallel approach compare for approximate matching?",
+  "c": "A DFA searches in O(n) but can be huge; bit-parallelism is often fastest, 6–10 MB/s",
+  "w": [
+   "A DFA is always small in size; bit-parallel simulation is the slowest, at 1–4 MB/s only",
+   "A DFA searches in O(mn) in time; bit-parallel simulation needs a suffix array to work",
+   "Both of them are always slower than the simple dynamic programming of the first column"
+  ],
+  "exp": "Slide 23: an NFA with one row per error count; a DFA searches in O(n) but can be huge; bit-parallel algorithms are O(n) for short patterns, 6–10 MB/s, often fastest.",
+  "slide": 23,
+  "ans": 3,
+  "opts": [
+   "A DFA is always small in size; bit-parallel simulation is the slowest, at 1–4 MB/s only",
+   "A DFA searches in O(mn) in time; bit-parallel simulation needs a suffix array to work",
+   "Both of them are always slower than the simple dynamic programming of the first column",
+   "A DFA searches in O(n) but can be huge; bit-parallelism is often fastest, 6–10 MB/s"
+  ],
+  "n": 80,
+  "letter": "D"
+ },
+ {
+  "key": "Q83",
+  "text": "What are the trade-offs between an NFA and a DFA for searching a regular expression of length m?",
+  "c": "The NFA has size O(m); the DFA searches in O(n) but may need O(m·2^m) to build",
+  "w": [
+   "The NFA searches in O(n) time; the DFA has size O(m) and is always built very fast",
+   "Both have size O(m) and both search in O(n), so no difference exists between them",
+   "The NFA needs O(m·2^m) space and time; the DFA is always smaller than the NFA"
+  ],
+  "exp": "Slide 24: build an NFA of size O(m); converting it to a DFA searches in O(n) (about 6 MB/s), but the DFA can need O(m·2^m) space and time.",
+  "slide": 24,
+  "ans": 3,
+  "opts": [
+   "The NFA searches in O(n) time; the DFA has size O(m) and is always built very fast",
+   "Both have size O(m) and both search in O(n), so no difference exists between them",
+   "The NFA needs O(m·2^m) space and time; the DFA is always smaller than the NFA",
+   "The NFA has size O(m); the DFA searches in O(n) but may need O(m·2^m) to build"
+  ],
+  "n": 81,
+  "letter": "D"
+ },
+ {
+  "key": "Q84",
+  "text": "How does bit-parallelism avoid the cost of building the DFA for a regular expression?",
+  "c": "It simulates the NFA with a bit per state, with ε-moves precomputed over 8/16-bit chunks",
+  "w": [
+   "It builds the DFA only for the first half of the expression and then simulates the rest",
+   "It stores one signature per state of the automaton and compares the signatures at search",
+   "It sorts the states of the NFA with a suffix array and then reads the sorted states in order"
+  ],
+  "exp": "Slide 24: bit-parallelism simulates the NFA instead, one bit per state, with ε-moves precomputed over 8- or 16-bit chunks: 2–8 MB/s.",
+  "slide": 24,
+  "ans": 2,
+  "opts": [
+   "It builds the DFA only for the first half of the expression and then simulates the rest",
+   "It stores one signature per state of the automaton and compares the signatures at search",
+   "It simulates the NFA with a bit per state, with ε-moves precomputed over 8/16-bit chunks",
+   "It sorts the states of the NFA with a suffix array and then reads the sorted states in order"
+  ],
+  "n": 82,
+  "letter": "C"
+ },
+ {
+  "key": "Q85",
+  "text": "How does an inverted file answer a complex pattern query, and what can it not do?",
+  "c": "It scans the small vocabulary for matching words, then merges their lists; no cross-word matches",
+  "w": [
+   "It scans the whole text online and ignores its vocabulary; it cannot find single words at all",
+   "It builds a suffix array of its vocabulary; it cannot find words with a given prefix of them",
+   "It uses signatures of the pattern in the vocabulary; it cannot report the positions of matches"
+  ],
+  "exp": "Slide 24: inverted files scan the vocabulary online for matching words, then merge their lists; they cannot match across word boundaries.",
+  "slide": 24,
+  "ans": 3,
+  "opts": [
+   "It scans the whole text online and ignores its vocabulary; it cannot find single words at all",
+   "It builds a suffix array of its vocabulary; it cannot find words with a given prefix of them",
+   "It uses signatures of the pattern in the vocabulary; it cannot report the positions of matches",
+   "It scans the small vocabulary for matching words, then merges their lists; no cross-word matches"
+  ],
+  "n": 83,
+  "letter": "D"
+ },
+ {
+  "key": "Q86",
+  "text": "A suffix tree indexing every position takes 10–20 times the text and a suffix array at least 4 times. For a 100 MB text, which sizes result?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 24: indexing every position costs 10–20× the text for trees and 4× or more for arrays. Steps: tree 10 × 100 = 1,000 MB to 20 × 100 = 2,000 MB; array 4 × 100 = at least 400 MB.",
+  "fixed": {
+   "fixed": [
+    "Tree 10–20 MB; array 4 MB",
+    "Tree 110–120 MB; array 104 MB",
+    "Tree 1,000–2,000 MB; array at least 400 MB",
+    "Tree 400 MB; array at least 1,000 MB"
+   ],
+   "ans": 2
+  },
+  "slide": 24,
+  "opts": [
+   "Tree 10–20 MB; array 4 MB",
+   "Tree 110–120 MB; array 104 MB",
+   "Tree 1,000–2,000 MB; array at least 400 MB",
+   "Tree 400 MB; array at least 1,000 MB"
+  ],
+  "ans": 2,
+  "n": 84,
+  "letter": "C"
+ },
+ {
+  "key": "Q87",
+  "text": "How can a suffix tree that indexes every position handle approximate matches?",
+  "c": "By exploring the tree only down to depth m + k",
+  "w": [
+   "By building a separate tree for each possible error",
+   "By searching only the first m characters of each suffix",
+   "By converting the tree into an inverted file"
+  ],
+  "exp": "Slide 24: suffix trees and arrays allow substrings, ranges, regular expressions in sublinear time, and errors by exploring only to depth m + k.",
+  "slide": 24,
+  "ans": 3,
+  "opts": [
+   "By building a separate tree for each possible error",
+   "By searching only the first m characters of each suffix",
+   "By converting the tree into an inverted file",
+   "By exploring the tree only down to depth m + k"
+  ],
+  "n": 85,
+  "letter": "D"
+ },
+ {
+  "key": "Q88",
+  "text": "Compare the two ways of storing structure for structural queries.",
+  "c": "An ad hoc index is independent of the text but costly to maintain; tag words are simpler and dynamic",
+  "w": [
+   "An ad hoc index chooses the structure at search time; tag words are independent of the text",
+   "Both of the approaches require tree pattern matching, and there are no differences between them",
+   "Indexing the tags as words needs a separate structure that is built just for the document"
+  ],
+  "exp": "Slide 25: an ad hoc index is potentially more efficient but costs development and maintenance; tags indexed as words are often as efficient, simpler to integrate and dynamic.",
+  "slide": 25,
+  "ans": 2,
+  "opts": [
+   "An ad hoc index chooses the structure at search time; tag words are independent of the text",
+   "Both of the approaches require tree pattern matching, and there are no differences between them",
+   "An ad hoc index is independent of the text but costly to maintain; tag words are simpler and dynamic",
+   "Indexing the tags as words needs a separate structure that is built just for the document"
+  ],
+  "n": 86,
+  "letter": "C"
+ },
+ {
+  "key": "Q89",
+  "text": "Why do inverted files help when tags are indexed as words?",
+  "c": "Their results come in text order",
+  "w": [
+   "They store the tags as bit masks",
+   "They remove the need to combine answers",
+   "They compress the tags with Hu-Tucker codes"
+  ],
+  "exp": "Slide 25: inverted files help: results come in text order.",
+  "slide": 25,
+  "ans": 1,
+  "opts": [
+   "They store the tags as bit masks",
+   "Their results come in text order",
+   "They remove the need to combine answers",
+   "They compress the tags with Hu-Tucker codes"
+  ],
+  "n": 87,
+  "letter": "B"
+ },
+ {
+  "key": "Q90",
+  "text": "Which structural query remains hard without an ad hoc index?",
+  "c": "Direct ancestry",
+  "w": [
+   "Searching a single tag word",
+   "Combining two sets of areas",
+   "Finding a word in the content"
+  ],
+  "exp": "Slide 25: an ad hoc index is needed for some queries, such as direct ancestry.",
+  "slide": 25,
+  "ans": 0,
+  "opts": [
+   "Direct ancestry",
+   "Searching a single tag word",
+   "Combining two sets of areas",
+   "Finding a word in the content"
+  ],
+  "n": 88,
+  "letter": "A"
+ },
+ {
+  "key": "Q91",
+  "text": "Why can combining structural answers be more costly than Boolean set operations?",
+  "c": "They are more complex and not always linear; some need NP-complete tree matching",
+  "w": [
+   "They always require that the text is sorted again before the combination is carried out",
+   "They are always linear in the answers, in the same way as the Boolean set operations are",
+   "They can be evaluated only with signature files, since these store the structure of text"
+  ],
+  "exp": "Slide 25: answers are combined, for example “areas on the left that contain an area on the right”, much like Boolean operations, but they are more complex and not always linear.",
+  "slide": 25,
+  "ans": 2,
+  "opts": [
+   "They always require that the text is sorted again before the combination is carried out",
+   "They are always linear in the answers, in the same way as the Boolean set operations are",
+   "They are more complex and not always linear; some need NP-complete tree matching",
+   "They can be evaluated only with signature files, since these store the structure of text"
+  ],
+  "n": 89,
+  "letter": "C"
+ },
+ {
+  "key": "Q92",
+  "text": "What makes word-based Huffman compression suitable for searching?",
+  "c": "Words are symbols and codes are whole bytes; it beats Ziv-Lempel and its ratio stays steady",
+  "w": [
+   "Characters are the symbols and codes are single bits; it compresses less than Ziv-Lempel does",
+   "Words are the symbols and codes are variable bits; it needs decompression before it is searched",
+   "Lines are the symbols and codes are fixed 16-bit values; it compresses less as the text grows"
+  ],
+  "exp": "Slide 26: words, not characters, are the symbols, and codes are whole bytes; it compresses better than Ziv-Lempel and its ratio stays steady.",
+  "slide": 26,
+  "ans": 1,
+  "opts": [
+   "Characters are the symbols and codes are single bits; it compresses less than Ziv-Lempel does",
+   "Words are symbols and codes are whole bytes; it beats Ziv-Lempel and its ratio stays steady",
+   "Words are the symbols and codes are variable bits; it needs decompression before it is searched",
+   "Lines are the symbols and codes are fixed 16-bit values; it compresses less as the text grows"
+  ],
+  "n": 90,
+  "letter": "B"
+ },
+ {
+  "key": "Q93",
+  "text": "What are the steps of searching word-based Huffman compressed text?",
+  "c": "Search the vocabulary, mark the matching Huffman-tree leaves, then scan the compressed bytes",
+  "w": [
+   "Decompress the text into memory, build a trie of it, and then scan the decompressed text",
+   "Search the compressed bytes for the query’s characters, and then mark the vocabulary words",
+   "Build a signature of the query and then compare it with the signature of each compressed block"
+  ],
+  "exp": "Slide 26: 1 search the vocabulary (any pattern or errors), 2 mark matching leaves, 3 scan the compressed bytes through the tree (a single word with Boyer-Moore on its code, phrases with Shift-Or over leaf masks).",
+  "slide": 26,
+  "ans": 2,
+  "opts": [
+   "Decompress the text into memory, build a trie of it, and then scan the decompressed text",
+   "Search the compressed bytes for the query’s characters, and then mark the vocabulary words",
+   "Search the vocabulary, mark the matching Huffman-tree leaves, then scan the compressed bytes",
+   "Build a signature of the query and then compare it with the signature of each compressed block"
+  ],
+  "n": 91,
+  "letter": "C"
+ },
+ {
+  "key": "Q94",
+  "text": "Compared with Agrep on plain text, how does searching compressed text perform?",
+  "c": "About 14 MB/s for any query vs Agrep’s 1–4 MB/s on complex ones, with ⅓ of the I/O",
+  "w": [
+   "About 1–4 MB/s for any query, against Agrep’s 14 MB/s on complex queries, with ⅓ of the I/O",
+   "About 14 MB/s only for the simple queries, against Agrep’s 1–4 MB/s, with the same I/O",
+   "About 18 MB/s on the complex queries, against Agrep’s 15 MB/s, with twice the I/O of Agrep"
+  ],
+  "exp": "Slide 26: 14 MB/s for any query (18 for simple ones) versus Agrep’s 1–4 MB/s on complex queries (15 on simple ones); less to read from disk (a third of the I/O).",
+  "slide": 26,
+  "ans": 1,
+  "opts": [
+   "About 1–4 MB/s for any query, against Agrep’s 14 MB/s on complex queries, with ⅓ of the I/O",
+   "About 14 MB/s for any query vs Agrep’s 1–4 MB/s on complex ones, with ⅓ of the I/O",
+   "About 14 MB/s only for the simple queries, against Agrep’s 1–4 MB/s, with the same I/O",
+   "About 18 MB/s on the complex queries, against Agrep’s 15 MB/s, with twice the I/O of Agrep"
+  ],
+  "n": 92,
+  "letter": "B"
+ },
+ {
+  "key": "Q95",
+  "text": "How are inverted files compressed, and how large is the reduction?",
+  "c": "By storing the gaps between sorted positions, with short codes for small numbers; up to 90% smaller",
+  "w": [
+   "By storing the positions in decreasing order, with fixed codes for all numbers; about 10% smaller",
+   "By replacing each of the words with a signature mask of its bits; about 70% smaller in the end",
+   "By building the file on text coded with Hu-Tucker codes of the words; about 2× faster in search"
+  ],
+  "exp": "Slide 27: inverted files shrink up to 90% by storing the gaps between sorted positions, coded so small numbers take few bits (reported for 1 KB blocks, with similar query times).",
+  "slide": 27,
+  "ans": 1,
+  "opts": [
+   "By storing the positions in decreasing order, with fixed codes for all numbers; about 10% smaller",
+   "By storing the gaps between sorted positions, with short codes for small numbers; up to 90% smaller",
+   "By replacing each of the words with a signature mask of its bits; about 70% smaller in the end",
+   "By building the file on text coded with Hu-Tucker codes of the words; about 2× faster in search"
+  ],
+  "n": 93,
+  "letter": "B"
+ },
+ {
+  "key": "Q96",
+  "text": "A sorted occurrence list is 100, 108, 120, 121. Which gaps between consecutive positions would be stored?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 27: store the gaps between sorted positions. Steps: 108 − 100 = 8; 120 − 108 = 12; 121 − 120 = 1; so the gaps are 8, 12, 1 (small numbers get short codes).",
+  "fixed": {
+   "fixed": [
+    "8, 12, 1",
+    "8, 20, 21",
+    "12, 8, 1",
+    "100, 8, 12"
+   ],
+   "ans": 0
+  },
+  "slide": 27,
+  "opts": [
+   "8, 12, 1",
+   "8, 20, 21",
+   "12, 8, 1",
+   "100, 8, 12"
+  ],
+  "ans": 0,
+  "n": 94,
+  "letter": "A"
+ },
+ {
+  "key": "Q97",
+  "text": "Why are suffix arrays hard to compress, and what is done instead?",
+  "c": "An almost random permutation of pointers, so it is built on Hu-Tucker coded text",
+  "w": [
+   "Its entries are sorted and contain no repetitions at all, so it is built on a signature file",
+   "Its stored gaps are too large for any code to shorten them, so it is split into small blocks",
+   "Its pointers are very few in number, so it is built on a Patricia tree of the compressed text"
+  ],
+  "exp": "Slide 27: suffix arrays are an almost random permutation; instead build them on text compressed with order-keeping Hu-Tucker codes (2–3% worse than Huffman), which nearly doubles speed.",
+  "slide": 27,
+  "ans": 3,
+  "opts": [
+   "Its entries are sorted and contain no repetitions at all, so it is built on a signature file",
+   "Its stored gaps are too large for any code to shorten them, so it is split into small blocks",
+   "Its pointers are very few in number, so it is built on a Patricia tree of the compressed text",
+   "An almost random permutation of pointers, so it is built on Hu-Tucker coded text"
+  ],
+  "n": 95,
+  "letter": "D"
+ },
+ {
+  "key": "Q98",
+  "text": "How are signature files compressed, and with what result?",
+  "c": "Run-length coding of the gaps between 1s in the sparse masks, saving about 70%",
+  "w": [
+   "Huffman coding of the words in each of the blocks of the file, which saves about 90% of it",
+   "Hu-Tucker coding of the masks of the blocks of the file, which makes the file 2× faster",
+   "Gap coding of the block numbers of the file in sorted order, which saves about 40% of it"
+  ],
+  "exp": "Slide 27: signature files are sparse, so run-length coding of the gaps between 1s compresses them by about 70%.",
+  "slide": 27,
+  "ans": 2,
+  "opts": [
+   "Huffman coding of the words in each of the blocks of the file, which saves about 90% of it",
+   "Hu-Tucker coding of the masks of the blocks of the file, which makes the file 2× faster",
+   "Run-length coding of the gaps between 1s in the sparse masks, saving about 70%",
+   "Gap coding of the block numbers of the file in sorted order, which saves about 40% of it"
+  ],
+  "n": 96,
+  "letter": "C"
+ },
+ {
+  "key": "Q47",
+  "text": "Which ordering of the techniques by space overhead, from lowest to highest, matches the slides?",
+  "c": "Sequential search, block addressing, signature file, full inverted index, suffix array, suffix tree",
+  "w": [
+   "Sequential search, signature file, block addressing, suffix array, full inverted index, suffix tree",
+   "Block addressing, sequential search, full inverted index, signature file, suffix tree, suffix array",
+   "Sequential search, full inverted index, signature file, block addressing, suffix tree, suffix array"
+  ],
+  "exp": "Slide 28: sequential 0%, block addressing ~5%, signature file 10–20%, full inverted index 30–40%, suffix array ~40%, suffix tree 120–240%.",
+  "slide": 28,
+  "ans": 3,
+  "opts": [
+   "Sequential search, signature file, block addressing, suffix array, full inverted index, suffix tree",
+   "Block addressing, sequential search, full inverted index, signature file, suffix tree, suffix array",
+   "Sequential search, full inverted index, signature file, block addressing, suffix tree, suffix array",
+   "Sequential search, block addressing, signature file, full inverted index, suffix array, suffix tree"
+  ],
+  "n": 97,
+  "letter": "D"
+ },
+ {
+  "key": "Q50",
+  "text": "What is the search cost of block addressing, compared with a full inverted index?",
+  "c": "Still sublinear, but with an extra scan of candidate blocks",
+  "w": [
+   "Linear, in the same way as a signature file, with a small constant factor in the cost",
+   "O(log n), by a binary search over the sorted list of blocks that the index contains",
+   "O(m), because the blocks are stored in a trie that is kept in the main memory itself"
+  ],
+  "exp": "Slide 28: full inverted index sublinear, O(n^α); block addressing (~5% space) sublinear plus a scan of the blocks.",
+  "slide": 28,
+  "ans": 0,
+  "opts": [
+   "Still sublinear, but with an extra scan of candidate blocks",
+   "Linear, in the same way as a signature file, with a small constant factor in the cost",
+   "O(log n), by a binary search over the sorted list of blocks that the index contains",
+   "O(m), because the blocks are stored in a trie that is kept in the main memory itself"
+  ],
+  "n": 98,
+  "letter": "A"
+ },
+ {
+  "key": "Q52",
+  "text": "The slides’ “big trade-off” summary says there is no single winner. What should drive the choice of technique?",
+  "c": "The text size, the types of query, and the space and update cost you can accept",
+  "w": [
+   "Only the speed of search, since space is cheap and the update cost can be ignored fully",
+   "Only the size of the vocabulary of the text, because that decides how the index is built",
+   "Only whether the text is natural language or not, since that decides which index it needs"
+  ],
+  "exp": "Slides 28–29: more space buys faster search, and the index is chosen by the queries to be answered and the space (and update cost) you can afford.",
+  "slide": 28,
+  "ans": 3,
+  "opts": [
+   "Only the speed of search, since space is cheap and the update cost can be ignored fully",
+   "Only the size of the vocabulary of the text, because that decides how the index is built",
+   "Only whether the text is natural language or not, since that decides which index it needs",
+   "The text size, the types of query, and the space and update cost you can accept"
+  ],
+  "n": 99,
+  "letter": "D"
+ },
+ {
+  "key": "Q99",
+  "text": "Which statement matches the “compression stars” trend and the chapter’s takeaway?",
+  "c": "Compression saves disk and speeds search, so text, index and search can be compressed together",
+  "w": [
+   "Compression makes search slower but saves disk space, so it should usually be avoided in indices",
+   "Only the index should be compressed and never the text, because the text must stay readable",
+   "Compression helps only the suffix arrays and not the inverted files, as these are too sparse"
+  ],
+  "exp": "Slide 29: compression gives less disk and faster search at once; choose the index by the queries and space you can afford, and the text, index and search can all be compressed together.",
+  "slide": 29,
+  "ans": 2,
+  "opts": [
+   "Compression makes search slower but saves disk space, so it should usually be avoided in indices",
+   "Only the index should be compressed and never the text, because the text must stay readable",
+   "Compression saves disk and speeds search, so text, index and search can be compressed together",
+   "Compression helps only the suffix arrays and not the inverted files, as these are too sparse"
+  ],
+  "n": 100,
+  "letter": "C"
+ }
+]

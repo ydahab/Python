@@ -1,0 +1,2192 @@
+[
+ {
+  "key": "L2.1",
+  "text": "How do the slides define a “document”?",
+  "c": "A single unit of information, usually digital text, defined loosely",
+  "w": [
+   "Only a file stored on disk in a fixed format chosen by the application",
+   "Only a complete book, article or manual that is written by one author",
+   "Any text that carries the 15 Dublin Core fields describing how it was made"
+  ],
+  "exp": "Slide 3: a document is a single unit of information, usually digital text but possibly other media; the definition is deliberately loose, so it can be cut logically or physically.",
+  "slide": 3,
+  "ans": 2,
+  "opts": [
+   "Only a file stored on disk in a fixed format chosen by the application",
+   "Only a complete book, article or manual that is written by one author",
+   "A single unit of information, usually digital text, defined loosely",
+   "Any text that carries the 15 Dublin Core fields describing how it was made"
+  ],
+  "n": 1,
+  "letter": "C"
+ },
+ {
+  "key": "L2.2",
+  "text": "Which pair contains only LOGICAL units of a document, as described in the slides?",
+  "c": "A paragraph and a dictionary entry",
+  "w": [
+   "A file and an email",
+   "An email and a Web page",
+   "A Web page and a judge’s opinion"
+  ],
+  "exp": "Slide 3: logical units include a whole article, a paragraph or passage, a dictionary entry and a judge’s opinion. Files, emails and Web pages are physical units. Only the paragraph/dictionary-entry pair has no physical unit.",
+  "slide": 3,
+  "ans": 0,
+  "opts": [
+   "A paragraph and a dictionary entry",
+   "A file and an email",
+   "An email and a Web page",
+   "A Web page and a judge’s opinion"
+  ],
+  "n": 2,
+  "letter": "A"
+ },
+ {
+  "key": "L5.2",
+  "text": "A colleague claims, “A document must be a complete file.” Which judgment is best supported?",
+  "c": "The claim is too narrow: a document may be a paragraph, entry or email too",
+  "w": [
+   "The claim is correct because a document is always a physical file stored on a device",
+   "The claim is correct because logical units such as passages are not documents at all",
+   "The claim is wrong because documents must always be whole books or complete manuals"
+  ],
+  "exp": "Slide 3: the definition is deliberately loose; documents can be logical units (passage, entry, opinion) or physical ones (file, email, Web page).",
+  "slide": 3,
+  "ans": 1,
+  "opts": [
+   "The claim is correct because a document is always a physical file stored on a device",
+   "The claim is too narrow: a document may be a paragraph, entry or email too",
+   "The claim is correct because logical units such as passages are not documents at all",
+   "The claim is wrong because documents must always be whole books or complete manuals"
+  ],
+  "n": 3,
+  "letter": "B"
+ },
+ {
+  "key": "L2.3",
+  "text": "In the “four sides” of a document, what does SEMANTICS refer to?",
+  "c": "Its meaning, given by the author, who is not always the creator",
+  "w": [
+   "The rules it is written in, such as TeX",
+   "How it is organized, usually set by the application or creator",
+   "How it is displayed or printed"
+  ],
+  "exp": "Slide 4: semantics is the meaning of the document, given by the author. Syntax is the rules, structure is the organization, and presentation style is the display.",
+  "slide": 4,
+  "ans": 1,
+  "opts": [
+   "The rules it is written in, such as TeX",
+   "Its meaning, given by the author, who is not always the creator",
+   "How it is organized, usually set by the application or creator",
+   "How it is displayed or printed"
+  ],
+  "n": 4,
+  "letter": "B"
+ },
+ {
+  "key": "L2.4",
+  "text": "Why do the slides say open, generic syntax is better than proprietary formats?",
+  "c": "Documents can move between applications",
+  "w": [
+   "It makes documents smaller than binary formats",
+   "It removes the need for metadata",
+   "It guarantees faster display in every browser"
+  ],
+  "exp": "Slide 4: open, generic syntax beats proprietary formats because documents can move between applications.",
+  "slide": 4,
+  "ans": 3,
+  "opts": [
+   "It makes documents smaller than binary formats",
+   "It removes the need for metadata",
+   "It guarantees faster display in every browser",
+   "Documents can move between applications"
+  ],
+  "n": 5,
+  "letter": "D"
+ },
+ {
+  "key": "L5.1",
+  "text": "A team stores all its documents in a proprietary binary word-processing format. Which recommendation is best supported by the slides?",
+  "c": "Prefer an open, generic syntax, because documents can then move between applications",
+  "w": [
+   "Keep the proprietary format because binary formats are more portable than ASCII",
+   "Switch to a format with more presentation style options",
+   "Convert every document into raw bitmaps"
+  ],
+  "exp": "Slides 4 and 8: open, generic syntax beats proprietary formats because documents can move between applications; proprietary binary formats are also hard to filter.",
+  "slide": 4,
+  "ans": 3,
+  "opts": [
+   "Keep the proprietary format because binary formats are more portable than ASCII",
+   "Switch to a format with more presentation style options",
+   "Convert every document into raw bitmaps",
+   "Prefer an open, generic syntax, because documents can then move between applications"
+  ],
+  "n": 6,
+  "letter": "D"
+ },
+ {
+  "key": "L2.5",
+  "text": "Which item is an example of SEMANTIC metadata?",
+  "c": "A Library of Congress subject code",
+  "w": [
+   "The author’s name",
+   "The publication date",
+   "The length of the document"
+  ],
+  "exp": "Slide 5: semantic metadata says what the document is about (e.g., Library of Congress subject codes, MEDLINE topics). Author, date, source and length are descriptive metadata.",
+  "slide": 5,
+  "ans": 1,
+  "opts": [
+   "The author’s name",
+   "A Library of Congress subject code",
+   "The publication date",
+   "The length of the document"
+  ],
+  "n": 7,
+  "letter": "B"
+ },
+ {
+  "key": "L2.6",
+  "text": "What does the Dublin Core Metadata Element Set propose?",
+  "c": "A set of 15 fields to describe a document",
+  "w": [
+   "A binary record format for library catalogs",
+   "A hierarchy of subject terms such as MEDLINE topics",
+   "A language for interactive 3D worlds"
+  ],
+  "exp": "Slide 5: the Dublin Core Metadata Element Set proposes 15 fields to describe a document (an example of descriptive metadata).",
+  "slide": 5,
+  "ans": 2,
+  "opts": [
+   "A binary record format for library catalogs",
+   "A hierarchy of subject terms such as MEDLINE topics",
+   "A set of 15 fields to describe a document",
+   "A language for interactive 3D worlds"
+  ],
+  "n": 8,
+  "letter": "C"
+ },
+ {
+  "key": "L3.22",
+  "text": "Classify these two metadata items: (1) the author of a book, (2) a MEDLINE topic such as a disease.",
+  "c": "(1) descriptive, (2) semantic",
+  "w": [
+   "(1) semantic, (2) descriptive",
+   "Both descriptive",
+   "Both semantic"
+  ],
+  "exp": "Slide 5: descriptive metadata covers how the document was created (author, date, source, length); semantic metadata says what it is about (MEDLINE topics, Library of Congress codes).",
+  "slide": 5,
+  "ans": 3,
+  "opts": [
+   "(1) semantic, (2) descriptive",
+   "Both descriptive",
+   "Both semantic",
+   "(1) descriptive, (2) semantic"
+  ],
+  "n": 9,
+  "letter": "D"
+ },
+ {
+  "key": "L2.7",
+  "text": "How does RDF describe a Web resource?",
+  "c": "As a URI-identified node with attribute/value pairs (values: text or other nodes)",
+  "w": [
+   "As a document type definition plus text marked with tags that name its parts",
+   "As a fixed record of 15 library fields such as title, creator and subject",
+   "As a library of symbols, each mark stored as a pointer into that library"
+  ],
+  "exp": "Slide 6: RDF describes nodes (any Web resource, identified by a URI) with attribute/value pairs; values are text or other nodes.",
+  "slide": 6,
+  "ans": 0,
+  "opts": [
+   "As a URI-identified node with attribute/value pairs (values: text or other nodes)",
+   "As a document type definition plus text marked with tags that name its parts",
+   "As a fixed record of 15 library fields such as title, creator and subject",
+   "As a library of symbols, each mark stored as a pointer into that library"
+  ],
+  "n": 10,
+  "letter": "A"
+ },
+ {
+  "key": "L2.8",
+  "text": "What is MARC?",
+  "c": "The most used format for library records, with fields such as title and author",
+  "w": [
+   "The standard for describing Web resources with URIs and attribute/value pairs",
+   "A language for hypermedia that supports linking, timing and rendition",
+   "A markup language derived from XML for describing timed multimedia"
+  ],
+  "exp": "Slide 6: MARC (Machine Readable Cataloging Record) is the most used format for library records; USMARC is maintained by the Library of Congress.",
+  "slide": 6,
+  "ans": 2,
+  "opts": [
+   "The standard for describing Web resources with URIs and attribute/value pairs",
+   "A language for hypermedia that supports linking, timing and rendition",
+   "The most used format for library records, with fields such as title and author",
+   "A markup language derived from XML for describing timed multimedia"
+  ],
+  "n": 11,
+  "letter": "C"
+ },
+ {
+  "key": "L4.13",
+  "text": "Which statement about standards and their primary setting is correct?",
+  "c": "MARC is used for library records; RDF for Web metadata",
+  "w": [
+   "MARC is for Web metadata; RDF is for library records",
+   "Dublin Core is a binary record format for libraries",
+   "RDF is a 3D modeling language"
+  ],
+  "exp": "Slide 6: MARC is the most used format for library records; RDF is the standard for Web metadata. Slide 5: Dublin Core proposes 15 descriptive fields.",
+  "slide": 6,
+  "ans": 3,
+  "opts": [
+   "MARC is for Web metadata; RDF is for library records",
+   "Dublin Core is a binary record format for libraries",
+   "RDF is a 3D modeling language",
+   "MARC is used for library records; RDF for Web metadata"
+  ],
+  "n": 12,
+  "letter": "D"
+ },
+ {
+  "key": "L5.15",
+  "text": "A site owner wants images to be searchable by text right now. Which approach is best supported by the slides?",
+  "c": "Attach keywords as metadata that describe each image and use normal text search",
+  "w": [
+   "Convert every image to 16-bit Unicode symbols so that a text engine can read it",
+   "Rely on symbol matching in the compressed image, which is already widely used",
+   "Store the images as raw bitmaps, which improves search because nothing is lost"
+  ],
+  "exp": "Slides 6 and 20: metadata lets us search images through keywords that describe them; the keyword approach works for any media, while symbol matching is promising but not yet pursued.",
+  "slide": 6,
+  "ans": 3,
+  "opts": [
+   "Convert every image to 16-bit Unicode symbols so that a text engine can read it",
+   "Rely on symbol matching in the compressed image, which is already widely used",
+   "Store the images as raw bitmaps, which improves search because nothing is lost",
+   "Attach keywords as metadata that describe each image and use normal text search"
+  ],
+  "n": 13,
+  "letter": "D"
+ },
+ {
+  "key": "L2.9",
+  "text": "Why did text coding grow from 7 and 8 bits to 16 bits (Unicode)?",
+  "c": "To cover languages such as Chinese or Japanese Kanji, with thousands of symbols",
+  "w": [
+   "To store accents and diacritical marks for several European languages",
+   "To allow binary data to travel over 7-bit lines in email systems",
+   "To compress text better than ISO-Latin could with its 8-bit codes"
+  ],
+  "exp": "Slide 7: ASCII/EBCDIC use 7 bits, ISO-Latin extends ASCII to 8 bits for accents, and Unicode uses 16 bits for languages with thousands of symbols.",
+  "slide": 7,
+  "ans": 0,
+  "opts": [
+   "To cover languages such as Chinese or Japanese Kanji, with thousands of symbols",
+   "To store accents and diacritical marks for several European languages",
+   "To allow binary data to travel over 7-bit lines in email systems",
+   "To compress text better than ISO-Latin could with its 8-bit codes"
+  ],
+  "n": 14,
+  "letter": "A"
+ },
+ {
+  "key": "L3.23",
+  "text": "A text of 1,000 symbols is stored in Unicode (16 bits per symbol) instead of ISO-Latin (8 bits per symbol). How many extra bits does Unicode need?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 7. Steps: Unicode = 1,000 × 16 = 16,000 bits; ISO-Latin = 1,000 × 8 = 8,000 bits; difference = 16,000 − 8,000 = 8,000 bits.",
+  "fixed": {
+   "fixed": [
+    "1,000 bits",
+    "8,000 bits",
+    "16,000 bits",
+    "24,000 bits"
+   ],
+   "ans": 1
+  },
+  "slide": 7,
+  "opts": [
+   "1,000 bits",
+   "8,000 bits",
+   "16,000 bits",
+   "24,000 bits"
+  ],
+  "ans": 1,
+  "n": 15,
+  "letter": "B"
+ },
+ {
+  "key": "L4.16",
+  "text": "Why did ISO-Latin extend ASCII from 7 to 8 bits?",
+  "c": "To add accents and diacritical marks for several languages",
+  "w": [
+   "To represent thousands of Kanji symbols in a single code for Asian languages",
+   "To allow compression of email messages on slow connections",
+   "To mark empty tags in XML so that every end tag can be omitted"
+  ],
+  "exp": "Slide 7: ISO-Latin is ASCII extended for several languages, with accents and diacritical marks; Unicode (16 bits) handles Chinese or Japanese.",
+  "slide": 7,
+  "ans": 0,
+  "opts": [
+   "To add accents and diacritical marks for several languages",
+   "To represent thousands of Kanji symbols in a single code for Asian languages",
+   "To allow compression of email messages on slow connections",
+   "To mark empty tags in XML so that every end tag can be omitted"
+  ],
+  "n": 16,
+  "letter": "A"
+ },
+ {
+  "key": "L2.10",
+  "text": "Why do retrieval systems need filters for text formats?",
+  "c": "There is no single text format, and many are proprietary or binary",
+  "w": [
+   "All text formats are ASCII, so filters only remove markup",
+   "Filters make documents editable in their original application",
+   "Filters replace the need for compression"
+  ],
+  "exp": "Slide 8: there is no single text format, so retrieval systems need filters; proprietary binary formats are hard to filter.",
+  "slide": 8,
+  "ans": 1,
+  "opts": [
+   "All text formats are ASCII, so filters only remove markup",
+   "There is no single text format, and many are proprietary or binary",
+   "Filters make documents editable in their original application",
+   "Filters replace the need for compression"
+  ],
+  "n": 17,
+  "letter": "B"
+ },
+ {
+  "key": "L4.14",
+  "text": "Which purpose–format pairing is correct according to the table of text formats?",
+  "c": "Interchange: RTF; Display and print: PDF/Postscript; Email: MIME",
+  "w": [
+   "Interchange: PDF; Display and print: RTF; Email: uuencode",
+   "Interchange: MIME; Display and print: ZIP; Email: RTF",
+   "Interchange: Postscript; Display and print: MIME; Email: binhex"
+  ],
+  "exp": "Slide 8: RTF is for interchange (ASCII syntax), PDF and Postscript are for display and print, and MIME handles email with many character sets, languages and media.",
+  "slide": 8,
+  "ans": 2,
+  "opts": [
+   "Interchange: PDF; Display and print: RTF; Email: uuencode",
+   "Interchange: MIME; Display and print: ZIP; Email: RTF",
+   "Interchange: RTF; Display and print: PDF/Postscript; Email: MIME",
+   "Interchange: Postscript; Display and print: MIME; Email: binhex"
+  ],
+  "n": 18,
+  "letter": "C"
+ },
+ {
+  "key": "L4.15",
+  "text": "What problem do uuencode/uudecode and binhex address?",
+  "c": "Sending binary data over 7-bit lines",
+  "w": [
+   "Compressing files with ZIP",
+   "Converting Unicode to ISO-Latin",
+   "Displaying Postscript on screen"
+  ],
+  "exp": "Slide 8: binary-to-ASCII tools such as uuencode and binhex send binary over 7-bit lines.",
+  "slide": 8,
+  "ans": 3,
+  "opts": [
+   "Compressing files with ZIP",
+   "Converting Unicode to ISO-Latin",
+   "Displaying Postscript on screen",
+   "Sending binary data over 7-bit lines"
+  ],
+  "n": 19,
+  "letter": "D"
+ },
+ {
+  "key": "L5.3",
+  "text": "Older retrieval systems converted every document to an internal format. What critique is supported?",
+  "c": "It lost the link to the original application and prevented editing",
+  "w": [
+   "It was necessary because every document format is ASCII and could not be read otherwise",
+   "It made documents more portable between applications by hiding the original format",
+   "It removed the need for metadata by merging all fields into the text itself"
+  ],
+  "exp": "Slide 8 notes: older systems converted to an internal format, losing the link to the original application and preventing editing; modern systems use filters for popular formats.",
+  "slide": 8,
+  "ans": 1,
+  "opts": [
+   "It was necessary because every document format is ASCII and could not be read otherwise",
+   "It lost the link to the original application and prevented editing",
+   "It made documents more portable between applications by hiding the original format",
+   "It removed the need for metadata by merging all fields into the text itself"
+  ],
+  "n": 20,
+  "letter": "B"
+ },
+ {
+  "key": "L5.4",
+  "text": "A team must pick a text format that is as portable and easy to edit as possible. Which choice is best justified by the slides’ rule of thumb?",
+  "c": "A human-readable ASCII format such as TeX or RTF",
+  "w": [
+   "A proprietary binary word-processor format",
+   "A compressed ZIP archive",
+   "A raw bitmap of each page"
+  ],
+  "exp": "Slide 8: human-readable ASCII formats (like TeX) are more portable and easier to edit; RTF has ASCII syntax and is designed for interchange.",
+  "slide": 8,
+  "ans": 1,
+  "opts": [
+   "A proprietary binary word-processor format",
+   "A human-readable ASCII format such as TeX or RTF",
+   "A compressed ZIP archive",
+   "A raw bitmap of each page"
+  ],
+  "n": 21,
+  "letter": "B"
+ },
+ {
+  "key": "L2.11",
+  "text": "According to the slides, why does entropy matter for compression?",
+  "c": "It limits how far a text can be compressed, given a text model",
+  "w": [
+   "It sets the number of distinct words that appear in the text",
+   "It measures how similar two strings are by counting differing positions",
+   "It decides which markup language should be used to tag the text"
+  ],
+  "exp": "Slide 9: entropy limits how far a text can be compressed, given a text model.",
+  "slide": 9,
+  "ans": 0,
+  "opts": [
+   "It limits how far a text can be compressed, given a text model",
+   "It sets the number of distinct words that appear in the text",
+   "It measures how similar two strings are by counting differing positions",
+   "It decides which markup language should be used to tag the text"
+  ],
+  "n": 22,
+  "letter": "A"
+ },
+ {
+  "key": "L3.1",
+  "text": "A text uses four symbols, each appearing equally often. Using E = −Σ p(i)·log2 p(i), what is its entropy?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 9 formula. Steps: p(i) = 1/4 for each symbol; log2(1/4) = −2; each term = (1/4)(−2) = −0.5; sum of four terms = −2; E = −(−2) = 2 bits.",
+  "fixed": {
+   "fixed": [
+    "1 bit",
+    "2 bits",
+    "4 bits",
+    "0.25 bits"
+   ],
+   "ans": 1
+  },
+  "slide": 9,
+  "opts": [
+   "1 bit",
+   "2 bits",
+   "4 bits",
+   "0.25 bits"
+  ],
+  "ans": 1,
+  "n": 23,
+  "letter": "B"
+ },
+ {
+  "key": "L3.2",
+  "text": "A text has three symbols with probabilities 0.5, 0.25 and 0.25. What is its entropy (E = −Σ p·log2 p)?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 9 formula. Steps: 0.5·log2 0.5 = 0.5·(−1) = −0.5; 0.25·log2 0.25 = 0.25·(−2) = −0.5 (twice); sum = −1.5; E = 1.5 bits.",
+  "fixed": {
+   "fixed": [
+    "0.75 bits",
+    "1 bit",
+    "1.5 bits",
+    "2 bits"
+   ],
+   "ans": 2
+  },
+  "slide": 9,
+  "opts": [
+   "0.75 bits",
+   "1 bit",
+   "1.5 bits",
+   "2 bits"
+  ],
+  "ans": 2,
+  "n": 24,
+  "letter": "C"
+ },
+ {
+  "key": "L3.3",
+  "text": "A file consists of 1,000 copies of the same single character. What is its entropy?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 9: when only one symbol appears, E = 0. Steps: p = 1; log2 1 = 0; E = −(1·0) = 0 bits (no surprise, no information).",
+  "fixed": {
+   "fixed": [
+    "0 bits",
+    "1 bit",
+    "10 bits",
+    "1,000 bits"
+   ],
+   "ans": 0
+  },
+  "slide": 9,
+  "opts": [
+   "0 bits",
+   "1 bit",
+   "10 bits",
+   "1,000 bits"
+  ],
+  "ans": 0,
+  "n": 25,
+  "letter": "A"
+ },
+ {
+  "key": "L4.17",
+  "text": "Text A has four equally likely symbols; text B has three symbols with probabilities 0.5, 0.25, 0.25. Given the same kind of model, which text can be compressed further, and why?",
+  "c": "B, because its entropy (1.5 bits) is lower than A’s (2 bits)",
+  "w": [
+   "A, because its entropy (2 bits) is lower than B’s",
+   "Neither, because both entropies are above 1 bit",
+   "B, because its entropy (2 bits) is higher than A’s"
+  ],
+  "exp": "Slide 9: entropy limits compression. Steps: E(A) = −4·(1/4)·log2(1/4) = 2 bits; E(B) = −(0.5·(−1) + 0.25·(−2) + 0.25·(−2)) = 1.5 bits. Lower entropy leaves more room for compression.",
+  "slide": 9,
+  "ans": 1,
+  "opts": [
+   "A, because its entropy (2 bits) is lower than B’s",
+   "B, because its entropy (1.5 bits) is lower than A’s (2 bits)",
+   "Neither, because both entropies are above 1 bit",
+   "B, because its entropy (2 bits) is higher than A’s"
+  ],
+  "n": 26,
+  "letter": "B"
+ },
+ {
+  "key": "L5.23",
+  "text": "A colleague says a text in which one symbol appears almost all the time carries a lot of information. Evaluate this claim.",
+  "c": "Incorrect: such a text is highly predictable, so its entropy is close to 0",
+  "w": [
+   "Correct: frequent symbols maximize entropy",
+   "Correct: entropy equals the frequency of the top symbol",
+   "Incorrect: entropy is only defined for two symbols"
+  ],
+  "exp": "Slide 9: with only one symbol, E = 0 (no surprise, no information); a text where one symbol dominates tells us very little.",
+  "slide": 9,
+  "ans": 2,
+  "opts": [
+   "Correct: frequent symbols maximize entropy",
+   "Correct: entropy equals the frequency of the top symbol",
+   "Incorrect: such a text is highly predictable, so its entropy is close to 0",
+   "Incorrect: entropy is only defined for two symbols"
+  ],
+  "n": 27,
+  "letter": "C"
+ },
+ {
+  "key": "L2.12",
+  "text": "In a k-order Markov model of text, what does the next symbol depend on?",
+  "c": "The previous k symbols",
+  "w": [
+   "Only its own overall probability",
+   "The grammar of a context-free language",
+   "The size of the vocabulary"
+  ],
+  "exp": "Slide 10: a k-order Markov model makes the next symbol depend on the previous k; the 0-order (binomial) model ignores context.",
+  "slide": 10,
+  "ans": 3,
+  "opts": [
+   "Only its own overall probability",
+   "The grammar of a context-free language",
+   "The size of the vocabulary",
+   "The previous k symbols"
+  ],
+  "n": 28,
+  "letter": "D"
+ },
+ {
+  "key": "L4.18",
+  "text": "A 5-order word model trained on the Bible can produce grammatical text that differs from the original. What does the slide imply?",
+  "c": "Context-aware models capture some dependencies, yet the right grammar for natural language is still an open problem",
+  "w": [
+   "Markov models of any order reproduce the Bible exactly, so the grammar problem is solved",
+   "Grammars for natural language are fully solved, so models need no context at all",
+   "Context is irrelevant to text generation because symbols are drawn independently"
+  ],
+  "exp": "Slide 10: k-order models use previous symbols; finite-state and grammar models define regular and context-free languages, and the right grammar for natural language is still open.",
+  "slide": 10,
+  "ans": 2,
+  "opts": [
+   "Markov models of any order reproduce the Bible exactly, so the grammar problem is solved",
+   "Grammars for natural language are fully solved, so models need no context at all",
+   "Context-aware models capture some dependencies, yet the right grammar for natural language is still an open problem",
+   "Context is irrelevant to text generation because symbols are drawn independently"
+  ],
+  "n": 29,
+  "letter": "C"
+ },
+ {
+  "key": "L4.19",
+  "text": "What limitation does a binomial (0-order) model of text have?",
+  "c": "It ignores context, so it cannot capture dependence of a symbol on the previous ones",
+  "w": [
+   "It cannot assign probabilities to symbols, so it cannot model letter frequencies",
+   "It requires a context-free grammar, which is hard to define for natural language",
+   "It only works for words, not letters, so letter frequencies cannot be modeled"
+  ],
+  "exp": "Slide 10: the binomial model gives each symbol its own probability, ignoring context; k-order Markov models make the next symbol depend on the previous k.",
+  "slide": 10,
+  "ans": 0,
+  "opts": [
+   "It ignores context, so it cannot capture dependence of a symbol on the previous ones",
+   "It cannot assign probabilities to symbols, so it cannot model letter frequencies",
+   "It requires a context-free grammar, which is hard to define for natural language",
+   "It only works for words, not letters, so letter frequencies cannot be modeled"
+  ],
+  "n": 30,
+  "letter": "A"
+ },
+ {
+  "key": "L5.24",
+  "text": "A researcher claims that k-order Markov models solve the problem of finding the right grammar for natural language. Evaluate this claim.",
+  "c": "Not supported: the right grammar for natural language is still an open problem",
+  "w": [
+   "Supported: Markov models define context-free languages",
+   "Supported: a 5-order word model reproduces the Bible exactly",
+   "Not supported: grammars are impossible to define for any language"
+  ],
+  "exp": "Slide 10: the right grammar for natural language is still an open problem; the 5-order word model produced grammatical text, yet different from the original.",
+  "slide": 10,
+  "ans": 3,
+  "opts": [
+   "Supported: Markov models define context-free languages",
+   "Supported: a 5-order word model reproduces the Bible exactly",
+   "Not supported: grammars are impossible to define for any language",
+   "Not supported: the right grammar for natural language is still an open problem"
+  ],
+  "n": 31,
+  "letter": "D"
+ },
+ {
+  "key": "L2.13",
+  "text": "Which statement expresses Zipf’s law?",
+  "c": "The i-th most frequent word appears about 1/i^θ times as often as the top word",
+  "w": [
+   "Vocabulary size grows with text size as K·n^β, with β mostly between 0.4 and 0.6",
+   "Word frequency is identical for all words of equal length in any natural text",
+   "The most frequent word makes up exactly 50% of the text in every collection"
+  ],
+  "exp": "Slide 11: the i-th most frequent word appears about 1/i^θ times as often as the most frequent one. V = K·n^β is Heaps’ law.",
+  "slide": 11,
+  "ans": 3,
+  "opts": [
+   "Vocabulary size grows with text size as K·n^β, with β mostly between 0.4 and 0.6",
+   "Word frequency is identical for all words of equal length in any natural text",
+   "The most frequent word makes up exactly 50% of the text in every collection",
+   "The i-th most frequent word appears about 1/i^θ times as often as the top word"
+  ],
+  "n": 32,
+  "letter": "D"
+ },
+ {
+  "key": "L2.14",
+  "text": "Why can stopwords be left out of an index?",
+  "c": "They carry little meaning, and a few hundred fill about half the text",
+  "w": [
+   "They are always the longest words in the text and slow searching",
+   "They never appear in queries, so no index entry would ever be used",
+   "They are not part of the vocabulary of any language, so cannot be indexed"
+  ],
+  "exp": "Slide 11: stopwords such as “the”, “of”, “and”, “a” carry little meaning; a few hundred words take up about 50% of a text, so dropping them shrinks index space significantly.",
+  "slide": 11,
+  "ans": 0,
+  "opts": [
+   "They carry little meaning, and a few hundred fill about half the text",
+   "They are always the longest words in the text and slow searching",
+   "They never appear in queries, so no index entry would ever be used",
+   "They are not part of the vocabulary of any language, so cannot be indexed"
+  ],
+  "n": 33,
+  "letter": "A"
+ },
+ {
+  "key": "L3.4",
+  "text": "Under Zipf’s law with θ = 1, the most frequent word occurs 1,200 times. About how often does the 6th most frequent word occur?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 11: frequency ≈ (top frequency)/i^θ. Steps: i = 6, θ = 1, so 1,200 / 6^1 = 200.",
+  "fixed": {
+   "fixed": [
+    "100",
+    "200",
+    "400",
+    "720"
+   ],
+   "ans": 1
+  },
+  "slide": 11,
+  "opts": [
+   "100",
+   "200",
+   "400",
+   "720"
+  ],
+  "ans": 1,
+  "n": 34,
+  "letter": "B"
+ },
+ {
+  "key": "L3.5",
+  "text": "Under Zipf’s law with θ = 2, the most frequent word occurs 800 times. About how often does the 4th most frequent word occur?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 11. Steps: i = 4, θ = 2, so 4^2 = 16; 800 / 16 = 50.",
+  "fixed": {
+   "fixed": [
+    "50",
+    "100",
+    "200",
+    "400"
+   ],
+   "ans": 0
+  },
+  "slide": 11,
+  "opts": [
+   "50",
+   "100",
+   "200",
+   "400"
+  ],
+  "ans": 0,
+  "n": 35,
+  "letter": "A"
+ },
+ {
+  "key": "L3.6",
+  "text": "With θ = 1 in Zipf’s law, how does the frequency of the 10th most frequent word compare with that of the 2nd?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 11. Steps: relative frequency of rank i is 1/i. Rank 10 → 1/10; rank 2 → 1/2. Ratio = (1/10)/(1/2) = 2/10 = 1/5, i.e., one fifth as often.",
+  "fixed": {
+   "fixed": [
+    "One fifth as often",
+    "One tenth as often",
+    "Five times as often",
+    "Half as often"
+   ],
+   "ans": 0
+  },
+  "slide": 11,
+  "opts": [
+   "One fifth as often",
+   "One tenth as often",
+   "Five times as often",
+   "Half as often"
+  ],
+  "ans": 0,
+  "n": 36,
+  "letter": "A"
+ },
+ {
+  "key": "L3.24",
+  "text": "A text has 1,000,000 words. If a few hundred stopwords take up about 50% of it, about how many words remain to index after removing them?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 11: a few hundred words take up about 50% of a text. Steps: 1,000,000 × 0.5 = 500,000 words remain.",
+  "fixed": {
+   "fixed": [
+    "50,000",
+    "250,000",
+    "500,000",
+    "950,000"
+   ],
+   "ans": 2
+  },
+  "slide": 11,
+  "opts": [
+   "50,000",
+   "250,000",
+   "500,000",
+   "950,000"
+  ],
+  "ans": 2,
+  "n": 37,
+  "letter": "C"
+ },
+ {
+  "key": "L4.6",
+  "text": "Compare the relative frequency of the 4th most frequent word under Zipf with θ = 1 and θ = 2. Which statement is correct?",
+  "c": "θ = 1 gives 0.25 and θ = 2 gives 0.0625, so θ = 2 is more skewed toward the top words",
+  "w": [
+   "θ = 1 gives 0.0625 and θ = 2 gives 0.25, so θ = 1 is more skewed toward the top",
+   "Both give 0.25 because rank 4 is the same, so the skew does not depend on θ",
+   "θ = 1 gives 0.5 and θ = 2 gives 0.25, so θ = 2 is more skewed toward the top"
+  ],
+  "exp": "Slide 11. Steps: θ = 1: 1/4^1 = 0.25; θ = 2: 1/4^2 = 1/16 = 0.0625. Larger θ makes frequency fall faster, a more skewed distribution; real data fits θ between 1.5 and 2.0.",
+  "slide": 11,
+  "ans": 2,
+  "opts": [
+   "θ = 1 gives 0.0625 and θ = 2 gives 0.25, so θ = 1 is more skewed toward the top",
+   "Both give 0.25 because rank 4 is the same, so the skew does not depend on θ",
+   "θ = 1 gives 0.25 and θ = 2 gives 0.0625, so θ = 2 is more skewed toward the top words",
+   "θ = 1 gives 0.5 and θ = 2 gives 0.25, so θ = 2 is more skewed toward the top"
+  ],
+  "n": 38,
+  "letter": "C"
+ },
+ {
+  "key": "L4.8",
+  "text": "Which conclusion follows from combining Zipf’s and Heaps’ laws as presented in the slides?",
+  "c": "A few words dominate the text, yet vocabulary keeps growing, more and more slowly",
+  "w": [
+   "The vocabulary stops growing once the stopwords have been indexed in the collection",
+   "Vocabulary grows in direct proportion to the text size, so doubling text doubles it",
+   "Every word appears with the same frequency in a large text, so rank does not matter"
+  ],
+  "exp": "Slides 11–12 and 24: a few words dominate (Zipf), and vocabulary grows near √n (Heaps), i.e., sublinearly.",
+  "slide": 11,
+  "ans": 3,
+  "opts": [
+   "The vocabulary stops growing once the stopwords have been indexed in the collection",
+   "Vocabulary grows in direct proportion to the text size, so doubling text doubles it",
+   "Every word appears with the same frequency in a large text, so rank does not matter",
+   "A few words dominate the text, yet vocabulary keeps growing, more and more slowly"
+  ],
+  "n": 39,
+  "letter": "D"
+ },
+ {
+  "key": "L4.9",
+  "text": "Average word length is about 5 letters for all words in the text, 6–7 without stopwords and 8–9 for vocabulary words only. Which explanation is most consistent with these figures?",
+  "c": "Very frequent words such as “the”, “of”, “and”, “a” are short, so dropping them or counting words once raises the average",
+  "w": [
+   "Stopwords are longer than other words, so removing them would lower the average length",
+   "The vocabulary contains only words from non-English texts, which are always longer",
+   "Removing stopwords adds extra letters to the remaining words in the index"
+  ],
+  "exp": "Slides 11–12: the stopword examples are short, and a few hundred frequent words take about half of the text. Removing them, or counting each distinct word once, raises the average length.",
+  "slide": 11,
+  "ans": 0,
+  "opts": [
+   "Very frequent words such as “the”, “of”, “and”, “a” are short, so dropping them or counting words once raises the average",
+   "Stopwords are longer than other words, so removing them would lower the average length",
+   "The vocabulary contains only words from non-English texts, which are always longer",
+   "Removing stopwords adds extra letters to the remaining words in the index"
+  ],
+  "n": 40,
+  "letter": "A"
+ },
+ {
+  "key": "L5.5",
+  "text": "An analyst says: “Stopwords must always be removed because they carry no meaning.” Which evaluation is best supported?",
+  "c": "Overstated: they carry little meaning and can be dropped to save index space, but nothing says always",
+  "w": [
+   "Correct: the slides say they must always be removed because they carry no meaning at all",
+   "Wrong: removing them increases index space because each stopword needs its own posting",
+   "Wrong: stopwords are rare words, so removing them saves almost nothing in the index"
+  ],
+  "exp": "Slide 11: stopwords carry little meaning and can be left out; dropping them shrinks index space significantly. The slides do not say they must always be removed.",
+  "slide": 11,
+  "ans": 0,
+  "opts": [
+   "Overstated: they carry little meaning and can be dropped to save index space, but nothing says always",
+   "Correct: the slides say they must always be removed because they carry no meaning at all",
+   "Wrong: removing them increases index space because each stopword needs its own posting",
+   "Wrong: stopwords are rare words, so removing them saves almost nothing in the index"
+  ],
+  "n": 41,
+  "letter": "A"
+ },
+ {
+  "key": "L5.6",
+  "text": "An analyst plans index size assuming Zipf’s law with θ = 1 and expects the 5th most frequent word to occur 200 times when the top word occurs 1,000 times. Real data has θ = 2. Evaluate the plan.",
+  "c": "It overestimates by a factor of 5: with θ = 2 the 5th word occurs about 40 times",
+  "w": [
+   "It underestimates: with θ = 2 the 5th word occurs about 500 times",
+   "It is exact, because θ does not change frequencies",
+   "It overestimates by a factor of 2: the real count is about 100"
+  ],
+  "exp": "Slide 11. Steps: θ = 1 → 1,000/5 = 200; θ = 2 → 1,000/5^2 = 1,000/25 = 40; 200/40 = 5. Real data fits θ between 1.5 and 2.0 better, so θ = 1 is only the simplest form.",
+  "slide": 11,
+  "ans": 0,
+  "opts": [
+   "It overestimates by a factor of 5: with θ = 2 the 5th word occurs about 40 times",
+   "It underestimates: with θ = 2 the 5th word occurs about 500 times",
+   "It is exact, because θ does not change frequencies",
+   "It overestimates by a factor of 2: the real count is about 100"
+  ],
+  "n": 42,
+  "letter": "A"
+ },
+ {
+  "key": "L2.15",
+  "text": "What does Heaps’ law describe?",
+  "c": "V grows with text size n roughly as K·n^β, more and more slowly",
+  "w": [
+   "Word frequency falls with rank roughly as 1/i^θ, so a few words dominate the text",
+   "The number of bits per symbol is −Σ p(i)·log2 p(i) for the symbol probabilities",
+   "The fewest insertions, deletions and substitutions that make two strings equal"
+  ],
+  "exp": "Slide 12: V = K·n^β; with β mostly 0.4–0.6 the vocabulary grows roughly with the square root of the text size.",
+  "slide": 12,
+  "ans": 0,
+  "opts": [
+   "V grows with text size n roughly as K·n^β, more and more slowly",
+   "Word frequency falls with rank roughly as 1/i^θ, so a few words dominate the text",
+   "The number of bits per symbol is −Σ p(i)·log2 p(i) for the symbol probabilities",
+   "The fewest insertions, deletions and substitutions that make two strings equal"
+  ],
+  "n": 43,
+  "letter": "A"
+ },
+ {
+  "key": "L3.7",
+  "text": "Using Heaps’ law V = K·n^β with K = 50 and β = 0.5, estimate the vocabulary of a text of n = 10,000 words.",
+  "c": null,
+  "w": null,
+  "exp": "Slide 12. Steps: n^0.5 = √10,000 = 100; V = 50 × 100 = 5,000 distinct words.",
+  "fixed": {
+   "fixed": [
+    "500",
+    "2,500",
+    "5,000",
+    "50,000"
+   ],
+   "ans": 2
+  },
+  "slide": 12,
+  "opts": [
+   "500",
+   "2,500",
+   "5,000",
+   "50,000"
+  ],
+  "ans": 2,
+  "n": 44,
+  "letter": "C"
+ },
+ {
+  "key": "L3.8",
+  "text": "Using Heaps’ law with K = 10 and β = 0.5, estimate the vocabulary of a text of one million words.",
+  "c": null,
+  "w": null,
+  "exp": "Slide 12. Steps: √1,000,000 = 1,000; V = 10 × 1,000 = 10,000.",
+  "fixed": {
+   "fixed": [
+    "1,000",
+    "5,000",
+    "10,000",
+    "100,000"
+   ],
+   "ans": 2
+  },
+  "slide": 12,
+  "opts": [
+   "1,000",
+   "5,000",
+   "10,000",
+   "100,000"
+  ],
+  "ans": 2,
+  "n": 45,
+  "letter": "C"
+ },
+ {
+  "key": "L3.9",
+  "text": "With β = 0.5 in Heaps’ law, the text grows from 10,000 to 40,000 words. By what factor does the vocabulary grow?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 12: V = K·n^β, so V2/V1 = (n2/n1)^β. Steps: n2/n1 = 4; 4^0.5 = 2; the vocabulary doubles (K cancels).",
+  "fixed": {
+   "fixed": [
+    "×1.5",
+    "×2",
+    "×4",
+    "×16"
+   ],
+   "ans": 1
+  },
+  "slide": 12,
+  "opts": [
+   "×1.5",
+   "×2",
+   "×4",
+   "×16"
+  ],
+  "ans": 1,
+  "n": 46,
+  "letter": "B"
+ },
+ {
+  "key": "L3.10",
+  "text": "Using Heaps’ law with K = 20 and β = 0.5, estimate the vocabulary of a text of 2,500 words.",
+  "c": null,
+  "w": null,
+  "exp": "Slide 12. Steps: √2,500 = 50; V = 20 × 50 = 1,000.",
+  "fixed": {
+   "fixed": [
+    "100",
+    "500",
+    "1,000",
+    "2,500"
+   ],
+   "ans": 2
+  },
+  "slide": 12,
+  "opts": [
+   "100",
+   "500",
+   "1,000",
+   "2,500"
+  ],
+  "ans": 2,
+  "n": 47,
+  "letter": "C"
+ },
+ {
+  "key": "L3.25",
+  "text": "On TREC-2, words in the text average about 5 letters. Roughly how many letters are in a 2,000-word text?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 12: average word length ≈ 5 letters for all words in the text. Steps: 2,000 × 5 = 10,000 letters.",
+  "fixed": {
+   "fixed": [
+    "2,500",
+    "5,000",
+    "10,000",
+    "18,000"
+   ],
+   "ans": 2
+  },
+  "slide": 12,
+  "opts": [
+   "2,500",
+   "5,000",
+   "10,000",
+   "18,000"
+  ],
+  "ans": 2,
+  "n": 48,
+  "letter": "C"
+ },
+ {
+  "key": "L4.7",
+  "text": "Two collections follow Heaps’ law with β = 0.5: one has K = 10, the other K = 100. For n = 10,000 words, how do their vocabularies compare?",
+  "c": "The second is ten times larger (1,000 versus 10,000)",
+  "w": [
+   "The second is twice as large (5,000 versus 10,000)",
+   "They are equal because β is the same",
+   "The second is a hundred times larger (100 versus 10,000)"
+  ],
+  "exp": "Slide 12. Steps: √10,000 = 100; collection 1: 10 × 100 = 1,000; collection 2: 100 × 100 = 10,000; ratio = 10 (equal to K2/K1).",
+  "slide": 12,
+  "ans": 2,
+  "opts": [
+   "The second is twice as large (5,000 versus 10,000)",
+   "They are equal because β is the same",
+   "The second is ten times larger (1,000 versus 10,000)",
+   "The second is a hundred times larger (100 versus 10,000)"
+  ],
+  "n": 49,
+  "letter": "C"
+ },
+ {
+  "key": "L5.7",
+  "text": "A planner expects the vocabulary to double whenever the text doubles. Using Heaps’ law with β = 0.5, evaluate this expectation.",
+  "c": "It overestimates: doubling n multiplies V by about 2^0.5 ≈ 1.41",
+  "w": [
+   "It is correct: V grows linearly with n, so doubling the text doubles V",
+   "It underestimates: V quadruples when the text size doubles under Heaps’ law",
+   "It is correct because K·n^β doubles whenever n doubles, whatever β is"
+  ],
+  "exp": "Slide 12. Steps: V2/V1 = (n2/n1)^β = 2^0.5 ≈ 1.41, not 2. Vocabulary grows sublinearly, roughly with the square root of the text size.",
+  "slide": 12,
+  "ans": 0,
+  "opts": [
+   "It overestimates: doubling n multiplies V by about 2^0.5 ≈ 1.41",
+   "It is correct: V grows linearly with n, so doubling the text doubles V",
+   "It underestimates: V quadruples when the text size doubles under Heaps’ law",
+   "It is correct because K·n^β doubles whenever n doubles, whatever β is"
+  ],
+  "n": 50,
+  "letter": "A"
+ },
+ {
+  "key": "L5.8",
+  "text": "A planner will process a 4,000,000-word text, assumes Heaps’ law with K = 10 and β = 0.5, and reserves space for 200,000 distinct words. Evaluate the reservation.",
+  "c": "It is about ten times too large: the estimate is 20,000 distinct words",
+  "w": [
+   "It is about right: the estimate is 200,000 words",
+   "It is too small: the estimate is 2,000,000 words",
+   "It is about twice too large: the estimate is 100,000 words"
+  ],
+  "exp": "Slide 12. Steps: √4,000,000 = 2,000; V = 10 × 2,000 = 20,000; 200,000 / 20,000 = 10.",
+  "slide": 12,
+  "ans": 3,
+  "opts": [
+   "It is about right: the estimate is 200,000 words",
+   "It is too small: the estimate is 2,000,000 words",
+   "It is about twice too large: the estimate is 100,000 words",
+   "It is about ten times too large: the estimate is 20,000 distinct words"
+  ],
+  "n": 51,
+  "letter": "D"
+ },
+ {
+  "key": "L2.16",
+  "text": "What does the edit (Levenshtein) distance between two strings count?",
+  "c": "The fewest insertions, deletions and substitutions needed to make them equal",
+  "w": [
+   "The number of differing positions in equal-length strings",
+   "Only the deletions needed to reach a common subsequence of both strings",
+   "The number of lines shared by two files"
+  ],
+  "exp": "Slide 13: edit distance is the fewest insertions, deletions and substitutions; Hamming counts differing positions; LCS allows only deletions.",
+  "slide": 13,
+  "ans": 2,
+  "opts": [
+   "The number of differing positions in equal-length strings",
+   "Only the deletions needed to reach a common subsequence of both strings",
+   "The fewest insertions, deletions and substitutions needed to make them equal",
+   "The number of lines shared by two files"
+  ],
+  "n": 52,
+  "letter": "C"
+ },
+ {
+  "key": "L3.11",
+  "text": "What is the edit (Levenshtein) distance between “cat” and “cart”?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 13: fewest insertions, deletions and substitutions. Steps: insert “r” after “a” → “cart”; one operation, so the distance is 1 (like color → colour = 1).",
+  "fixed": {
+   "fixed": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "ans": 1
+  },
+  "slide": 13,
+  "opts": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "ans": 1,
+  "n": 53,
+  "letter": "B"
+ },
+ {
+  "key": "L3.12",
+  "text": "What is the Hamming distance between 10110 and 11100?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 13: count the differing positions of equal-length strings. Steps: compare position by position: 1/1 same, 0/1 differ, 1/1 same, 1/0 differ, 0/0 same → 2 differences.",
+  "fixed": {
+   "fixed": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "ans": 1
+  },
+  "slide": 13,
+  "opts": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "ans": 1,
+  "n": 54,
+  "letter": "B"
+ },
+ {
+  "key": "L3.13",
+  "text": "What is the Hamming distance between “toned” and “roses”?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 13. Steps: t/r differ, o/o same, n/s differ, e/e same, d/s differ → 3 differing positions.",
+  "fixed": {
+   "fixed": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "ans": 1
+  },
+  "slide": 13,
+  "opts": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "ans": 1,
+  "n": 55,
+  "letter": "B"
+ },
+ {
+  "key": "L3.14",
+  "text": "What is the length of the longest common subsequence of “abcde” and “axcye”?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 13: LCS keeps what both strings keep, in order (only deletions). Steps: the letters a, c, e appear in both in that order; b, d, x, y do not match → LCS = “ace”, length 3.",
+  "fixed": {
+   "fixed": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "ans": 1
+  },
+  "slide": 13,
+  "opts": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "ans": 1,
+  "n": 56,
+  "letter": "B"
+ },
+ {
+  "key": "L3.15",
+  "text": "Unix diff treats each line as a symbol. File 1 has lines A, B, C, D and file 2 has lines A, C, D, E. How many lines does the LCS of lines contain?",
+  "c": null,
+  "w": null,
+  "exp": "Slide 13: diff finds the LCS of lines. Steps: lines A, C, D occur in both files in the same order; B is only in file 1 and E only in file 2 → LCS length 3.",
+  "fixed": {
+   "fixed": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "ans": 1
+  },
+  "slide": 13,
+  "opts": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "ans": 1,
+  "n": 57,
+  "letter": "B"
+ },
+ {
+  "key": "L4.10",
+  "text": "Why can the Hamming distance NOT be used to compare “survey” and “surgery”, and what is their edit distance?",
+  "c": "They have different lengths (6 and 7); the edit distance is 2",
+  "w": [
+   "They share the same letters; the edit distance is 0",
+   "They have different lengths; the edit distance is 1",
+   "Hamming distance needs three strings; the edit distance is 3"
+  ],
+  "exp": "Slide 13: Hamming distance applies to strings of equal length. The slide gives survey → surgery = 2 for the edit distance.",
+  "slide": 13,
+  "ans": 0,
+  "opts": [
+   "They have different lengths (6 and 7); the edit distance is 2",
+   "They share the same letters; the edit distance is 0",
+   "They have different lengths; the edit distance is 1",
+   "Hamming distance needs three strings; the edit distance is 3"
+  ],
+  "n": 58,
+  "letter": "A"
+ },
+ {
+  "key": "L4.11",
+  "text": "For color → colour the edit distance is 1. Which single operation explains this?",
+  "c": "Inserting the letter “u”",
+  "w": [
+   "Substituting “o” with “u”",
+   "Deleting the letter “r”",
+   "Reversing the last two letters"
+  ],
+  "exp": "Slide 13: color → colour = 1; colour has one extra letter “u”, so one insertion makes the strings equal.",
+  "slide": 13,
+  "ans": 0,
+  "opts": [
+   "Inserting the letter “u”",
+   "Substituting “o” with “u”",
+   "Deleting the letter “r”",
+   "Reversing the last two letters"
+  ],
+  "n": 59,
+  "letter": "A"
+ },
+ {
+  "key": "L4.12",
+  "text": "Survey and surgery have the LCS “surey” (5 letters) and edit distance 2. Why do deletions to reach the LCS (3 in total) not equal the edit distance?",
+  "c": "Because the LCS allows only deletions, while edit distance also allows substitutions and insertions",
+  "w": [
+   "Because the LCS counts substitutions twice, which inflates its total relative to edit distance",
+   "Because edit distance ignores insertions, so it always reports fewer operations than the LCS",
+   "Because the LCS is defined only for strings of equal length, unlike the edit distance"
+  ],
+  "exp": "Slide 13. Steps: survey → surey needs 1 deletion (v); surgery → surey needs 2 deletions (g and one r); total 3. Edit distance uses one substitution (v → g) and one insertion (r) = 2.",
+  "slide": 13,
+  "ans": 2,
+  "opts": [
+   "Because the LCS counts substitutions twice, which inflates its total relative to edit distance",
+   "Because edit distance ignores insertions, so it always reports fewer operations than the LCS",
+   "Because the LCS allows only deletions, while edit distance also allows substitutions and insertions",
+   "Because the LCS is defined only for strings of equal length, unlike the edit distance"
+  ],
+  "n": 60,
+  "letter": "C"
+ },
+ {
+  "key": "L5.9",
+  "text": "A tool compares versions of documents with Unix diff, which treats each line as a symbol. Which limitation follows from this design?",
+  "c": "A one-character change makes the whole line count as a different symbol",
+  "w": [
+   "It cannot compare files with more than one line, so long documents are impossible",
+   "It reports only insertions, never deletions, because lines are treated as symbols",
+   "It requires both files to have equal length, because it counts differing positions"
+  ],
+  "exp": "Slide 13: diff treats each line as a symbol and finds the LCS of lines, so a changed line is a different symbol even if most of its characters match.",
+  "slide": 13,
+  "ans": 2,
+  "opts": [
+   "It cannot compare files with more than one line, so long documents are impossible",
+   "It reports only insertions, never deletions, because lines are treated as symbols",
+   "A one-character change makes the whole line count as a different symbol",
+   "It requires both files to have equal length, because it counts differing positions"
+  ],
+  "n": 61,
+  "letter": "C"
+ },
+ {
+  "key": "L5.10",
+  "text": "A proposed function gives d(A, B) = 2 but d(B, A) = 5. Should it be accepted as a distance for similarity, according to the slides’ notes?",
+  "c": "No: a distance function should be symmetric and satisfy the triangle inequality",
+  "w": [
+   "Yes: any non-negative function is a valid distance between two documents",
+   "Yes: asymmetry is required for the edit distance to work properly",
+   "No: a distance must always return 0 whenever the two strings are different"
+  ],
+  "exp": "Slide 13 notes: similarity is measured with a distance function that should be symmetric and satisfy the triangle inequality. Here d(A,B) ≠ d(B,A).",
+  "slide": 13,
+  "ans": 1,
+  "opts": [
+   "Yes: any non-negative function is a valid distance between two documents",
+   "No: a distance function should be symmetric and satisfy the triangle inequality",
+   "Yes: asymmetry is required for the edit distance to work properly",
+   "No: a distance must always return 0 whenever the two strings are different"
+  ],
+  "n": 62,
+  "letter": "B"
+ },
+ {
+  "key": "L2.17",
+  "text": "What is markup, as defined in the slides?",
+  "c": "Extra syntax that describes the text (formatting, structure, meaning, attributes), usually with start and end tags",
+  "w": [
+   "A compression method that stores repeated symbols once in a library and points to them",
+   "A way to encode every character of a text as a 16-bit symbol for many languages",
+   "A distance function that counts the insertions and deletions between two documents"
+  ],
+  "exp": "Slide 14: markup is extra syntax that describes the text; formal markup uses tags, usually a start tag and an end tag around the marked text.",
+  "slide": 14,
+  "ans": 0,
+  "opts": [
+   "Extra syntax that describes the text (formatting, structure, meaning, attributes), usually with start and end tags",
+   "A compression method that stores repeated symbols once in a library and points to them",
+   "A way to encode every character of a text as a 16-bit symbol for many languages",
+   "A distance function that counts the insertions and deletions between two documents"
+  ],
+  "n": 63,
+  "letter": "A"
+ },
+ {
+  "key": "L2.18",
+  "text": "What is the relationship between SGML and HTML?",
+  "c": "SGML is a metalanguage; HTML is a language defined with SGML",
+  "w": [
+   "HTML is a metalanguage; SGML is a language defined with HTML",
+   "Both are style-sheet languages",
+   "HTML is a simplified subset of XML"
+  ],
+  "exp": "Slides 14 and 22: SGML is the standard metalanguage (rules for defining markup languages); HTML is defined with SGML.",
+  "slide": 14,
+  "ans": 1,
+  "opts": [
+   "HTML is a metalanguage; SGML is a language defined with HTML",
+   "SGML is a metalanguage; HTML is a language defined with SGML",
+   "Both are style-sheet languages",
+   "HTML is a simplified subset of XML"
+  ],
+  "n": 64,
+  "letter": "B"
+ },
+ {
+  "key": "L4.1",
+  "text": "Which analysis of SGML versus XML is supported by the slides?",
+  "c": "XML is a simplified subset of SGML that stays a metalanguage but imposes stricter rules",
+  "w": [
+   "XML is a language defined with SGML in the same way that HTML is, with a fixed tag set",
+   "XML removes the ability to define new tags in order to simplify the rules of SGML",
+   "XML and SGML differ only in the style sheet languages that are applied to them"
+  ],
+  "exp": "Slides 14, 17, 22: XML is a simplified subset of SGML and a metalanguage; it keeps user-defined tags but requires end tags, quoted attributes and case sensitivity.",
+  "slide": 14,
+  "ans": 0,
+  "opts": [
+   "XML is a simplified subset of SGML that stays a metalanguage but imposes stricter rules",
+   "XML is a language defined with SGML in the same way that HTML is, with a fixed tag set",
+   "XML removes the ability to define new tags in order to simplify the rules of SGML",
+   "XML and SGML differ only in the style sheet languages that are applied to them"
+  ],
+  "n": 65,
+  "letter": "A"
+ },
+ {
+  "key": "L5.12",
+  "text": "A student says, “XML is just HTML with some extra rules.” Which judgment is best supported?",
+  "c": "Incorrect: XML is a metalanguage (a simplified subset of SGML), whereas HTML is one language defined with SGML",
+  "w": [
+   "Correct: both are languages with a small fixed tag set that cannot be extended by the user",
+   "Correct: HTML is a simplified subset of XML with extra tags for hypertext and multimedia",
+   "Incorrect: XML is a style sheet language that is applied to HTML pages after the content"
+  ],
+  "exp": "Slides 14, 17 and 22: SGML and XML are metalanguages; HTML is defined with SGML; XML allows user-defined tags while HTML has a small fixed set.",
+  "slide": 14,
+  "ans": 3,
+  "opts": [
+   "Correct: both are languages with a small fixed tag set that cannot be extended by the user",
+   "Correct: HTML is a simplified subset of XML with extra tags for hypertext and multimedia",
+   "Incorrect: XML is a style sheet language that is applied to HTML pages after the content",
+   "Incorrect: XML is a metalanguage (a simplified subset of SGML), whereas HTML is one language defined with SGML"
+  ],
+  "n": 66,
+  "letter": "D"
+ },
+ {
+  "key": "L2.19",
+  "text": "What does an SGML document type definition (DTD) do?",
+  "c": "It names the parts of a document and how they relate, but not meaning or appearance",
+  "w": [
+   "It specifies fonts and page layout for each part of the document",
+   "It stores the text of the document, marked with start and end tags",
+   "It defines the meaning of each tag for the human reader of the page"
+  ],
+  "exp": "Slide 15: the DTD names the parts and how they relate; it does not define meaning or appearance. Output specifications such as DSSSL and FOSI add formatting.",
+  "slide": 15,
+  "ans": 3,
+  "opts": [
+   "It specifies fonts and page layout for each part of the document",
+   "It stores the text of the document, marked with start and end tags",
+   "It defines the meaning of each tag for the human reader of the page",
+   "It names the parts of a document and how they relate, but not meaning or appearance"
+  ],
+  "n": 67,
+  "letter": "D"
+ },
+ {
+  "key": "L3.18",
+  "text": "Using the e-mail DTD from the slides, which element may appear directly inside <contents>?",
+  "c": "audio",
+  "w": [
+   "sender",
+   "subject",
+   "prolog"
+  ],
+  "exp": "Slide 15: <!ELEMENT contents (par | image | audio)+> allows par, image or audio. sender and subject belong to the prolog, and prolog is a sibling of contents.",
+  "slide": 15,
+  "ans": 2,
+  "opts": [
+   "sender",
+   "subject",
+   "audio",
+   "prolog"
+  ],
+  "n": 68,
+  "letter": "C"
+ },
+ {
+  "key": "L4.2",
+  "text": "Why do SGML users need output specifications such as DSSSL and FOSI?",
+  "c": "Because the DTD defines neither meaning nor appearance, formatting is specified separately",
+  "w": [
+   "Because the DTD defines appearance but not structure, so structure must be added separately",
+   "Because SGML documents contain no tags, so formatting rules must supply every tag",
+   "Because HTML cannot be displayed on the Web unless an output specification is added"
+  ],
+  "exp": "Slide 15: SGML separates structure from format; the DTD does not define meaning or appearance, so DSSSL and FOSI add formatting.",
+  "slide": 15,
+  "ans": 0,
+  "opts": [
+   "Because the DTD defines neither meaning nor appearance, formatting is specified separately",
+   "Because the DTD defines appearance but not structure, so structure must be added separately",
+   "Because SGML documents contain no tags, so formatting rules must supply every tag",
+   "Because HTML cannot be displayed on the Web unless an output specification is added"
+  ],
+  "n": 69,
+  "letter": "A"
+ },
+ {
+  "key": "L4.24",
+  "text": "Which sequence best describes the separation trend running through the markup slides?",
+  "c": "SGML separates structure from format, CSS separates presentation from content, and XML brings structured, meaningful markup to the Web",
+  "w": [
+   "XML separates style from HTML, CSS separates structure from SGML, SGML brings meaning to the Web",
+   "HTML separates structure from format, SGML separates presentation from content, XML removes structure",
+   "CSS defines structure, SGML defines presentation, XML defines style sheets"
+  ],
+  "exp": "Slides 15, 16, 18: the big shift is from how a page looks to what the data means.",
+  "slide": 15,
+  "ans": 0,
+  "opts": [
+   "SGML separates structure from format, CSS separates presentation from content, and XML brings structured, meaningful markup to the Web",
+   "XML separates style from HTML, CSS separates structure from SGML, SGML brings meaning to the Web",
+   "HTML separates structure from format, SGML separates presentation from content, XML removes structure",
+   "CSS defines structure, SGML defines presentation, XML defines style sheets"
+  ],
+  "n": 70,
+  "letter": "A"
+ },
+ {
+  "key": "L2.20",
+  "text": "What is the purpose of CSS according to the slides?",
+  "c": "To separate presentation from content",
+  "w": [
+   "To let users define their own tags",
+   "To validate the structure of data",
+   "To describe music between instruments"
+  ],
+  "exp": "Slide 16: CSS (1997) is a style sheet language that separates presentation from content, giving easier maintenance, better accessibility and faster pages.",
+  "slide": 16,
+  "ans": 3,
+  "opts": [
+   "To let users define their own tags",
+   "To validate the structure of data",
+   "To describe music between instruments",
+   "To separate presentation from content"
+  ],
+  "n": 71,
+  "letter": "D"
+ },
+ {
+  "key": "L3.17",
+  "text": "A project needs its own tags, nested structures and automatic validation of the data’s structure. Which language fits, according to the slides?",
+  "c": "XML",
+  "w": [
+   "HTML",
+   "CSS",
+   "CGM"
+  ],
+  "exp": "Slides 16–17: HTML has a small fixed tag set and cannot let users define tags, represent nested structures or validate structure; XML allows all three.",
+  "slide": 16,
+  "ans": 1,
+  "opts": [
+   "HTML",
+   "XML",
+   "CSS",
+   "CGM"
+  ],
+  "n": 72,
+  "letter": "B"
+ },
+ {
+  "key": "L4.3",
+  "text": "Which of the following is something HTML CANNOT do, according to the slides?",
+  "c": "Let users define their own tags",
+  "w": [
+   "Embed media in a page",
+   "Embed metadata and scripts (DHTML)",
+   "Be styled with style sheets"
+  ],
+  "exp": "Slide 16: HTML can embed media, metadata and scripts and works with CSS, but it cannot let users define tags, represent nested structures or let applications validate structure.",
+  "slide": 16,
+  "ans": 2,
+  "opts": [
+   "Embed media in a page",
+   "Embed metadata and scripts (DHTML)",
+   "Let users define their own tags",
+   "Be styled with style sheets"
+  ],
+  "n": 73,
+  "letter": "C"
+ },
+ {
+  "key": "L5.11",
+  "text": "A project must store product data with nested structures and let applications validate its structure. Which choice is best justified?",
+  "c": "XML, because it allows nested structures and validation, which HTML cannot",
+  "w": [
+   "HTML, because it lets users define their own tags and validate nested structures",
+   "CSS, because style sheets can validate the structure of data for applications",
+   "CGM, because it exchanges structured product data between different applications"
+  ],
+  "exp": "Slides 16–17: HTML cannot let users define tags, represent nested structures or validate structure; XML supports all three.",
+  "slide": 16,
+  "ans": 3,
+  "opts": [
+   "HTML, because it lets users define their own tags and validate nested structures",
+   "CSS, because style sheets can validate the structure of data for applications",
+   "CGM, because it exchanges structured product data between different applications",
+   "XML, because it allows nested structures and validation, which HTML cannot"
+  ],
+  "n": 74,
+  "letter": "D"
+ },
+ {
+  "key": "L5.20",
+  "text": "A project needs hypermedia with linking and timing independent of presentation. Why is HyTime a better fit than plain HTML?",
+  "c": "HyTime provides linking and addressing, scheduling along time or space axes, and rendition, while HTML has a small fixed tag set",
+  "w": [
+   "HTML already schedules media along time axes, so HyTime only adds a second syntax for the same thing",
+   "HyTime is a style sheet language that is applied to HTML pages one after another",
+   "HyTime is limited to 2D vector graphics exchange between devices, like CGM"
+  ],
+  "exp": "Slides 16 and 21: HTML has a small fixed tag set; HyTime is an SGML architecture for hypermedia with three parts: linking/addressing, scheduling, rendition.",
+  "slide": 16,
+  "ans": 3,
+  "opts": [
+   "HTML already schedules media along time axes, so HyTime only adds a second syntax for the same thing",
+   "HyTime is a style sheet language that is applied to HTML pages one after another",
+   "HyTime is limited to 2D vector graphics exchange between devices, like CGM",
+   "HyTime provides linking and addressing, scheduling along time or space axes, and rendition, while HTML has a small fixed tag set"
+  ],
+  "n": 75,
+  "letter": "D"
+ },
+ {
+  "key": "L2.21",
+  "text": "Which statement is a syntax requirement of XML?",
+  "c": "Attribute values must be in quotes",
+  "w": [
+   "End tags may be omitted",
+   "img and IMG are the same tag",
+   "A DTD is mandatory"
+  ],
+  "exp": "Slide 17: XML requires end tags, marked empty tags such as <br/>, case sensitivity, and quoted attribute values; a DTD is optional.",
+  "slide": 17,
+  "ans": 1,
+  "opts": [
+   "End tags may be omitted",
+   "Attribute values must be in quotes",
+   "img and IMG are the same tag",
+   "A DTD is mandatory"
+  ],
+  "n": 76,
+  "letter": "B"
+ },
+ {
+  "key": "L3.16",
+  "text": "Which fragment follows the XML syntax rules listed in the slides?",
+  "c": "<img src=\"a.png\"/>",
+  "w": [
+   "<img src=a.png>",
+   "<IMG src=\"a.png\"></img>",
+   "<img src=\"a.png\">"
+  ],
+  "exp": "Slide 17: end tags cannot be omitted, empty tags are marked (<br/>), case matters (img ≠ IMG) and attribute values are quoted. Only the first option satisfies all four rules.",
+  "slide": 17,
+  "ans": 1,
+  "opts": [
+   "<img src=a.png>",
+   "<img src=\"a.png\"/>",
+   "<IMG src=\"a.png\"></img>",
+   "<img src=\"a.png\">"
+  ],
+  "n": 77,
+  "letter": "B"
+ },
+ {
+  "key": "L5.13",
+  "text": "Evaluate this XML fragment: <Title>Poems</title>",
+  "c": "Not valid XML: case matters, so Title and title do not match",
+  "w": [
+   "Valid: tag names are not case sensitive, so Title and title are the same",
+   "Valid: end tags may differ from start tags in XML as long as they close",
+   "Not valid: XML does not allow an element named title anywhere in a file"
+  ],
+  "exp": "Slide 17: in XML case matters (img ≠ IMG), so the start and end tags must match exactly.",
+  "slide": 17,
+  "ans": 0,
+  "opts": [
+   "Not valid XML: case matters, so Title and title do not match",
+   "Valid: tag names are not case sensitive, so Title and title are the same",
+   "Valid: end tags may differ from start tags in XML as long as they close",
+   "Not valid: XML does not allow an element named title anywhere in a file"
+  ],
+  "n": 78,
+  "letter": "A"
+ },
+ {
+  "key": "L5.14",
+  "text": "A claim states: “Every XML document must have a DTD.” Evaluate it.",
+  "c": "Incorrect: a DTD is optional in XML",
+  "w": [
+   "Correct: without a DTD, tags cannot be written",
+   "Correct: XML is a style sheet language that needs a DTD",
+   "Incorrect: XML never allows a DTD"
+  ],
+  "exp": "Slide 17 lists “A DTD is optional” among the XML requirements.",
+  "slide": 17,
+  "ans": 1,
+  "opts": [
+   "Correct: without a DTD, tags cannot be written",
+   "Incorrect: a DTD is optional in XML",
+   "Correct: XML is a style sheet language that needs a DTD",
+   "Incorrect: XML never allows a DTD"
+  ],
+  "n": 79,
+  "letter": "B"
+ },
+ {
+  "key": "L2.22",
+  "text": "What kind of compression does JPEG use?",
+  "c": "Lossy and tunable, dropping what the eye barely sees",
+  "w": [
+   "Lossless, with a fixed palette of few colors",
+   "None: it stores raw bitmaps",
+   "Pointers into a library of symbols"
+  ],
+  "exp": "Slide 19: JPEG is lossy and tunable, dropping what the eye barely sees. GIF is compressed with few colors; XBM, BMP and PCX are raw bitmaps.",
+  "slide": 19,
+  "ans": 0,
+  "opts": [
+   "Lossy and tunable, dropping what the eye barely sees",
+   "Lossless, with a fixed palette of few colors",
+   "None: it stores raw bitmaps",
+   "Pointers into a library of symbols"
+  ],
+  "n": 80,
+  "letter": "A"
+ },
+ {
+  "key": "L2.23",
+  "text": "How does MPEG code video?",
+  "c": "It codes changes from periodic base images, together with audio",
+  "w": [
+   "It stores every frame as a separate raw bitmap, with no audio at all",
+   "It stores only short digital audio clips, such as AU and WAVE files",
+   "It turns each frame into a keyword list that is kept as metadata"
+  ],
+  "exp": "Slide 19: MPEG codes changes from periodic base images, with audio.",
+  "slide": 19,
+  "ans": 3,
+  "opts": [
+   "It stores every frame as a separate raw bitmap, with no audio at all",
+   "It stores only short digital audio clips, such as AU and WAVE files",
+   "It turns each frame into a keyword list that is kept as metadata",
+   "It codes changes from periodic base images, together with audio"
+  ],
+  "n": 81,
+  "letter": "D"
+ },
+ {
+  "key": "L3.20",
+  "text": "Which format does the slide list for sending music between instruments and computers?",
+  "c": "MIDI",
+  "w": [
+   "JPEG",
+   "WAVE",
+   "TIFF"
+  ],
+  "exp": "Slide 19: MIDI is for music between instruments and computers. AU and WAVE are short digital audio clips; JPEG and TIFF are image formats.",
+  "slide": 19,
+  "ans": 3,
+  "opts": [
+   "JPEG",
+   "WAVE",
+   "TIFF",
+   "MIDI"
+  ],
+  "n": 82,
+  "letter": "D"
+ },
+ {
+  "key": "L4.21",
+  "text": "Which statement correctly distinguishes the image formats in the slides?",
+  "c": "XBM, BMP and PCX are raw bitmaps (large); GIF has few colors; JPEG is lossy and tunable",
+  "w": [
+   "GIF is lossy and tunable; JPEG has few colors; BMP is a compressed format",
+   "XBM and PCX are compressed with symbol libraries; PNG is a raw bitmap format",
+   "TIFF is lossy and tunable; JPEG is used only for exchange with metadata"
+  ],
+  "exp": "Slide 19 gives these properties for each format.",
+  "slide": 19,
+  "ans": 3,
+  "opts": [
+   "GIF is lossy and tunable; JPEG has few colors; BMP is a compressed format",
+   "XBM and PCX are compressed with symbol libraries; PNG is a raw bitmap format",
+   "TIFF is lossy and tunable; JPEG is used only for exchange with metadata",
+   "XBM, BMP and PCX are raw bitmaps (large); GIF has few colors; JPEG is lossy and tunable"
+  ],
+  "n": 83,
+  "letter": "D"
+ },
+ {
+  "key": "L5.17",
+  "text": "A team must send many photographs where small quality loss is acceptable but file size matters. Which format choice is best justified?",
+  "c": "JPEG, because it is lossy and tunable and avoids the huge size of raw bitmaps",
+  "w": [
+   "BMP, because raw bitmaps are the smallest files and lose no quality at all",
+   "GIF, because it supports unlimited colors with a very high compression ratio",
+   "MIDI, because it is the tunable format for sending images between devices"
+  ],
+  "exp": "Slide 19: raw bitmaps (XBM, BMP, PCX) are very large, GIF is compressed with few colors, and JPEG is lossy and tunable.",
+  "slide": 19,
+  "ans": 2,
+  "opts": [
+   "BMP, because raw bitmaps are the smallest files and lose no quality at all",
+   "GIF, because it supports unlimited colors with a very high compression ratio",
+   "JPEG, because it is lossy and tunable and avoids the huge size of raw bitmaps",
+   "MIDI, because it is the tunable format for sending images between devices"
+  ],
+  "n": 84,
+  "letter": "C"
+ },
+ {
+  "key": "L5.18",
+  "text": "Which judgment about MPEG video is best supported by the slides?",
+  "c": "Coding only the changes from periodic base images, with audio, avoids storing every frame in full",
+  "w": [
+   "MPEG stores each frame as a complete raw bitmap, so every frame is kept in full detail",
+   "MPEG is a format for short audio clips only and has no way to represent moving images",
+   "MPEG is only used for textual images, where it builds a library of symbols for the page"
+  ],
+  "exp": "Slide 19: MPEG codes changes from periodic base images, with audio.",
+  "slide": 19,
+  "ans": 3,
+  "opts": [
+   "MPEG stores each frame as a complete raw bitmap, so every frame is kept in full detail",
+   "MPEG is a format for short audio clips only and has no way to represent moving images",
+   "MPEG is only used for textual images, where it builds a library of symbols for the page",
+   "Coding only the changes from periodic base images, with audio, avoids storing every frame in full"
+  ],
+  "n": 85,
+  "letter": "D"
+ },
+ {
+  "key": "L5.22",
+  "text": "The takeaway says multimedia formats trade size for quality. Which evidence from the slides best supports it?",
+  "c": "JPEG is lossy but tunable and drops what the eye barely sees, while raw bitmaps are very large",
+  "w": [
+   "GIF and PNG are both raw bitmaps, which shows that smaller files never lose quality",
+   "MIDI sends music as large images, so smaller audio always means a lower quality",
+   "MPEG stores each frame in full, so size and quality are unrelated in video formats"
+  ],
+  "exp": "Slides 19 and 24: raw bitmaps are very large; JPEG trades some quality for size; the takeaway is that multimedia formats trade size for quality.",
+  "slide": 19,
+  "ans": 3,
+  "opts": [
+   "GIF and PNG are both raw bitmaps, which shows that smaller files never lose quality",
+   "MIDI sends music as large images, so smaller audio always means a lower quality",
+   "MPEG stores each frame in full, so size and quality are unrelated in video formats",
+   "JPEG is lossy but tunable and drops what the eye barely sees, while raw bitmaps are very large"
+  ],
+  "n": 86,
+  "letter": "D"
+ },
+ {
+  "key": "L2.24",
+  "text": "How are scanned text pages (textual images) compressed using symbols?",
+  "c": "Symbols go into a library, and each mark is stored as a pointer into it",
+  "w": [
+   "Each page is converted to ASCII by OCR and the image is then discarded entirely",
+   "Every pixel is stored with 16 bits so that no information is lost",
+   "The page is split into keywords that are stored as metadata about the image"
+  ],
+  "exp": "Slide 20: extract each symbol, build a library, and store each mark as a pointer; repeated symbols give strong compression.",
+  "slide": 20,
+  "ans": 2,
+  "opts": [
+   "Each page is converted to ASCII by OCR and the image is then discarded entirely",
+   "Every pixel is stored with 16 bits so that no information is lost",
+   "Symbols go into a library, and each mark is stored as a pointer into it",
+   "The page is split into keywords that are stored as metadata about the image"
+  ],
+  "n": 87,
+  "letter": "C"
+ },
+ {
+  "key": "L3.19",
+  "text": "A scanned typed page contains the letter “e” hundreds of times. How does symbol-library compression store each “e”?",
+  "c": "As a pointer to one copy of the “e” symbol in the library",
+  "w": [
+   "As a separate 16-bit Unicode character stored at each position of the page",
+   "As a keyword in the metadata of the scanned page",
+   "As a full bitmap repeated at each position where the letter appears"
+  ],
+  "exp": "Slide 20: each symbol is extracted once into a library and each mark is stored as a pointer into it; repeated symbols therefore compress strongly.",
+  "slide": 20,
+  "ans": 1,
+  "opts": [
+   "As a separate 16-bit Unicode character stored at each position of the page",
+   "As a pointer to one copy of the “e” symbol in the library",
+   "As a keyword in the metadata of the scanned page",
+   "As a full bitmap repeated at each position where the letter appears"
+  ],
+  "n": 88,
+  "letter": "B"
+ },
+ {
+  "key": "L3.21",
+  "text": "An archive of scanned pages is converted by OCR, but the output has recognition errors. Which technique do the slides suggest for searching this text?",
+  "c": "Approximate search",
+  "w": [
+   "Exact Boolean matching only",
+   "Hamming distance on whole documents",
+   "Dropping the original images"
+  ],
+  "exp": "Slide 20: OCR output can be poor, so approximate search helps.",
+  "slide": 20,
+  "ans": 0,
+  "opts": [
+   "Approximate search",
+   "Exact Boolean matching only",
+   "Hamming distance on whole documents",
+   "Dropping the original images"
+  ],
+  "n": 89,
+  "letter": "A"
+ },
+ {
+  "key": "L4.20",
+  "text": "Which statement correctly contrasts the three ways to retrieve textual images?",
+  "c": "Keywords work for any media; OCR may be poor so approximate search helps; symbol matching is promising but unpursued",
+  "w": [
+   "OCR always gives perfect text; keywords work only for text; symbol matching is widely used",
+   "Symbol matching needs metadata; OCR works for any media; keywords need a symbol library",
+   "All three require the original application that created the scan in order to extract anything"
+  ],
+  "exp": "Slide 20 lists exactly these three ways and their status.",
+  "slide": 20,
+  "ans": 3,
+  "opts": [
+   "OCR always gives perfect text; keywords work only for text; symbol matching is widely used",
+   "Symbol matching needs metadata; OCR works for any media; keywords need a symbol library",
+   "All three require the original application that created the scan in order to extract anything",
+   "Keywords work for any media; OCR may be poor so approximate search helps; symbol matching is promising but unpursued"
+  ],
+  "n": 90,
+  "letter": "D"
+ },
+ {
+  "key": "L5.16",
+  "text": "A team proposes symbol matching in the compressed image as its main strategy for retrieving scanned pages today. Evaluate this proposal.",
+  "c": "Risky as a main strategy: the slides call it promising but not yet pursued, whereas keywords work for any media",
+  "w": [
+   "Sound: the slides say it is the most widely used method because it needs no keywords or OCR",
+   "Unnecessary: OCR always gives perfect text, so matching symbols in the image adds nothing",
+   "Impossible: scanned pages contain no symbols, so nothing could be matched in the image"
+  ],
+  "exp": "Slide 20: keywords/metadata work for any media, OCR can be poor (approximate search helps), and symbol matching is promising but not yet pursued.",
+  "slide": 20,
+  "ans": 1,
+  "opts": [
+   "Sound: the slides say it is the most widely used method because it needs no keywords or OCR",
+   "Risky as a main strategy: the slides call it promising but not yet pursued, whereas keywords work for any media",
+   "Unnecessary: OCR always gives perfect text, so matching symbols in the image adds nothing",
+   "Impossible: scanned pages contain no symbols, so nothing could be matched in the image"
+  ],
+  "n": 91,
+  "letter": "B"
+ },
+ {
+  "key": "L2.25",
+  "text": "What is HyTime?",
+  "c": "An SGML architecture for hypermedia: locating, linking and timing objects",
+  "w": [
+   "A format for exchanging 2D vector and raster graphics independent of any device",
+   "A language for describing interactive 3D objects and worlds on the Web",
+   "A markup language for mathematical formulas derived from XML tags"
+  ],
+  "exp": "Slide 21: HyTime (ISO/IEC 10744) is an SGML architecture for hypermedia: locating objects, linking them and timing them, independent of presentation.",
+  "slide": 21,
+  "ans": 2,
+  "opts": [
+   "A format for exchanging 2D vector and raster graphics independent of any device",
+   "A language for describing interactive 3D objects and worlds on the Web",
+   "An SGML architecture for hypermedia: locating, linking and timing objects",
+   "A markup language for mathematical formulas derived from XML tags"
+  ],
+  "n": 92,
+  "letter": "C"
+ },
+ {
+  "key": "L4.22",
+  "text": "Which HyTime part would you use to place objects along a time axis?",
+  "c": "Scheduling",
+  "w": [
+   "Base linking and addressing",
+   "Rendition",
+   "The DTD for e-mail"
+  ],
+  "exp": "Slide 21: HyTime’s three parts are base linking and addressing, scheduling along time or space axes, and rendition.",
+  "slide": 21,
+  "ans": 2,
+  "opts": [
+   "Base linking and addressing",
+   "Rendition",
+   "Scheduling",
+   "The DTD for e-mail"
+  ],
+  "n": 93,
+  "letter": "C"
+ },
+ {
+  "key": "L4.23",
+  "text": "Which requirement–standard pairing is correct?",
+  "c": "Interactive 3D worlds: VRML; 2D graphics exchange: CGM; hypermedia linking and timing: HyTime",
+  "w": [
+   "Interactive 3D worlds: CGM; 2D graphics exchange: HyTime; hypermedia: VRML",
+   "Interactive 3D worlds: HyTime; 2D graphics: VRML; hypermedia: CGM",
+   "Interactive 3D worlds: MARC; 2D graphics: RDF; hypermedia: DOM"
+  ],
+  "exp": "Slide 21: CGM (ISO 8632) exchanges 2D graphics; VRML (ISO/IEC 14772-1) models interactive 3D worlds; HyTime (ISO/IEC 10744) handles hypermedia.",
+  "slide": 21,
+  "ans": 1,
+  "opts": [
+   "Interactive 3D worlds: CGM; 2D graphics exchange: HyTime; hypermedia: VRML",
+   "Interactive 3D worlds: VRML; 2D graphics exchange: CGM; hypermedia linking and timing: HyTime",
+   "Interactive 3D worlds: HyTime; 2D graphics: VRML; hypermedia: CGM",
+   "Interactive 3D worlds: MARC; 2D graphics: RDF; hypermedia: DOM"
+  ],
+  "n": 94,
+  "letter": "B"
+ },
+ {
+  "key": "L5.19",
+  "text": "A company needs interactive 3D worlds on the Web. Which standard is best justified?",
+  "c": "VRML (ISO/IEC 14772-1), the de facto 3D standard for the Web",
+  "w": [
+   "CGM, which exchanges 2D vector and raster graphics",
+   "MARC, which stores library records",
+   "DSSSL, which formats SGML output"
+  ],
+  "exp": "Slide 21: VRML describes interactive 3D objects and worlds; CGM is for 2D graphics exchange.",
+  "slide": 21,
+  "ans": 3,
+  "opts": [
+   "CGM, which exchanges 2D vector and raster graphics",
+   "MARC, which stores library records",
+   "DSSSL, which formats SGML output",
+   "VRML (ISO/IEC 14772-1), the de facto 3D standard for the Web"
+  ],
+  "n": 95,
+  "letter": "D"
+ },
+ {
+  "key": "L4.4",
+  "text": "Which pairing of style sheet language and markup family matches the taxonomy of Web languages?",
+  "c": "DSSSL with SGML, CSS with HTML, XSL with XML",
+  "w": [
+   "CSS with SGML, DSSSL with HTML, XSL with RDF",
+   "XSL with SGML, CSS with XML, DSSSL with HTML",
+   "DSSSL with XML, CSS with RDF, XSL with HTML"
+  ],
+  "exp": "Slide 22: DSSSL is the style sheet for SGML, CSS for HTML, and XSL (derived from DSSSL) for XML.",
+  "slide": 22,
+  "ans": 2,
+  "opts": [
+   "CSS with SGML, DSSSL with HTML, XSL with RDF",
+   "XSL with SGML, CSS with XML, DSSSL with HTML",
+   "DSSSL with SGML, CSS with HTML, XSL with XML",
+   "DSSSL with XML, CSS with RDF, XSL with HTML"
+  ],
+  "n": 96,
+  "letter": "C"
+ },
+ {
+  "key": "L4.5",
+  "text": "Which set contains only languages defined with XML in the taxonomy?",
+  "c": "RDF, MathML, SMIL",
+  "w": [
+   "HTML, TEI Lite, RDF",
+   "SMIL, TEI Lite, HTML",
+   "MathML, HTML, DSSSL"
+  ],
+  "exp": "Slide 22: languages defined with XML are RDF, MathML, SMIL and the next-generation HTML. HTML and TEI Lite are defined with SGML; DSSSL is a style sheet language.",
+  "slide": 22,
+  "ans": 3,
+  "opts": [
+   "HTML, TEI Lite, RDF",
+   "SMIL, TEI Lite, HTML",
+   "MathML, HTML, DSSSL",
+   "RDF, MathML, SMIL"
+  ],
+  "n": 97,
+  "letter": "D"
+ },
+ {
+  "key": "L5.25",
+  "text": "A student states, “XSL is derived from CSS.” Evaluate this claim using the taxonomy of Web languages.",
+  "c": "Incorrect: XSL is the style sheet language for XML, derived from DSSSL",
+  "w": [
+   "Correct: XSL is the style sheet language for HTML and is derived from CSS",
+   "Correct: XSL replaces SGML as the metalanguage for the next-generation Web",
+   "Incorrect: XSL is a metalanguage derived from HyTime for hypermedia"
+  ],
+  "exp": "Slide 22: XML’s style sheets are XSL (derived from DSSSL); CSS belongs to HTML.",
+  "slide": 22,
+  "ans": 0,
+  "opts": [
+   "Incorrect: XSL is the style sheet language for XML, derived from DSSSL",
+   "Correct: XSL is the style sheet language for HTML and is derived from CSS",
+   "Correct: XSL replaces SGML as the metalanguage for the next-generation Web",
+   "Incorrect: XSL is a metalanguage derived from HyTime for hypermedia"
+  ],
+  "n": 98,
+  "letter": "A"
+ },
+ {
+  "key": "L4.25",
+  "text": "Which pattern do the “trends and research issues” slides describe?",
+  "c": "Existing standards are being combined or re-encoded around SGML/XML and the Web (e.g., STEP with SGML, MARC and CGM into XML)",
+  "w": [
+   "Each standard is being replaced by its own proprietary binary format that cannot move between applications",
+   "XML is being abandoned in favor of the small fixed tag set of HTML for all new Web data",
+   "The standards are diverging into unrelated efforts that deliberately avoid the Web as the main application"
+  ],
+  "exp": "Slide 23: the main trend is convergence and integration, with the Web at the center (DOM, VRML + Dynamic HTML, STEP + SGML, MARC and CGM meet XML).",
+  "slide": 23,
+  "ans": 3,
+  "opts": [
+   "Each standard is being replaced by its own proprietary binary format that cannot move between applications",
+   "XML is being abandoned in favor of the small fixed tag set of HTML for all new Web data",
+   "The standards are diverging into unrelated efforts that deliberately avoid the Web as the main application",
+   "Existing standards are being combined or re-encoded around SGML/XML and the Web (e.g., STEP with SGML, MARC and CGM into XML)"
+  ],
+  "n": 99,
+  "letter": "D"
+ },
+ {
+  "key": "L5.21",
+  "text": "A commentator says, “ODA will replace SGML because it is the dominant standard.” Which judgment is supported?",
+  "c": "Unsupported: ODA (ISO 8613), a European alternative to SGML, saw little use",
+  "w": [
+   "Supported: ODA is now used more widely than SGML in Europe and elsewhere",
+   "Supported: ODA is a part of XML and extends it",
+   "Unsupported: ODA is a style sheet language for SGML documents"
+  ],
+  "exp": "Slide 23: ODA, a European alternative to SGML (ISO 8613), saw little use.",
+  "slide": 23,
+  "ans": 2,
+  "opts": [
+   "Supported: ODA is now used more widely than SGML in Europe and elsewhere",
+   "Supported: ODA is a part of XML and extends it",
+   "Unsupported: ODA (ISO 8613), a European alternative to SGML, saw little use",
+   "Unsupported: ODA is a style sheet language for SGML documents"
+  ],
+  "n": 100,
+  "letter": "C"
+ }
+]

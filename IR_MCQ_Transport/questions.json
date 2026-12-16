@@ -1,0 +1,2292 @@
+[
+ {
+  "idx": 0,
+  "lv": 2,
+  "text": "What does “logical communication” mean for the transport layer?",
+  "c": "Processes on different hosts exchange messages as if the hosts were directly connected",
+  "w": [
+   "Each host is physically wired to every other host it exchanges messages with",
+   "Applications must know every router on the path to the receiving host",
+   "Transport protocols run inside the routers along the path between hosts"
+  ],
+  "exp": "Slide 4 and its notes: the transport layer provides logical communication between application processes on different hosts; from the application’s view the hosts seem directly connected.",
+  "slide": 4,
+  "ans": 1,
+  "opts": [
+   "Each host is physically wired to every other host it exchanges messages with",
+   "Processes on different hosts exchange messages as if the hosts were directly connected",
+   "Applications must know every router on the path to the receiving host",
+   "Transport protocols run inside the routers along the path between hosts"
+  ],
+  "n": 1,
+  "letter": "B"
+ },
+ {
+  "idx": 1,
+  "lv": 2,
+  "text": "What does the sender-side transport layer do with an application message?",
+  "c": "It breaks the message into segments and hands them to the network layer",
+  "w": [
+   "It reassembles arriving segments into the original message for the app",
+   "It chooses the route that each segment takes across the Internet",
+   "It turns the message into a physical signal for the link to carry"
+  ],
+  "exp": "Slide 4: the sender breaks application messages into segments and passes them to the network layer; the receiver reassembles segments into messages.",
+  "slide": 4,
+  "ans": 1,
+  "opts": [
+   "It reassembles arriving segments into the original message for the app",
+   "It breaks the message into segments and hands them to the network layer",
+   "It chooses the route that each segment takes across the Internet",
+   "It turns the message into a physical signal for the link to carry"
+  ],
+  "n": 2,
+  "letter": "B"
+ },
+ {
+  "idx": 2,
+  "lv": 2,
+  "text": "In the household analogy (Ann’s and Bill’s houses), what does the network-layer protocol correspond to?",
+  "c": "The postal service",
+  "w": [
+   "Ann and Bill, who hand letters to the kids in their house",
+   "The kids who send and receive the letters",
+   "The envelopes that carry each letter"
+  ],
+  "exp": "Slides 5–6: hosts = houses, processes = kids, app messages = letters, transport protocol = Ann and Bill, network-layer protocol = postal service.",
+  "slide": 5,
+  "ans": 0,
+  "opts": [
+   "The postal service",
+   "Ann and Bill, who hand letters to the kids in their house",
+   "The kids who send and receive the letters",
+   "The envelopes that carry each letter"
+  ],
+  "n": 3,
+  "letter": "A"
+ },
+ {
+  "idx": 3,
+  "lv": 2,
+  "text": "How do the network layer and the transport layer differ, according to the slides?",
+  "c": "Network layer: between hosts; transport layer: between processes",
+  "w": [
+   "Network layer: between processes; transport layer: between hosts",
+   "Both layers provide communication only between hosts",
+   "Both layers provide communication only between processes"
+  ],
+  "exp": "Slide 6: the network layer provides communication between hosts; the transport layer provides communication between processes, relying on and enhancing network-layer services.",
+  "slide": 6,
+  "ans": 0,
+  "opts": [
+   "Network layer: between hosts; transport layer: between processes",
+   "Network layer: between processes; transport layer: between hosts",
+   "Both layers provide communication only between hosts",
+   "Both layers provide communication only between processes"
+  ],
+  "n": 4,
+  "letter": "A"
+ },
+ {
+  "idx": 4,
+  "lv": 2,
+  "text": "Which description matches UDP?",
+  "c": "Unreliable, unordered delivery; a no-frills extension of best-effort IP",
+  "w": [
+   "Reliable, in-order delivery that starts with a connection setup",
+   "Delivery with a bandwidth guarantee given to every single flow",
+   "Delivery with a delay guarantee given to every single flow"
+  ],
+  "exp": "Slide 9: UDP is unreliable, unordered delivery and a no-frills extension of “best-effort” IP; TCP gives reliable in-order delivery, congestion control, flow control and connection setup.",
+  "slide": 9,
+  "ans": 3,
+  "opts": [
+   "Reliable, in-order delivery that starts with a connection setup",
+   "Delivery with a bandwidth guarantee given to every single flow",
+   "Delivery with a delay guarantee given to every single flow",
+   "Unreliable, unordered delivery; a no-frills extension of best-effort IP"
+  ],
+  "n": 5,
+  "letter": "D"
+ },
+ {
+  "idx": 5,
+  "lv": 2,
+  "text": "What does multiplexing at the sender involve?",
+  "c": "Handling data from several sockets and adding a header used later for demultiplexing",
+  "w": [
+   "Using header information to deliver arriving segments to the correct socket",
+   "Splitting a single socket into many parallel connections to one receiver",
+   "Removing the transport header before the data goes to the network layer"
+  ],
+  "exp": "Slide 11: multiplexing as sender: handle data from multiple sockets and add a transport header (later used for demultiplexing).",
+  "slide": 11,
+  "ans": 0,
+  "opts": [
+   "Handling data from several sockets and adding a header used later for demultiplexing",
+   "Using header information to deliver arriving segments to the correct socket",
+   "Splitting a single socket into many parallel connections to one receiver",
+   "Removing the transport header before the data goes to the network layer"
+  ],
+  "n": 6,
+  "letter": "A"
+ },
+ {
+  "idx": 6,
+  "lv": 2,
+  "text": "What does a receiving host use to direct a segment to the appropriate socket?",
+  "c": "IP addresses and the port numbers",
+  "w": [
+   "The payload length of the segment",
+   "The checksum in the segment header",
+   "The order in which segments arrived"
+  ],
+  "exp": "Slide 22: the host uses IP addresses and port numbers to direct the segment to the appropriate socket.",
+  "slide": 22,
+  "ans": 0,
+  "opts": [
+   "IP addresses and the port numbers",
+   "The payload length of the segment",
+   "The checksum in the segment header",
+   "The order in which segments arrived"
+  ],
+  "n": 7,
+  "letter": "A"
+ },
+ {
+  "idx": 8,
+  "lv": 2,
+  "text": "What identifies a TCP socket at the receiver?",
+  "c": "A 4-tuple of source IP, source port, destination IP and destination port",
+  "w": [
+   "Only the destination port number carried in the segment header",
+   "Only the destination IP address together with the length field",
+   "The sequence number of the first segment sent on the connection"
+  ],
+  "exp": "Slide 25: a TCP socket is identified by a 4-tuple; the receiver uses all four values to direct a segment to the appropriate socket.",
+  "slide": 25,
+  "ans": 2,
+  "opts": [
+   "Only the destination port number carried in the segment header",
+   "Only the destination IP address together with the length field",
+   "A 4-tuple of source IP, source port, destination IP and destination port",
+   "The sequence number of the first segment sent on the connection"
+  ],
+  "n": 8,
+  "letter": "C"
+ },
+ {
+  "idx": 7,
+  "lv": 2,
+  "text": "On what does UDP demultiplexing rely?",
+  "c": "The destination port number only",
+  "w": [
+   "The four-tuple of source and destination addresses and ports",
+   "The source IP address only",
+   "The source port number only"
+  ],
+  "exp": "Slide 27: UDP demultiplexes using the destination port number (only); TCP uses the 4-tuple.",
+  "slide": 27,
+  "ans": 2,
+  "opts": [
+   "The four-tuple of source and destination addresses and ports",
+   "The source IP address only",
+   "The destination port number only",
+   "The source port number only"
+  ],
+  "n": 9,
+  "letter": "C"
+ },
+ {
+  "idx": 9,
+  "lv": 2,
+  "text": "Which of these is a stated reason for using UDP?",
+  "c": "No connection establishment, so no extra RTT of handshake delay",
+  "w": [
+   "It guarantees that all of the segments arrive in the sent order",
+   "It slows itself down automatically when the network is congested",
+   "It keeps connection state at both the sender and the receiver"
+  ],
+  "exp": "Slide 29: UDP has no connection establishment (which can add RTT delay), no connection state, a small header, and no congestion control.",
+  "slide": 29,
+  "ans": 3,
+  "opts": [
+   "It guarantees that all of the segments arrive in the sent order",
+   "It slows itself down automatically when the network is congested",
+   "It keeps connection state at both the sender and the receiver",
+   "No connection establishment, so no extra RTT of handshake delay"
+  ],
+  "n": 10,
+  "letter": "D"
+ },
+ {
+  "idx": 10,
+  "lv": 2,
+  "text": "If an application needs reliable transfer over UDP (for example HTTP/3), where is the reliability added?",
+  "c": "At the application layer",
+  "w": [
+   "Inside the network layer",
+   "Inside the link layer",
+   "In the UDP header itself"
+  ],
+  "exp": "Slide 30: if reliable transfer is needed over UDP (e.g., HTTP/3), add the needed reliability (and congestion control) at the application layer.",
+  "slide": 30,
+  "ans": 3,
+  "opts": [
+   "Inside the network layer",
+   "Inside the link layer",
+   "In the UDP header itself",
+   "At the application layer"
+  ],
+  "n": 11,
+  "letter": "D"
+ },
+ {
+  "idx": 11,
+  "lv": 2,
+  "text": "What is the goal of the UDP and Internet checksum?",
+  "c": "To detect errors (flipped bits) in the segment",
+  "w": [
+   "To correct any errors that happened in the transmitted segment",
+   "To number the segments in the sender’s byte stream",
+   "To tell the sender how much receive-buffer space is free"
+  ],
+  "exp": "Slides 36–37: goal: detect errors (i.e., flipped bits) in the transmitted segment.",
+  "slide": 36,
+  "ans": 2,
+  "opts": [
+   "To correct any errors that happened in the transmitted segment",
+   "To number the segments in the sender’s byte stream",
+   "To detect errors (flipped bits) in the segment",
+   "To tell the sender how much receive-buffer space is free"
+  ],
+  "n": 12,
+  "letter": "C"
+ },
+ {
+  "idx": 12,
+  "lv": 2,
+  "text": "What is rdt_send() in the rdt interfaces?",
+  "c": "A call from above, such as the application, passing data to send to the receiver",
+  "w": [
+   "A call by rdt to transfer a packet over the unreliable channel to the receiver",
+   "A call made when a packet arrives at the receiver side from the channel",
+   "A call by rdt to deliver received data up to the upper layer at the receiver"
+  ],
+  "exp": "Slide 46: rdt_send() is called from above; udt_send() is called by rdt; rdt_rcv() on packet arrival; deliver_data() by rdt to the upper layer.",
+  "slide": 46,
+  "ans": 2,
+  "opts": [
+   "A call by rdt to transfer a packet over the unreliable channel to the receiver",
+   "A call made when a packet arrives at the receiver side from the channel",
+   "A call from above, such as the application, passing data to send to the receiver",
+   "A call by rdt to deliver received data up to the upper layer at the receiver"
+  ],
+  "n": 13,
+  "letter": "C"
+ },
+ {
+  "idx": 13,
+  "lv": 2,
+  "text": "In a finite state machine (FSM) used to specify protocols, what determines the next state?",
+  "c": "In a given state, the next state is fixed by the next event",
+  "w": [
+   "The checksum value of the previous packet that the machine received",
+   "The round-trip time of the channel at the moment of the event",
+   "The order in which the designer drew the states on the diagram"
+  ],
+  "exp": "Slide 47: state: when in this “state”, the next state is uniquely determined by the next event; transitions have an event and actions.",
+  "slide": 47,
+  "ans": 1,
+  "opts": [
+   "The checksum value of the previous packet that the machine received",
+   "In a given state, the next state is fixed by the next event",
+   "The round-trip time of the channel at the moment of the event",
+   "The order in which the designer drew the states on the diagram"
+  ],
+  "n": 14,
+  "letter": "B"
+ },
+ {
+  "idx": 14,
+  "lv": 2,
+  "text": "What does “stop and wait” mean?",
+  "c": "The sender sends one packet and then waits for a response",
+  "w": [
+   "The sender stops completely after it has sent a fixed number of packets",
+   "The receiver waits until all the packets arrive before it replies",
+   "The sender waits for a timer to fire without sending anything"
+  ],
+  "exp": "Slides 50 and 55: stop and wait — sender sends one packet, then waits for the receiver’s response.",
+  "slide": 50,
+  "ans": 2,
+  "opts": [
+   "The sender stops completely after it has sent a fixed number of packets",
+   "The receiver waits until all the packets arrive before it replies",
+   "The sender sends one packet and then waits for a response",
+   "The sender waits for a timer to fire without sending anything"
+  ],
+  "n": 15,
+  "letter": "C"
+ },
+ {
+  "idx": 15,
+  "lv": 2,
+  "text": "What is the difference between an ACK and a NAK in rdt2.0?",
+  "c": "An ACK says the packet was OK; a NAK says it had errors",
+  "w": [
+   "An ACK says the packet had errors; a NAK says it was received OK",
+   "An ACK is sent only by the sender; a NAK is sent by the receiver",
+   "An ACK carries the data itself; a NAK carries only the checksum"
+  ],
+  "exp": "Slide 50: ACKs: the receiver tells the sender the packet was received OK; NAKs: the receiver tells the sender the packet had errors; the sender retransmits on NAK.",
+  "slide": 50,
+  "ans": 1,
+  "opts": [
+   "An ACK says the packet had errors; a NAK says it was received OK",
+   "An ACK says the packet was OK; a NAK says it had errors",
+   "An ACK is sent only by the sender; a NAK is sent by the receiver",
+   "An ACK carries the data itself; a NAK carries only the checksum"
+  ],
+  "n": 16,
+  "letter": "B"
+ },
+ {
+  "idx": 16,
+  "lv": 2,
+  "text": "What is the “fatal flaw” of rdt2.0?",
+  "c": "A corrupted ACK or NAK leaves the sender unsure what the receiver saw",
+  "w": [
+   "The receiver is unable to compute a checksum over the packet it receives",
+   "The sender is unable to retransmit a packet once it has been sent once",
+   "Packets can never be duplicated, so the receiver cannot detect repeats"
+  ],
+  "exp": "Slide 55: rdt2.0 has a fatal flaw: if the ACK/NAK is corrupted the sender doesn’t know what happened at the receiver and can’t just retransmit (possible duplicate).",
+  "slide": 55,
+  "ans": 2,
+  "opts": [
+   "The receiver is unable to compute a checksum over the packet it receives",
+   "The sender is unable to retransmit a packet once it has been sent once",
+   "A corrupted ACK or NAK leaves the sender unsure what the receiver saw",
+   "Packets can never be duplicated, so the receiver cannot detect repeats"
+  ],
+  "n": 17,
+  "letter": "C"
+ },
+ {
+  "idx": 17,
+  "lv": 2,
+  "text": "What is the purpose of the countdown timer in rdt3.0?",
+  "c": "To interrupt after a reasonable time so the sender can retransmit",
+  "w": [
+   "To measure how fast the receiver delivers data to the application layer",
+   "To number the packets in the sequence so the receiver can order them",
+   "To detect bit errors in a packet that arrives at the receiver"
+  ],
+  "exp": "Slide 62: the sender waits a “reasonable” amount of time for an ACK and retransmits if none arrives; a countdown timer interrupts after that time.",
+  "slide": 62,
+  "ans": 1,
+  "opts": [
+   "To measure how fast the receiver delivers data to the application layer",
+   "To interrupt after a reasonable time so the sender can retransmit",
+   "To number the packets in the sequence so the receiver can order them",
+   "To detect bit errors in a packet that arrives at the receiver"
+  ],
+  "n": 18,
+  "letter": "B"
+ },
+ {
+  "idx": 18,
+  "lv": 2,
+  "text": "What is pipelining in a reliable transfer protocol?",
+  "c": "The sender allows multiple in-flight, unacknowledged packets",
+  "w": [
+   "The sender waits for each ACK before it sends the next packet",
+   "The receiver acknowledges only the last packet of an entire transfer",
+   "The receiver reorders packets before it sends back any ACK at all"
+  ],
+  "exp": "Slide 70: pipelining: the sender allows multiple “in-flight”, yet-to-be-acknowledged packets.",
+  "slide": 70,
+  "ans": 2,
+  "opts": [
+   "The sender waits for each ACK before it sends the next packet",
+   "The receiver acknowledges only the last packet of an entire transfer",
+   "The sender allows multiple in-flight, unacknowledged packets",
+   "The receiver reorders packets before it sends back any ACK at all"
+  ],
+  "n": 19,
+  "letter": "C"
+ },
+ {
+  "idx": 19,
+  "lv": 2,
+  "text": "In Go-Back-N, what does a cumulative ACK(n) mean?",
+  "c": "Every packet up to and including n is acknowledged",
+  "w": [
+   "Only packet n is acknowledged, and none that came before it",
+   "Packet n was lost in transit and must be sent again",
+   "Every packet after n is acknowledged, but n itself is not"
+  ],
+  "exp": "Slide 72: cumulative ACK: ACK(n) ACKs all packets up to, including seq # n; on receiving ACK(n) the window moves forward to begin at n+1.",
+  "slide": 72,
+  "ans": 2,
+  "opts": [
+   "Only packet n is acknowledged, and none that came before it",
+   "Packet n was lost in transit and must be sent again",
+   "Every packet up to and including n is acknowledged",
+   "Every packet after n is acknowledged, but n itself is not"
+  ],
+  "n": 20,
+  "letter": "C"
+ },
+ {
+  "idx": 20,
+  "lv": 2,
+  "text": "What does the Selective Repeat receiver do with correctly received out-of-order packets?",
+  "c": "It ACKs them individually and buffers them for in-order delivery",
+  "w": [
+   "It discards them and re-ACKs the highest in-order packet received",
+   "It delivers them to the application as soon as each one arrives",
+   "It ignores them completely until a timeout happens at the sender"
+  ],
+  "exp": "Slides 75 and 77: the receiver individually ACKs all correctly received packets and buffers packets, as needed, for in-order delivery.",
+  "slide": 75,
+  "ans": 1,
+  "opts": [
+   "It discards them and re-ACKs the highest in-order packet received",
+   "It ACKs them individually and buffers them for in-order delivery",
+   "It delivers them to the application as soon as each one arrives",
+   "It ignores them completely until a timeout happens at the sender"
+  ],
+  "n": 21,
+  "letter": "B"
+ },
+ {
+  "idx": 21,
+  "lv": 2,
+  "text": "What does a TCP sequence number count?",
+  "c": "Bytes: the number of the first byte in the segment’s data",
+  "w": [
+   "The count of segments that have been sent so far on the connection",
+   "The count of acknowledgements that have been received by the sender",
+   "The size of the receive window that the other side advertised"
+  ],
+  "exp": "Slides 83–84: the segment sequence number counts bytes of data in the bytestream (not segments); the ACK number is the seq # of the next byte expected.",
+  "slide": 83,
+  "ans": 3,
+  "opts": [
+   "The count of segments that have been sent so far on the connection",
+   "The count of acknowledgements that have been received by the sender",
+   "The size of the receive window that the other side advertised",
+   "Bytes: the number of the first byte in the segment’s data"
+  ],
+  "n": 22,
+  "letter": "D"
+ },
+ {
+  "idx": 22,
+  "lv": 2,
+  "text": "What is the receive window (rwnd) in TCP?",
+  "c": "The free buffer space the receiver advertises, limiting unACKed data in flight",
+  "w": [
+   "The congestion window that the sender computes from the loss it observes",
+   "The number of segments that a router along the path is able to queue",
+   "The maximum segment size agreed between the hosts at connection setup"
+  ],
+  "exp": "Slides 95–100: the receiver advertises free buffer space in the rwnd field of the TCP header; the sender limits unACKed (in-flight) data to rwnd.",
+  "slide": 95,
+  "ans": 0,
+  "opts": [
+   "The free buffer space the receiver advertises, limiting unACKed data in flight",
+   "The congestion window that the sender computes from the loss it observes",
+   "The number of segments that a router along the path is able to queue",
+   "The maximum segment size agreed between the hosts at connection setup"
+  ],
+  "n": 23,
+  "letter": "A"
+ },
+ {
+  "idx": 23,
+  "lv": 2,
+  "text": "How does the slide distinguish congestion control from flow control?",
+  "c": "Congestion: many senders too fast; flow control: one sender too fast for one receiver",
+  "w": [
+   "Congestion control: one sender too fast for one receiver; flow control: many senders too fast",
+   "They are two names for exactly the same mechanism in the transport layer",
+   "Congestion control is used only by UDP, and flow control is used only by TCP"
+  ],
+  "exp": "Slide 110: congestion control: too many senders, sending too fast; flow control: one sender too fast for one receiver.",
+  "slide": 110,
+  "ans": 0,
+  "opts": [
+   "Congestion: many senders too fast; flow control: one sender too fast for one receiver",
+   "Congestion control: one sender too fast for one receiver; flow control: many senders too fast",
+   "They are two names for exactly the same mechanism in the transport layer",
+   "Congestion control is used only by UDP, and flow control is used only by TCP"
+  ],
+  "n": 24,
+  "letter": "A"
+ },
+ {
+  "idx": 24,
+  "lv": 2,
+  "text": "How does TCP’s AIMD change the sending rate?",
+  "c": "Adds 1 MSS per RTT until loss, then halves the rate at each loss event",
+  "w": [
+   "It doubles the rate every RTT until the receiver’s buffer becomes full",
+   "It keeps a constant rate that is chosen once at connection setup",
+   "It halves the rate every RTT and then increases it after loss occurs"
+  ],
+  "exp": "Slide 124: additive increase: +1 maximum segment size every RTT until loss is detected; multiplicative decrease: cut the sending rate in half at each loss event.",
+  "slide": 124,
+  "ans": 2,
+  "opts": [
+   "It doubles the rate every RTT until the receiver’s buffer becomes full",
+   "It keeps a constant rate that is chosen once at connection setup",
+   "Adds 1 MSS per RTT until loss, then halves the rate at each loss event",
+   "It halves the rate every RTT and then increases it after loss occurs"
+  ],
+  "n": 25,
+  "letter": "C"
+ },
+ {
+  "idx": 44,
+  "lv": 3,
+  "text": "Two UDP segments have the same destination port number but different source IP addresses. How does the receiving host direct them?",
+  "c": "To the same socket",
+  "w": [
+   "To two different sockets, one per source IP address",
+   "To the socket of the first sender only; the other is dropped",
+   "To a new socket created for each segment"
+  ],
+  "exp": "Slide 23: IP/UDP datagrams with the same dest. port #, but different source IP addresses and/or source port numbers, are directed to the same socket.",
+  "slide": 23,
+  "ans": 3,
+  "opts": [
+   "To two different sockets, one per source IP address",
+   "To the socket of the first sender only; the other is dropped",
+   "To a new socket created for each segment",
+   "To the same socket"
+  ],
+  "n": 26,
+  "letter": "D"
+ },
+ {
+  "idx": 45,
+  "lv": 3,
+  "text": "A server (port 80) receives three segments with source (IP, port) = (A, 9157), (C, 5775) and (C, 9157). How many TCP sockets do they reach?",
+  "c": "Three different sockets",
+  "w": [
+   "One socket, because the destination port is 80",
+   "Two sockets, one per source IP address",
+   "Two sockets, one per source port number"
+  ],
+  "exp": "Slide 26: three segments, all destined to B, port 80, are demultiplexed to different sockets because the 4-tuples differ.",
+  "slide": 26,
+  "ans": 3,
+  "opts": [
+   "One socket, because the destination port is 80",
+   "Two sockets, one per source IP address",
+   "Two sockets, one per source port number",
+   "Three different sockets"
+  ],
+  "n": 27,
+  "letter": "D"
+ },
+ {
+  "idx": 28,
+  "lv": 3,
+  "text": "The sender transmits numbers 5 and 6 with sum 11, but the receiver gets 4 and 6 with sum 11. Does the receiver detect the error?",
+  "c": "Yes: the receiver’s sum 4 + 6 = 10 differs from the sent sum 11",
+  "w": [
+   "No: the sum field still reads 11, so nothing looks different to the receiver",
+   "No: only the second number is covered by the checksum, so the change is missed",
+   "Yes: because the sum field is larger than 10, which is not allowed here"
+  ],
+  "exp": "Slide 36: transmitted 5, 6, 11; received 4, 6, 11; the receiver-computed checksum (10) differs from the sender-computed one (11), so the error is detected.",
+  "slide": 36,
+  "ans": 0,
+  "opts": [
+   "Yes: the receiver’s sum 4 + 6 = 10 differs from the sent sum 11",
+   "No: the sum field still reads 11, so nothing looks different to the receiver",
+   "No: only the second number is covered by the checksum, so the change is missed",
+   "Yes: because the sum field is larger than 10, which is not allowed here"
+  ],
+  "n": 28,
+  "letter": "A"
+ },
+ {
+  "idx": 29,
+  "lv": 3,
+  "text": "In two 16-bit words, one bit flips 1→0 and another bit in the same position flips 0→1, as in the slide’s example. What happens to the Internet checksum?",
+  "c": "It does not change, so the error goes undetected",
+  "w": [
+   "It changes, so the receiver detects that an error occurred",
+   "It becomes zero, so the receiver drops the whole segment",
+   "It doubles in value, so the sender is told to retransmit it"
+  ],
+  "exp": "Slide 39: “Even though numbers have changed (bit flips), no change in checksum!” — weak protection.",
+  "slide": 39,
+  "ans": 3,
+  "opts": [
+   "It changes, so the receiver detects that an error occurred",
+   "It becomes zero, so the receiver drops the whole segment",
+   "It doubles in value, so the sender is told to retransmit it",
+   "It does not change, so the error goes undetected"
+  ],
+  "n": 29,
+  "letter": "D"
+ },
+ {
+  "idx": 31,
+  "lv": 3,
+  "text": "In a stop-and-wait protocol like rdt2.1, which sequence numbers suffice?",
+  "c": "Two sequence numbers, 0 and 1",
+  "w": [
+   "Four sequence numbers, 0 to 3",
+   "One sequence number, 0",
+   "As many as the number of packets sent"
+  ],
+  "exp": "Slide 58: two seq #s (0,1) will suffice for rdt2.1.",
+  "slide": 58,
+  "ans": 2,
+  "opts": [
+   "Four sequence numbers, 0 to 3",
+   "One sequence number, 0",
+   "Two sequence numbers, 0 and 1",
+   "As many as the number of packets sent"
+  ],
+  "n": 30,
+  "letter": "C"
+ },
+ {
+  "idx": 30,
+  "lv": 3,
+  "text": "A channel can both corrupt and lose packets. Which mechanisms does the slide say are used together in rdt3.0?",
+  "c": "Checksum, sequence numbers, ACKs, retransmissions and a timeout timer",
+  "w": [
+   "A checksum and NAKs only, with no sequence numbers or timer at all",
+   "Sequence numbers and a sliding window only, with no checksum or ACKs",
+   "A timer only, without any ACKs, checksum or sequence numbers"
+  ],
+  "exp": "Slides 61–62: checksum, sequence #s, ACKs and retransmissions help but are not quite enough; a countdown timer for timeout is added.",
+  "slide": 61,
+  "ans": 1,
+  "opts": [
+   "A checksum and NAKs only, with no sequence numbers or timer at all",
+   "Checksum, sequence numbers, ACKs, retransmissions and a timeout timer",
+   "Sequence numbers and a sliding window only, with no checksum or ACKs",
+   "A timer only, without any ACKs, checksum or sequence numbers"
+  ],
+  "n": 31,
+  "letter": "B"
+ },
+ {
+  "idx": 25,
+  "lv": 3,
+  "text": "A 1 Gbps link sends 8000-bit packets. Using Dtrans = L/R, how long does it take to transmit one packet into the channel?",
+  "c": "8 microseconds",
+  "w": [
+   "0.8 microseconds",
+   "80 microseconds",
+   "8 milliseconds"
+  ],
+  "exp": "Slide 67. Steps: L = 8000 bits, R = 10^9 bits/s; Dtrans = 8000 / 10^9 = 8 × 10^-6 s = 8 microseconds.",
+  "fx": {
+   "fixed": [
+    "0.8 microseconds",
+    "8 microseconds",
+    "80 microseconds",
+    "8 milliseconds"
+   ],
+   "ans": 1
+  },
+  "slide": 67,
+  "ans": 1,
+  "opts": [
+   "0.8 microseconds",
+   "8 microseconds",
+   "80 microseconds",
+   "8 milliseconds"
+  ],
+  "n": 32,
+  "letter": "B"
+ },
+ {
+  "idx": 26,
+  "lv": 3,
+  "text": "With RTT = 30 ms and L/R = 0.008 ms, what is the stop-and-wait sender utilization, using U = (L/R) / (RTT + L/R)?",
+  "c": "About 0.00027",
+  "w": [
+   "About 0.000027",
+   "About 0.0027",
+   "About 0.027"
+  ],
+  "exp": "Slide 69. Steps: U = 0.008 / (30 + 0.008) = 0.008 / 30.008 ≈ 0.00027.",
+  "fx": {
+   "fixed": [
+    "About 0.000027",
+    "About 0.00027",
+    "About 0.0027",
+    "About 0.027"
+   ],
+   "ans": 1
+  },
+  "slide": 69,
+  "ans": 1,
+  "opts": [
+   "About 0.000027",
+   "About 0.00027",
+   "About 0.0027",
+   "About 0.027"
+  ],
+  "n": 33,
+  "letter": "B"
+ },
+ {
+  "idx": 27,
+  "lv": 3,
+  "text": "A stop-and-wait sender has utilization 0.00027. If the sender pipelines 3 packets, what utilization does the slide’s argument give?",
+  "c": "About 0.00081",
+  "w": [
+   "About 0.00009",
+   "About 0.00027",
+   "About 0.0081"
+  ],
+  "exp": "Slide 71: 3-packet pipelining increases utilization by a factor of 3. Steps: 3 × 0.00027 = 0.00081.",
+  "fx": {
+   "fixed": [
+    "About 0.00009",
+    "About 0.00027",
+    "About 0.00081",
+    "About 0.0081"
+   ],
+   "ans": 2
+  },
+  "slide": 71,
+  "ans": 2,
+  "opts": [
+   "About 0.00009",
+   "About 0.00027",
+   "About 0.00081",
+   "About 0.0081"
+  ],
+  "n": 34,
+  "letter": "C"
+ },
+ {
+  "idx": 41,
+  "lv": 3,
+  "text": "In Go-Back-N with N = 4, packets 2–5 are in the window and pkt2 times out (pkt3–5 arrived and were discarded). Which packets are resent?",
+  "c": "Packets 2, 3, 4 and 5 are all resent",
+  "w": [
+   "Only packet 2 is resent by the sender",
+   "Packets 3, 4 and 5 only are resent now",
+   "All packets from 0 up through 5 are resent"
+  ],
+  "exp": "Slides 72 and 74: timeout(n): retransmit packet n and all higher seq # packets in the window; the slide resends pkt2, pkt3, pkt4, pkt5.",
+  "slide": 72,
+  "ans": 3,
+  "opts": [
+   "Only packet 2 is resent by the sender",
+   "Packets 3, 4 and 5 only are resent now",
+   "All packets from 0 up through 5 are resent",
+   "Packets 2, 3, 4 and 5 are all resent"
+  ],
+  "n": 35,
+  "letter": "D"
+ },
+ {
+  "idx": 43,
+  "lv": 3,
+  "text": "A Go-Back-N receiver has delivered up to pkt1 and receives pkt3. What does it do?",
+  "c": "It discards pkt3 and re-ACKs the highest in-order packet (ack1)",
+  "w": [
+   "It buffers pkt3 and then sends back an ack3 to the sender",
+   "It delivers pkt3 up to the application and sends an ack3 back",
+   "It sends a NAK for pkt2 and keeps pkt3 for later delivery"
+  ],
+  "exp": "Slides 73–74: on an out-of-order packet, the receiver discards (or buffers, an implementation decision) and re-ACKs the highest in-order seq #; the slide shows “receive pkt3, discard, (re)send ack1”.",
+  "slide": 73,
+  "ans": 3,
+  "opts": [
+   "It buffers pkt3 and then sends back an ack3 to the sender",
+   "It delivers pkt3 up to the application and sends an ack3 back",
+   "It sends a NAK for pkt2 and keeps pkt3 for later delivery",
+   "It discards pkt3 and re-ACKs the highest in-order packet (ack1)"
+  ],
+  "n": 36,
+  "letter": "D"
+ },
+ {
+  "idx": 42,
+  "lv": 3,
+  "text": "In the same situation with Selective Repeat, which packets does the sender resend when pkt2 times out?",
+  "c": "Only packet 2",
+  "w": [
+   "Packets 2, 3, 4 and 5",
+   "Packets 3, 4 and 5",
+   "No packet, because the receiver buffered 3–5"
+  ],
+  "exp": "Slides 75 and 78: timeout retransmits the single unACKed packet associated with the timeout (“send pkt2, but not 3, 4, 5”).",
+  "slide": 75,
+  "ans": 1,
+  "opts": [
+   "Packets 2, 3, 4 and 5",
+   "Only packet 2",
+   "Packets 3, 4 and 5",
+   "No packet, because the receiver buffered 3–5"
+  ],
+  "n": 37,
+  "letter": "B"
+ },
+ {
+  "idx": 32,
+  "lv": 3,
+  "text": "In the TCP telnet example, Host A sends Seq = 42 with one byte of data (‘C’). What ACK number does Host B’s reply carry?",
+  "c": "43",
+  "w": [
+   "42",
+   "41",
+   "80"
+  ],
+  "exp": "Slide 85 (and notes): B replies Seq = 79, ACK = 43; the ACK number is the sequence number of the next byte expected.",
+  "slide": 85,
+  "ans": 3,
+  "opts": [
+   "42",
+   "41",
+   "80",
+   "43"
+  ],
+  "n": 38,
+  "letter": "D"
+ },
+ {
+  "idx": 34,
+  "lv": 3,
+  "text": "TCP’s EstimatedRTT is 100 ms and a new SampleRTT is 140 ms. With α = 0.125, what is the new EstimatedRTT?",
+  "c": "105 ms",
+  "w": [
+   "100 ms",
+   "120 ms",
+   "140 ms"
+  ],
+  "exp": "Slide 87. Steps: (1 − 0.125) × 100 + 0.125 × 140 = 87.5 + 17.5 = 105 ms.",
+  "fx": {
+   "fixed": [
+    "100 ms",
+    "105 ms",
+    "120 ms",
+    "140 ms"
+   ],
+   "ans": 1
+  },
+  "slide": 87,
+  "ans": 1,
+  "opts": [
+   "100 ms",
+   "105 ms",
+   "120 ms",
+   "140 ms"
+  ],
+  "n": 39,
+  "letter": "B"
+ },
+ {
+  "idx": 35,
+  "lv": 3,
+  "text": "If EstimatedRTT = 100 ms and DevRTT = 10 ms, what is TCP’s TimeoutInterval?",
+  "c": "140 ms",
+  "w": [
+   "104 ms",
+   "110 ms",
+   "400 ms"
+  ],
+  "exp": "Slide 88. Steps: TimeoutInterval = EstimatedRTT + 4 × DevRTT = 100 + 4 × 10 = 140 ms.",
+  "fx": {
+   "fixed": [
+    "104 ms",
+    "110 ms",
+    "140 ms",
+    "400 ms"
+   ],
+   "ans": 2
+  },
+  "slide": 88,
+  "ans": 2,
+  "opts": [
+   "104 ms",
+   "110 ms",
+   "140 ms",
+   "400 ms"
+  ],
+  "n": 40,
+  "letter": "C"
+ },
+ {
+  "idx": 36,
+  "lv": 3,
+  "text": "DevRTT is 8 ms, |SampleRTT − EstimatedRTT| = 40 ms and β = 0.25. What is the new DevRTT?",
+  "c": "16 ms",
+  "w": [
+   "10 ms",
+   "24 ms",
+   "32 ms"
+  ],
+  "exp": "Slide 88: DevRTT = (1 − β) × DevRTT + β × |SampleRTT − EstimatedRTT|. Steps: 0.75 × 8 + 0.25 × 40 = 6 + 10 = 16 ms.",
+  "fx": {
+   "fixed": [
+    "10 ms",
+    "16 ms",
+    "24 ms",
+    "32 ms"
+   ],
+   "ans": 1
+  },
+  "slide": 88,
+  "ans": 1,
+  "opts": [
+   "10 ms",
+   "16 ms",
+   "24 ms",
+   "32 ms"
+  ],
+  "n": 41,
+  "letter": "B"
+ },
+ {
+  "idx": 49,
+  "lv": 3,
+  "text": "A TCP receiver gets an in-order segment while one other in-order segment has an ACK pending. What does it do, per the ACK generation table?",
+  "c": "It immediately sends one cumulative ACK for both segments",
+  "w": [
+   "It waits up to 500 ms for yet another segment to arrive",
+   "It sends a duplicate ACK for the earlier segment only",
+   "It discards the new segment and sends no ACK at all"
+  ],
+  "exp": "Slide 90: arrival of an in-order segment while another has ACK pending → immediately send a single cumulative ACK, ACKing both in-order segments.",
+  "slide": 90,
+  "ans": 0,
+  "opts": [
+   "It immediately sends one cumulative ACK for both segments",
+   "It waits up to 500 ms for yet another segment to arrive",
+   "It sends a duplicate ACK for the earlier segment only",
+   "It discards the new segment and sends no ACK at all"
+  ],
+  "n": 42,
+  "letter": "A"
+ },
+ {
+  "idx": 33,
+  "lv": 3,
+  "text": "Host A sends 8 bytes of data with Seq = 92. What ACK number does B return after receiving them?",
+  "c": "100",
+  "w": [
+   "92",
+   "99",
+   "101"
+  ],
+  "exp": "Slide 91: Seq = 92, 8 bytes of data → ACK = 100 (the next byte expected).",
+  "slide": 91,
+  "ans": 0,
+  "opts": [
+   "100",
+   "92",
+   "99",
+   "101"
+  ],
+  "n": 43,
+  "letter": "A"
+ },
+ {
+  "idx": 39,
+  "lv": 3,
+  "text": "A Reno sender with cwnd = 40 MSS detects loss by triple duplicate ACK. What does the slide say happens to its sending rate?",
+  "c": "Cut in half, to 20 MSS",
+  "w": [
+   "Cut all the way down to 1 MSS",
+   "Increased by one to 41 MSS",
+   "Doubled to 80 MSS"
+  ],
+  "exp": "Slide 125: multiplicative decrease: cut in half on loss detected by triple duplicate ACK (TCP Reno); cut to 1 MSS on timeout (TCP Tahoe).",
+  "slide": 125,
+  "ans": 0,
+  "opts": [
+   "Cut in half, to 20 MSS",
+   "Cut all the way down to 1 MSS",
+   "Increased by one to 41 MSS",
+   "Doubled to 80 MSS"
+  ],
+  "n": 44,
+  "letter": "A"
+ },
+ {
+  "idx": 48,
+  "lv": 3,
+  "text": "Using TCP rate ≈ cwnd / RTT, what cwnd (in 1500-byte segments) is needed for 1 Gbps with RTT = 100 ms?",
+  "c": "About 8,333 segments",
+  "w": [
+   "About 833 segments",
+   "About 83,333 segments",
+   "About 833,333 segments"
+  ],
+  "exp": "Slides 126 and 154. Steps: cwnd = rate × RTT = 10^9 bits/s × 0.1 s = 10^8 bits = 12.5 × 10^6 bytes; 12.5 × 10^6 / 1500 ≈ 8,333 segments (the slide gives 83,333 for 10 Gbps).",
+  "fx": {
+   "fixed": [
+    "About 833 segments",
+    "About 8,333 segments",
+    "About 83,333 segments",
+    "About 833,333 segments"
+   ],
+   "ans": 1
+  },
+  "slide": 126,
+  "ans": 1,
+  "opts": [
+   "About 833 segments",
+   "About 8,333 segments",
+   "About 83,333 segments",
+   "About 833,333 segments"
+  ],
+  "n": 45,
+  "letter": "B"
+ },
+ {
+  "idx": 38,
+  "lv": 3,
+  "text": "A connection starts slow start with cwnd = 1 MSS and doubles cwnd every RTT. What is cwnd after 4 RTTs, assuming no loss?",
+  "c": "16 MSS",
+  "w": [
+   "4 MSS",
+   "5 MSS",
+   "8 MSS"
+  ],
+  "exp": "Slide 127. Steps: 1 → 2 → 4 → 8 → 16 MSS after 4 RTTs.",
+  "fx": {
+   "fixed": [
+    "4 MSS",
+    "5 MSS",
+    "8 MSS",
+    "16 MSS"
+   ],
+   "ans": 3
+  },
+  "slide": 127,
+  "ans": 3,
+  "opts": [
+   "4 MSS",
+   "5 MSS",
+   "8 MSS",
+   "16 MSS"
+  ],
+  "n": 46,
+  "letter": "D"
+ },
+ {
+  "idx": 40,
+  "lv": 3,
+  "text": "In slow start, a timeout occurs when cwnd = 24 MSS. According to the summary FSM, what are ssthresh and cwnd afterwards?",
+  "c": "ssthresh = 12 MSS and cwnd = 1 MSS",
+  "w": [
+   "ssthresh = 24 MSS and cwnd = 12 MSS",
+   "ssthresh = 1 MSS and cwnd = 12 MSS",
+   "ssthresh = 12 MSS and cwnd = 24 MSS"
+  ],
+  "exp": "Slide 129: on timeout, ssthresh = cwnd/2, cwnd = 1 MSS, dupACKcount = 0, retransmit the missing segment.",
+  "slide": 129,
+  "ans": 0,
+  "opts": [
+   "ssthresh = 12 MSS and cwnd = 1 MSS",
+   "ssthresh = 24 MSS and cwnd = 12 MSS",
+   "ssthresh = 1 MSS and cwnd = 12 MSS",
+   "ssthresh = 12 MSS and cwnd = 24 MSS"
+  ],
+  "n": 47,
+  "letter": "A"
+ },
+ {
+  "idx": 46,
+  "lv": 3,
+  "text": "Five TCP sessions share a bottleneck link of 100 Mbps. What average rate should each get under TCP’s fairness goal?",
+  "c": "20 Mbps",
+  "w": [
+   "5 Mbps",
+   "50 Mbps",
+   "100 Mbps"
+  ],
+  "exp": "Slide 137: if K TCP sessions share a bottleneck of bandwidth R, each should have average rate R/K. Steps: 100 / 5 = 20 Mbps.",
+  "fx": {
+   "fixed": [
+    "5 Mbps",
+    "20 Mbps",
+    "50 Mbps",
+    "100 Mbps"
+   ],
+   "ans": 1
+  },
+  "slide": 137,
+  "ans": 1,
+  "opts": [
+   "5 Mbps",
+   "20 Mbps",
+   "50 Mbps",
+   "100 Mbps"
+  ],
+  "n": 48,
+  "letter": "B"
+ },
+ {
+  "idx": 47,
+  "lv": 3,
+  "text": "A link of rate R already carries 9 TCP connections. A new application opens 1 TCP connection. What rate does it get?",
+  "c": "R/10",
+  "w": [
+   "R/9",
+   "R/2",
+   "R"
+  ],
+  "exp": "Slide 139: with 9 existing connections, a new app that asks for 1 TCP gets R/10.",
+  "slide": 139,
+  "ans": 3,
+  "opts": [
+   "R/9",
+   "R/2",
+   "R",
+   "R/10"
+  ],
+  "n": 49,
+  "letter": "D"
+ },
+ {
+  "idx": 37,
+  "lv": 3,
+  "text": "Ignoring slow start, loss occurs at window size W = 100,000 bytes and RTT = 200 ms. What is the average TCP throughput, using ¾ W / RTT?",
+  "c": "375,000 bytes/s",
+  "w": [
+   "250,000 bytes/s",
+   "500,000 bytes/s",
+   "750,000 bytes/s"
+  ],
+  "exp": "Slide 153. Steps: average throughput = (3/4 × 100,000 bytes) / 0.2 s = 75,000 / 0.2 = 375,000 bytes/s.",
+  "fx": {
+   "fixed": [
+    "250,000 bytes/s",
+    "375,000 bytes/s",
+    "500,000 bytes/s",
+    "750,000 bytes/s"
+   ],
+   "ans": 1
+  },
+  "slide": 153,
+  "ans": 1,
+  "opts": [
+   "250,000 bytes/s",
+   "375,000 bytes/s",
+   "500,000 bytes/s",
+   "750,000 bytes/s"
+  ],
+  "n": 50,
+  "letter": "B"
+ },
+ {
+  "idx": 50,
+  "lv": 4,
+  "text": "Which pairing of analogy element and Internet element is correct in the household analogy?",
+  "c": "Hosts = houses; processes = kids; transport protocol = Ann and Bill",
+  "w": [
+   "Hosts = kids; processes = houses; transport protocol = postal service",
+   "Hosts = houses; processes = letters; transport protocol = kids",
+   "Hosts = Ann and Bill; processes = houses; transport protocol = envelopes"
+  ],
+  "exp": "Slide 5: hosts = houses, processes = kids, app messages = letters, transport protocol = Ann and Bill who demux to in-house siblings, network-layer protocol = postal service.",
+  "slide": 5,
+  "ans": 1,
+  "opts": [
+   "Hosts = kids; processes = houses; transport protocol = postal service",
+   "Hosts = houses; processes = kids; transport protocol = Ann and Bill",
+   "Hosts = houses; processes = letters; transport protocol = kids",
+   "Hosts = Ann and Bill; processes = houses; transport protocol = envelopes"
+  ],
+  "n": 51,
+  "letter": "B"
+ },
+ {
+  "idx": 51,
+  "lv": 4,
+  "text": "Which statement best captures how the transport layer relates to the network layer?",
+  "c": "The transport layer relies on, and enhances, the network layer’s services",
+  "w": [
+   "The transport layer replaces the network layer’s services entirely",
+   "The transport layer works independently of the network layer’s services",
+   "The network layer relies on the transport layer’s services"
+  ],
+  "exp": "Slide 6: the transport layer relies on, enhances, network layer services.",
+  "slide": 6,
+  "ans": 1,
+  "opts": [
+   "The transport layer replaces the network layer’s services entirely",
+   "The transport layer relies on, and enhances, the network layer’s services",
+   "The transport layer works independently of the network layer’s services",
+   "The network layer relies on the transport layer’s services"
+  ],
+  "n": 52,
+  "letter": "B"
+ },
+ {
+  "idx": 52,
+  "lv": 4,
+  "text": "Which comparison of TCP and UDP is supported by the slides?",
+  "c": "TCP offers connection setup and flow control; UDP offers neither",
+  "w": [
+   "TCP is unordered, while UDP delivers every byte in order to the app",
+   "UDP offers congestion control, while TCP leaves it to the application",
+   "Both protocols offer delay and bandwidth guarantees to every flow"
+  ],
+  "exp": "Slide 9: TCP: reliable in-order delivery, congestion control, flow control, connection setup; UDP: unreliable, unordered delivery; delay and bandwidth guarantees are not available.",
+  "slide": 9,
+  "ans": 2,
+  "opts": [
+   "TCP is unordered, while UDP delivers every byte in order to the app",
+   "UDP offers congestion control, while TCP leaves it to the application",
+   "TCP offers connection setup and flow control; UDP offers neither",
+   "Both protocols offer delay and bandwidth guarantees to every flow"
+  ],
+  "n": 53,
+  "letter": "C"
+ },
+ {
+  "idx": 53,
+  "lv": 4,
+  "text": "How does connectionless (UDP) demultiplexing differ from connection-oriented (TCP) demultiplexing?",
+  "c": "UDP uses only the destination port; TCP uses all four tuple values",
+  "w": [
+   "UDP uses the whole 4-tuple; TCP uses only the destination port",
+   "Both protocols use only the source IP address to demultiplex",
+   "UDP uses the checksum; TCP uses the sequence number instead"
+  ],
+  "exp": "Slides 23, 25 and 27: UDP: destination port number only; TCP: source/destination IP addresses and port numbers.",
+  "slide": 23,
+  "ans": 0,
+  "opts": [
+   "UDP uses only the destination port; TCP uses all four tuple values",
+   "UDP uses the whole 4-tuple; TCP uses only the destination port",
+   "Both protocols use only the source IP address to demultiplex",
+   "UDP uses the checksum; TCP uses the sequence number instead"
+  ],
+  "n": 54,
+  "letter": "A"
+ },
+ {
+  "idx": 54,
+  "lv": 4,
+  "text": "Why can UDP keep sending at full speed during congestion while TCP cannot?",
+  "c": "UDP has no congestion control, so it can send as fast as desired",
+  "w": [
+   "UDP uses a larger congestion window than TCP does at all times",
+   "UDP segments are never queued at any router along the path",
+   "UDP gets explicit rate feedback from the routers on the path"
+  ],
+  "exp": "Slide 29: UDP has no congestion control — it can blast away as fast as desired and can function in the face of congestion.",
+  "slide": 29,
+  "ans": 0,
+  "opts": [
+   "UDP has no congestion control, so it can send as fast as desired",
+   "UDP uses a larger congestion window than TCP does at all times",
+   "UDP segments are never queued at any router along the path",
+   "UDP gets explicit rate feedback from the routers on the path"
+  ],
+  "n": 55,
+  "letter": "A"
+ },
+ {
+  "idx": 55,
+  "lv": 4,
+  "text": "What makes the Internet checksum “weak protection”?",
+  "c": "Compensating bit flips can leave the sum unchanged",
+  "w": [
+   "It covers only the destination port, leaving the data unprotected",
+   "It uses 8-bit integers whose sums overflow far too often",
+   "It is never computed by the receiver when a segment arrives"
+  ],
+  "exp": "Slides 37 and 39: the checksum is a sum of 16-bit integers; bit flips can leave the sum unchanged, so errors may go undetected.",
+  "slide": 37,
+  "ans": 0,
+  "opts": [
+   "Compensating bit flips can leave the sum unchanged",
+   "It covers only the destination port, leaving the data unprotected",
+   "It uses 8-bit integers whose sums overflow far too often",
+   "It is never computed by the receiver when a segment arrives"
+  ],
+  "n": 56,
+  "letter": "A"
+ },
+ {
+  "idx": 56,
+  "lv": 4,
+  "text": "Why does the complexity of a reliable data transfer protocol depend strongly on the underlying channel?",
+  "c": "The more the channel can corrupt, lose or reorder data, the more the protocol must handle",
+  "w": [
+   "The protocol’s complexity depends only on the size of the application’s data",
+   "A reliable protocol is equally complex over any underlying channel it runs on",
+   "Channel properties affect only the length of the checksum field in packets"
+  ],
+  "exp": "Slide 44: complexity will depend (strongly) on characteristics of the unreliable channel (lose, corrupt, reorder data?).",
+  "slide": 44,
+  "ans": 1,
+  "opts": [
+   "The protocol’s complexity depends only on the size of the application’s data",
+   "The more the channel can corrupt, lose or reorder data, the more the protocol must handle",
+   "A reliable protocol is equally complex over any underlying channel it runs on",
+   "Channel properties affect only the length of the checksum field in packets"
+  ],
+  "n": 57,
+  "letter": "B"
+ },
+ {
+  "idx": 57,
+  "lv": 4,
+  "text": "Why can the sender and receiver not simply “see” each other’s state?",
+  "c": "Each learns of the other only through messages, as if a curtain separated them",
+  "w": [
+   "They share one memory that the network updates for both of them in turn",
+   "The checksum in each packet reveals the receiver’s state to the sender",
+   "Routers copy the receiver’s state across to the sender along the path"
+  ],
+  "exp": "Slides 45 and 52 (notes): sender and receiver don’t know each other’s state unless it is communicated via a message — that is why a protocol is needed.",
+  "slide": 45,
+  "ans": 2,
+  "opts": [
+   "They share one memory that the network updates for both of them in turn",
+   "The checksum in each packet reveals the receiver’s state to the sender",
+   "Each learns of the other only through messages, as if a curtain separated them",
+   "Routers copy the receiver’s state across to the sender along the path"
+  ],
+  "n": 58,
+  "letter": "C"
+ },
+ {
+  "idx": 58,
+  "lv": 4,
+  "text": "Which mechanisms are added when moving from rdt1.0 (perfect channel) to rdt2.0 (bit errors)?",
+  "c": "A checksum, ACKs/NAKs and retransmission on NAK",
+  "w": [
+   "Sequence numbers and a timeout timer for lost packets",
+   "A window of several consecutive packets in flight",
+   "Connection setup together with flow control for the receiver"
+  ],
+  "exp": "Slides 48–50: rdt1.0 assumes a reliable channel; rdt2.0 adds a checksum to detect errors, ACKs/NAKs for feedback and retransmission on NAK.",
+  "slide": 48,
+  "ans": 3,
+  "opts": [
+   "Sequence numbers and a timeout timer for lost packets",
+   "A window of several consecutive packets in flight",
+   "Connection setup together with flow control for the receiver",
+   "A checksum, ACKs/NAKs and retransmission on NAK"
+  ],
+  "n": 59,
+  "letter": "D"
+ },
+ {
+  "idx": 59,
+  "lv": 4,
+  "text": "Why are sequence numbers added in rdt2.1?",
+  "c": "A garbled ACK/NAK forces a retransmission, so the receiver must discard duplicates",
+  "w": [
+   "To let the receiver correct the bit errors it finds inside a packet it gets",
+   "To remove the need for any checksum on the packets that the sender sends",
+   "To allow several packets to be in flight before the sender gets an ACK"
+  ],
+  "exp": "Slide 55: the sender retransmits if the ACK/NAK is corrupted, adds a sequence number to each packet, and the receiver discards duplicate packets.",
+  "slide": 55,
+  "ans": 3,
+  "opts": [
+   "To let the receiver correct the bit errors it finds inside a packet it gets",
+   "To remove the need for any checksum on the packets that the sender sends",
+   "To allow several packets to be in flight before the sender gets an ACK",
+   "A garbled ACK/NAK forces a retransmission, so the receiver must discard duplicates"
+  ],
+  "n": 60,
+  "letter": "D"
+ },
+ {
+  "idx": 60,
+  "lv": 4,
+  "text": "How does rdt2.2 differ from rdt2.1?",
+  "c": "NAK-free: ACK the last good packet with its number; a duplicate ACK acts as a NAK",
+  "w": [
+   "It adds a timer so that the sender can handle the loss of whole packets",
+   "It allows several packets to be in flight before the first ACK returns",
+   "It drops the checksum from packets since the ACKs carry the same information"
+  ],
+  "exp": "Slide 59: rdt2.2 has the same functionality as rdt2.1 using ACKs only; a duplicate ACK at the sender results in the same action as a NAK. TCP uses this approach.",
+  "slide": 59,
+  "ans": 0,
+  "opts": [
+   "NAK-free: ACK the last good packet with its number; a duplicate ACK acts as a NAK",
+   "It adds a timer so that the sender can handle the loss of whole packets",
+   "It allows several packets to be in flight before the first ACK returns",
+   "It drops the checksum from packets since the ACKs carry the same information"
+  ],
+  "n": 61,
+  "letter": "A"
+ },
+ {
+  "idx": 61,
+  "lv": 4,
+  "text": "In rdt3.0, why does a premature timeout (delayed ACK) not break the protocol?",
+  "c": "The retransmission is a duplicate, which sequence numbers already handle",
+  "w": [
+   "The receiver delivers both copies to the application, which discards one",
+   "The sender never retransmits when an ACK is merely delayed on the way",
+   "The timer is stopped automatically at the receiver once it sends an ACK"
+  ],
+  "exp": "Slide 62: if the packet or ACK is just delayed, the retransmission will be a duplicate, but sequence numbers already handle this; the receiver must specify the seq # of the packet being ACKed.",
+  "slide": 62,
+  "ans": 1,
+  "opts": [
+   "The receiver delivers both copies to the application, which discards one",
+   "The retransmission is a duplicate, which sequence numbers already handle",
+   "The sender never retransmits when an ACK is merely delayed on the way",
+   "The timer is stopped automatically at the receiver once it sends an ACK"
+  ],
+  "n": 62,
+  "letter": "B"
+ },
+ {
+  "idx": 62,
+  "lv": 4,
+  "text": "Why does rdt3.0 perform poorly on a fast long-distance link?",
+  "c": "The sender is busy only a tiny part of each RTT, limiting channel use",
+  "w": [
+   "The checksum takes longer to compute than the packet takes to transmit",
+   "Sequence numbers 0 and 1 overflow when the link rate is so high",
+   "The receiver cannot buffer packets that arrive at such a high rate"
+  ],
+  "exp": "Slides 67–69: with L/R = 0.008 ms and RTT = 30 ms, utilization ≈ 0.00027; the protocol limits performance of the underlying infrastructure.",
+  "slide": 67,
+  "ans": 3,
+  "opts": [
+   "The checksum takes longer to compute than the packet takes to transmit",
+   "Sequence numbers 0 and 1 overflow when the link rate is so high",
+   "The receiver cannot buffer packets that arrive at such a high rate",
+   "The sender is busy only a tiny part of each RTT, limiting channel use"
+  ],
+  "n": 63,
+  "letter": "D"
+ },
+ {
+  "idx": 63,
+  "lv": 4,
+  "text": "How do Go-Back-N and Selective Repeat differ in timers and retransmissions?",
+  "c": "GBN: one timer, resend n and higher; SR: a timer per packet, resend one",
+  "w": [
+   "GBN: a timer per packet, resend one; SR: one timer, resend n and all higher",
+   "Both resend only the single packet that timed out, with one timer each",
+   "Neither protocol uses timers; both rely only on duplicate ACKs from the receiver"
+  ],
+  "exp": "Slides 72 and 75: GBN: timer for the oldest in-flight packet, retransmit n and all higher; SR: a timer for each unACKed packet, retransmit the single packet.",
+  "slide": 72,
+  "ans": 3,
+  "opts": [
+   "GBN: a timer per packet, resend one; SR: one timer, resend n and all higher",
+   "Both resend only the single packet that timed out, with one timer each",
+   "Neither protocol uses timers; both rely only on duplicate ACKs from the receiver",
+   "GBN: one timer, resend n and higher; SR: a timer per packet, resend one"
+  ],
+  "n": 64,
+  "letter": "D"
+ },
+ {
+  "idx": 64,
+  "lv": 4,
+  "text": "How do the receivers of Go-Back-N and Selective Repeat differ in buffering?",
+  "c": "GBN may discard out-of-order packets and re-ACK; SR buffers and ACKs each",
+  "w": [
+   "GBN buffers every out-of-order packet, while SR discards each one it gets",
+   "Both always discard out-of-order packets and re-ACK the last in-order one",
+   "Both always buffer out-of-order packets without sending any ACK for them"
+  ],
+  "exp": "Slides 73, 75 and 149: GBN receiver: out-of-order packets can be discarded and the highest in-order seq # is re-ACKed; SR buffers and individually ACKs.",
+  "slide": 73,
+  "ans": 1,
+  "opts": [
+   "GBN buffers every out-of-order packet, while SR discards each one it gets",
+   "GBN may discard out-of-order packets and re-ACK; SR buffers and ACKs each",
+   "Both always discard out-of-order packets and re-ACK the last in-order one",
+   "Both always buffer out-of-order packets without sending any ACK for them"
+  ],
+  "n": 65,
+  "letter": "B"
+ },
+ {
+  "idx": 65,
+  "lv": 4,
+  "text": "In the Selective Repeat dilemma with sequence numbers 0–3 and window size 3, why is scenario (b) a problem?",
+  "c": "The receiver cannot see the sender and acts identically, so it may take a retransmitted pkt0 as new",
+  "w": [
+   "The receiver’s window is larger than the sender’s, so it accepts extra packets",
+   "The sender’s timer expires before the first packet has been sent at all",
+   "The receiver discards every packet that carries sequence number 0 on arrival"
+  ],
+  "exp": "Slides 79–80: receiver behavior is identical in both cases; in (b) it “will accept packet with seq number 0” — something’s (very) wrong.",
+  "slide": 79,
+  "ans": 0,
+  "opts": [
+   "The receiver cannot see the sender and acts identically, so it may take a retransmitted pkt0 as new",
+   "The receiver’s window is larger than the sender’s, so it accepts extra packets",
+   "The sender’s timer expires before the first packet has been sent at all",
+   "The receiver discards every packet that carries sequence number 0 on arrival"
+  ],
+  "n": 66,
+  "letter": "A"
+ },
+ {
+  "idx": 66,
+  "lv": 4,
+  "text": "What are the two consequences of setting TCP’s timeout too short or too long?",
+  "c": "Too short: premature timeouts and extra retransmissions; too long: slow reaction to loss",
+  "w": [
+   "Too short: slow reaction to loss; too long: premature timeouts and extra retransmissions",
+   "Too short: the window shrinks to zero; too long: ACKs are never sent back",
+   "Neither a too-short nor a too-long timeout has any effect on performance"
+  ],
+  "exp": "Slide 86: too short: premature timeout, unnecessary retransmissions; too long: slow reaction to segment loss.",
+  "slide": 86,
+  "ans": 2,
+  "opts": [
+   "Too short: slow reaction to loss; too long: premature timeouts and extra retransmissions",
+   "Too short: the window shrinks to zero; too long: ACKs are never sent back",
+   "Too short: premature timeouts and extra retransmissions; too long: slow reaction to loss",
+   "Neither a too-short nor a too-long timeout has any effect on performance"
+  ],
+  "n": 67,
+  "letter": "C"
+ },
+ {
+  "idx": 67,
+  "lv": 4,
+  "text": "Why does the sender treat three duplicate ACKs as a sign of loss in fast retransmit?",
+  "c": "Three segments arrived after a missing one, so it is likely lost and is resent",
+  "w": [
+   "They show that the receiver’s buffer is full and cannot take more data",
+   "They prove for certain that the whole network is congested right now",
+   "They mean the checksum failed three times in a row on the receiver side"
+  ],
+  "exp": "Slide 93: receipt of three duplicate ACKs indicates 3 segments received after a missing segment; the unACKed segment with the smallest seq # is resent.",
+  "slide": 93,
+  "ans": 3,
+  "opts": [
+   "They show that the receiver’s buffer is full and cannot take more data",
+   "They prove for certain that the whole network is congested right now",
+   "They mean the checksum failed three times in a row on the receiver side",
+   "Three segments arrived after a missing one, so it is likely lost and is resent"
+  ],
+  "n": 68,
+  "letter": "D"
+ },
+ {
+  "idx": 68,
+  "lv": 4,
+  "text": "Which pairing of causes correctly separates flow control from congestion control?",
+  "c": "Flow control: receiver’s buffer may overflow; congestion: router queues overflow",
+  "w": [
+   "Flow control: router queues overflow; congestion control: a receiver’s buffer overflows",
+   "Both concern only the buffer space that is available at the receiver",
+   "Both concern only the length of the queues that are held inside routers"
+  ],
+  "exp": "Slides 95 and 110: flow control prevents one sender from overflowing a receiver’s buffer; congestion: too many sources sending too much too fast for the network (delays, buffer overflow at routers).",
+  "slide": 95,
+  "ans": 2,
+  "opts": [
+   "Flow control: router queues overflow; congestion control: a receiver’s buffer overflows",
+   "Both concern only the buffer space that is available at the receiver",
+   "Flow control: receiver’s buffer may overflow; congestion: router queues overflow",
+   "Both concern only the length of the queues that are held inside routers"
+  ],
+  "n": 69,
+  "letter": "C"
+ },
+ {
+  "idx": 69,
+  "lv": 4,
+  "text": "In congestion scenario 2, why do un-needed retransmissions lower the maximum achievable throughput?",
+  "c": "The link carries several copies of one packet, wasting capacity",
+  "w": [
+   "Routers slow down their forwarding whenever they see a duplicate",
+   "Receivers refuse to ACK any duplicate packet that they receive",
+   "The sender’s window shrinks to zero after one unneeded copy"
+  ],
+  "exp": "Slides 116–117: premature timeouts send two copies, both delivered; the “wasted” capacity decreases the maximum achievable throughput.",
+  "slide": 116,
+  "ans": 0,
+  "opts": [
+   "The link carries several copies of one packet, wasting capacity",
+   "Routers slow down their forwarding whenever they see a duplicate",
+   "Receivers refuse to ACK any duplicate packet that they receive",
+   "The sender’s window shrinks to zero after one unneeded copy"
+  ],
+  "n": 70,
+  "letter": "A"
+ },
+ {
+  "idx": 70,
+  "lv": 4,
+  "text": "In congestion scenario 3, what additional cost is shown when a packet is dropped at a downstream router?",
+  "c": "Upstream capacity and buffering used for that packet were wasted",
+  "w": [
+   "Only the buffer in the downstream router that dropped the packet is wasted",
+   "Only the receiver’s buffer space, which is never used for that packet, is wasted",
+   "Nothing is wasted at all, because the dropped packet will be retransmitted"
+  ],
+  "exp": "Slide 119: when a packet is dropped, any upstream transmission capacity and buffering used for that packet was wasted.",
+  "slide": 119,
+  "ans": 2,
+  "opts": [
+   "Only the buffer in the downstream router that dropped the packet is wasted",
+   "Only the receiver’s buffer space, which is never used for that packet, is wasted",
+   "Upstream capacity and buffering used for that packet were wasted",
+   "Nothing is wasted at all, because the dropped packet will be retransmitted"
+  ],
+  "n": 71,
+  "letter": "C"
+ },
+ {
+  "idx": 71,
+  "lv": 4,
+  "text": "How do end-end congestion control and network-assisted congestion control differ?",
+  "c": "End-end infers congestion from loss and delay (TCP); network-assisted uses router feedback (ECN)",
+  "w": [
+   "End-end uses direct router feedback; network-assisted uses observed loss only",
+   "Both infer congestion only from the size of the receiver’s buffer space",
+   "Both are used only by UDP, which has no other congestion mechanism"
+  ],
+  "exp": "Slides 121–122: end-end: no explicit feedback, inferred from loss and delay (TCP); network-assisted: routers provide direct feedback (TCP ECN, ATM, DECbit).",
+  "slide": 121,
+  "ans": 3,
+  "opts": [
+   "End-end uses direct router feedback; network-assisted uses observed loss only",
+   "Both infer congestion only from the size of the receiver’s buffer space",
+   "Both are used only by UDP, which has no other congestion mechanism",
+   "End-end infers congestion from loss and delay (TCP); network-assisted uses router feedback (ECN)"
+  ],
+  "n": 72,
+  "letter": "D"
+ },
+ {
+  "idx": 72,
+  "lv": 4,
+  "text": "How do the two loss signals differ in their effect on the sending rate, in the slide’s description of AIMD?",
+  "c": "Triple duplicate ACK: rate halved; timeout: rate cut to 1 MSS",
+  "w": [
+   "Triple duplicate ACK: cut to 1 MSS; timeout: rate halved on the next RTT",
+   "Both loss signals leave the sending rate completely unchanged afterwards",
+   "Both loss signals cause the sender to double its rate in the next RTT"
+  ],
+  "exp": "Slide 125: multiplicative decrease: cut in half on triple duplicate ACK (TCP Reno); cut to 1 MSS when loss is detected by timeout (TCP Tahoe).",
+  "slide": 125,
+  "ans": 0,
+  "opts": [
+   "Triple duplicate ACK: rate halved; timeout: rate cut to 1 MSS",
+   "Triple duplicate ACK: cut to 1 MSS; timeout: rate halved on the next RTT",
+   "Both loss signals leave the sending rate completely unchanged afterwards",
+   "Both loss signals cause the sender to double its rate in the next RTT"
+  ],
+  "n": 73,
+  "letter": "A"
+ },
+ {
+  "idx": 73,
+  "lv": 4,
+  "text": "What is the difference between TCP slow start and congestion avoidance, and when does TCP switch?",
+  "c": "Slow start grows cwnd exponentially, avoidance linearly; switch at ssthresh",
+  "w": [
+   "Slow start grows cwnd linearly, avoidance exponentially; the switch is at 1 MSS",
+   "Both phases grow cwnd exponentially; the switch is made when ssthresh equals 1",
+   "Slow start halves cwnd each RTT, while avoidance doubles it each RTT instead"
+  ],
+  "exp": "Slides 127–128: slow start doubles cwnd each RTT; switch to linear when cwnd reaches 1/2 of its value before the timeout (ssthresh = cwnd/2 on loss).",
+  "slide": 127,
+  "ans": 2,
+  "opts": [
+   "Slow start grows cwnd linearly, avoidance exponentially; the switch is at 1 MSS",
+   "Both phases grow cwnd exponentially; the switch is made when ssthresh equals 1",
+   "Slow start grows cwnd exponentially, avoidance linearly; switch at ssthresh",
+   "Slow start halves cwnd each RTT, while avoidance doubles it each RTT instead"
+  ],
+  "n": 74,
+  "letter": "C"
+ },
+ {
+  "idx": 74,
+  "lv": 4,
+  "text": "How does TCP CUBIC change the way it ramps back to the old rate Wmax after a loss, compared with classic TCP?",
+  "c": "It ramps up fast at first, then approaches Wmax more slowly",
+  "w": [
+   "It ramps up slowly at first, then jumps straight back to Wmax",
+   "It ignores Wmax altogether and restarts its window from 1 MSS",
+   "It increases linearly by 1 MSS per RTT all the way back up"
+  ],
+  "exp": "Slides 130–131: after halving on loss, CUBIC initially ramps to Wmax faster, then approaches more slowly: larger increases far from K, smaller (cautious) increases near K.",
+  "slide": 130,
+  "ans": 0,
+  "opts": [
+   "It ramps up fast at first, then approaches Wmax more slowly",
+   "It ramps up slowly at first, then jumps straight back to Wmax",
+   "It ignores Wmax altogether and restarts its window from 1 MSS",
+   "It increases linearly by 1 MSS per RTT all the way back up"
+  ],
+  "n": 75,
+  "letter": "A"
+ },
+ {
+  "idx": 75,
+  "lv": 5,
+  "text": "A team builds a streaming-video app that tolerates some loss but is sensitive to rate. Evaluate the choice of UDP.",
+  "c": "Reasonable: streaming multimedia is a listed UDP use (loss tolerant, rate sensitive)",
+  "w": [
+   "Unreasonable: UDP always guarantees delivery of every frame sent",
+   "Unreasonable: UDP is unable to carry any audio or video at all",
+   "Reasonable only because UDP gives bandwidth guarantees to a flow"
+  ],
+  "exp": "Slide 30: UDP use: streaming multimedia apps (loss tolerant, rate sensitive); slide 139: multimedia apps often use UDP to send at a constant rate.",
+  "slide": 30,
+  "ans": 0,
+  "opts": [
+   "Reasonable: streaming multimedia is a listed UDP use (loss tolerant, rate sensitive)",
+   "Unreasonable: UDP always guarantees delivery of every frame sent",
+   "Unreasonable: UDP is unable to carry any audio or video at all",
+   "Reasonable only because UDP gives bandwidth guarantees to a flow"
+  ],
+  "n": 76,
+  "letter": "A"
+ },
+ {
+  "idx": 76,
+  "lv": 5,
+  "text": "A developer says that anything needing reliable transfer cannot be built on UDP. Judge this claim.",
+  "c": "Incorrect: reliability and congestion control can be added in the application, as HTTP/3 does",
+  "w": [
+   "Correct: UDP forbids any retransmission of lost data at all layers above it",
+   "Correct: reliability can be added only inside the network layer of the stack",
+   "Incorrect: because UDP already gives reliable, in-order delivery to every application"
+  ],
+  "exp": "Slide 30 and 40: build additional functionality on top of UDP in the application layer (e.g., HTTP/3).",
+  "slide": 30,
+  "ans": 0,
+  "opts": [
+   "Incorrect: reliability and congestion control can be added in the application, as HTTP/3 does",
+   "Correct: UDP forbids any retransmission of lost data at all layers above it",
+   "Correct: reliability can be added only inside the network layer of the stack",
+   "Incorrect: because UDP already gives reliable, in-order delivery to every application"
+  ],
+  "n": 77,
+  "letter": "A"
+ },
+ {
+  "idx": 77,
+  "lv": 5,
+  "text": "A colleague says that if the receiver’s computed checksum equals the checksum field, the segment is certainly error-free. Judge this claim.",
+  "c": "Not supported: equal means no error was detected, but errors may still exist",
+  "w": [
+   "Supported: equal checksums prove that the whole segment arrived intact",
+   "Supported: a matching checksum also corrects any bits that were flipped",
+   "Not supported: because the receiver never computes a checksum on arrival"
+  ],
+  "exp": "Slides 37 and 39: equal — no error detected, but maybe errors nonetheless; bit flips can leave the checksum unchanged.",
+  "slide": 37,
+  "ans": 1,
+  "opts": [
+   "Supported: equal checksums prove that the whole segment arrived intact",
+   "Not supported: equal means no error was detected, but errors may still exist",
+   "Supported: a matching checksum also corrects any bits that were flipped",
+   "Not supported: because the receiver never computes a checksum on arrival"
+  ],
+  "n": 78,
+  "letter": "B"
+ },
+ {
+  "idx": 78,
+  "lv": 5,
+  "text": "A designer plans to ship rdt2.0 unchanged over a channel that can flip bits in ACKs and NAKs. Evaluate.",
+  "c": "Risky: a corrupted ACK/NAK leaves the sender unsure, so a retransmission may duplicate data",
+  "w": [
+   "Safe: a corrupted ACK or NAK is always detected and silently ignored by the sender",
+   "Safe: the receiver can repair a corrupted ACK by itself before it is sent",
+   "Risky only because ACKs and NAKs travel too slowly across the channel"
+  ],
+  "exp": "Slide 55: rdt2.0 has a fatal flaw: if the ACK/NAK is corrupted the sender doesn’t know what happened and can’t just retransmit (possible duplicate).",
+  "slide": 55,
+  "ans": 1,
+  "opts": [
+   "Safe: a corrupted ACK or NAK is always detected and silently ignored by the sender",
+   "Risky: a corrupted ACK/NAK leaves the sender unsure, so a retransmission may duplicate data",
+   "Safe: the receiver can repair a corrupted ACK by itself before it is sent",
+   "Risky only because ACKs and NAKs travel too slowly across the channel"
+  ],
+  "n": 79,
+  "letter": "B"
+ },
+ {
+  "idx": 79,
+  "lv": 5,
+  "text": "A designer argues that a stop-and-wait protocol needs many sequence numbers to be safe. Judge this view.",
+  "c": "Not needed: two sequence numbers (0 and 1) suffice",
+  "w": [
+   "Correct: the sequence-number range must equal the number of packets",
+   "Correct: the range must equal the window size that is used",
+   "Not needed: because stop-and-wait uses no sequence numbers at all"
+  ],
+  "exp": "Slide 58: two seq. #s (0,1) will suffice.",
+  "slide": 58,
+  "ans": 2,
+  "opts": [
+   "Correct: the sequence-number range must equal the number of packets",
+   "Correct: the range must equal the window size that is used",
+   "Not needed: two sequence numbers (0 and 1) suffice",
+   "Not needed: because stop-and-wait uses no sequence numbers at all"
+  ],
+  "n": 80,
+  "letter": "C"
+ },
+ {
+  "idx": 80,
+  "lv": 5,
+  "text": "A student says checksums, sequence numbers, ACKs and retransmissions alone are enough once packets can be lost. Judge this.",
+  "c": "Not enough: they help, but a timeout timer is also needed",
+  "w": [
+   "Enough: loss cannot occur at all once ACKs have been added",
+   "Enough: sequence numbers alone are able to prevent any packet loss",
+   "Not enough: because retransmissions are forbidden in such protocols"
+  ],
+  "exp": "Slide 61: checksum, sequence #s, ACKs and retransmissions will be of help … but not quite enough; slide 62 adds the timeout.",
+  "slide": 61,
+  "ans": 3,
+  "opts": [
+   "Enough: loss cannot occur at all once ACKs have been added",
+   "Enough: sequence numbers alone are able to prevent any packet loss",
+   "Not enough: because retransmissions are forbidden in such protocols",
+   "Not enough: they help, but a timeout timer is also needed"
+  ],
+  "n": 81,
+  "letter": "D"
+ },
+ {
+  "idx": 81,
+  "lv": 5,
+  "text": "An engineer sets rdt3.0’s timer very short. Which consequence is supported by the slides?",
+  "c": "Premature timeouts cause duplicates that sequence numbers handle, but waste capacity",
+  "w": [
+   "Packets are lost permanently because duplicates break the protocol’s state",
+   "The sender can no longer detect corrupted ACKs after a timeout occurs",
+   "The receiver stops sending ACKs whenever it sees a repeated packet"
+  ],
+  "exp": "Slides 62 and 66 (and 86): a delayed ACK causes a retransmission that is a duplicate; sequence numbers handle it; too short a timeout gives unnecessary retransmissions.",
+  "slide": 62,
+  "ans": 3,
+  "opts": [
+   "Packets are lost permanently because duplicates break the protocol’s state",
+   "The sender can no longer detect corrupted ACKs after a timeout occurs",
+   "The receiver stops sending ACKs whenever it sees a repeated packet",
+   "Premature timeouts cause duplicates that sequence numbers handle, but waste capacity"
+  ],
+  "n": 82,
+  "letter": "D"
+ },
+ {
+  "idx": 82,
+  "lv": 5,
+  "text": "A company plans to use stop-and-wait over a 1 Gbps link with RTT = 30 ms. Evaluate the plan.",
+  "c": "Poor: utilization is about 0.00027, so the protocol limits the channel",
+  "w": [
+   "Good: stop-and-wait uses most of the link’s capacity on such a long path",
+   "Good: it reaches the highest utilization of all the rdt versions shown",
+   "Poor: because stop-and-wait can never detect that a packet was lost"
+  ],
+  "exp": "Slide 69: “rdt 3.0 protocol performance stinks! Protocol limits performance of underlying infrastructure (channel)” with U ≈ 0.00027.",
+  "slide": 69,
+  "ans": 2,
+  "opts": [
+   "Good: stop-and-wait uses most of the link’s capacity on such a long path",
+   "Good: it reaches the highest utilization of all the rdt versions shown",
+   "Poor: utilization is about 0.00027, so the protocol limits the channel",
+   "Poor: because stop-and-wait can never detect that a packet was lost"
+  ],
+  "n": 83,
+  "letter": "C"
+ },
+ {
+  "idx": 83,
+  "lv": 5,
+  "text": "A team proposes pipelining 3 packets instead of stop-and-wait. Which judgment is best supported?",
+  "c": "Utilization rises 3×, but sequence numbers need a larger range and buffering",
+  "w": [
+   "Utilization stays the same, and no buffering is needed at either end",
+   "Utilization falls, because more packets are in flight at the same time",
+   "Only the receiver changes, and sequence numbers stay at just 0 and 1"
+  ],
+  "exp": "Slides 70–71: pipelining increases utilization (3 packets: ×3); the range of sequence numbers must be increased, with buffering at sender and/or receiver.",
+  "slide": 70,
+  "ans": 2,
+  "opts": [
+   "Utilization stays the same, and no buffering is needed at either end",
+   "Utilization falls, because more packets are in flight at the same time",
+   "Utilization rises 3×, but sequence numbers need a larger range and buffering",
+   "Only the receiver changes, and sequence numbers stay at just 0 and 1"
+  ],
+  "n": 84,
+  "letter": "C"
+ },
+ {
+  "idx": 84,
+  "lv": 5,
+  "text": "Judge Go-Back-N’s choice to let the receiver discard out-of-order packets.",
+  "c": "It keeps the receiver simple, but the sender must resend the discarded packets",
+  "w": [
+   "It lets the receiver deliver packets out of order with no penalty at all",
+   "It removes the need for ACKs, since the receiver never sees gaps",
+   "It makes the sender’s window unnecessary, since only one packet is ever sent"
+  ],
+  "exp": "Slides 73 and 149: the GBN receiver needs only to remember expectedseqnum/rcv_base; discarded out-of-order packets mean no receiver buffering, and the sender resends them after a timeout.",
+  "slide": 73,
+  "ans": 0,
+  "opts": [
+   "It keeps the receiver simple, but the sender must resend the discarded packets",
+   "It lets the receiver deliver packets out of order with no penalty at all",
+   "It removes the need for ACKs, since the receiver never sees gaps",
+   "It makes the sender’s window unnecessary, since only one packet is ever sent"
+  ],
+  "n": 85,
+  "letter": "A"
+ },
+ {
+  "idx": 85,
+  "lv": 5,
+  "text": "A designer uses sequence numbers 0–3 and a window of size 3 in Selective Repeat. Judge this design using the dilemma slide.",
+  "c": "Flawed: the receiver cannot tell a retransmitted pkt0 from a new pkt0",
+  "w": [
+   "Sound: any window up to the whole sequence-number range is safe to use",
+   "Sound: Selective Repeat never reuses a sequence number within one transfer",
+   "Flawed: because a receiver’s window must always be smaller than one packet"
+  ],
+  "exp": "Slides 79–80: with seq #s 0–3 and window size 3, scenario (b) shows the receiver accepting a retransmitted packet as new — “something’s (very) wrong!”",
+  "slide": 79,
+  "ans": 1,
+  "opts": [
+   "Sound: any window up to the whole sequence-number range is safe to use",
+   "Flawed: the receiver cannot tell a retransmitted pkt0 from a new pkt0",
+   "Sound: Selective Repeat never reuses a sequence number within one transfer",
+   "Flawed: because a receiver’s window must always be smaller than one packet"
+  ],
+  "n": 86,
+  "letter": "B"
+ },
+ {
+  "idx": 86,
+  "lv": 5,
+  "text": "A student claims that TCP preserves message boundaries between application writes. Judge the claim.",
+  "c": "Incorrect: TCP gives a reliable in-order byte stream with no message boundaries",
+  "w": [
+   "Correct: TCP numbers whole messages and always keeps their boundaries",
+   "Correct: each application write becomes exactly one segment on the wire",
+   "Incorrect: TCP is unordered, so it has no boundaries to keep"
+  ],
+  "exp": "Slide 82: reliable, in-order byte stream: no “message boundaries”; slide 83: sequence numbers count bytes, not segments.",
+  "slide": 82,
+  "ans": 3,
+  "opts": [
+   "Correct: TCP numbers whole messages and always keeps their boundaries",
+   "Correct: each application write becomes exactly one segment on the wire",
+   "Incorrect: TCP is unordered, so it has no boundaries to keep",
+   "Incorrect: TCP gives a reliable in-order byte stream with no message boundaries"
+  ],
+  "n": 87,
+  "letter": "D"
+ },
+ {
+  "idx": 87,
+  "lv": 5,
+  "text": "An engineer sets TCP’s timeout equal to EstimatedRTT with no safety margin. Judge this setting.",
+  "c": "Poor: samples vary, so timeouts would be premature; TCP adds 4 × DevRTT",
+  "w": [
+   "Good: it is the shortest possible value that can still detect a loss",
+   "Good: DevRTT is never needed for any path, however much RTT varies",
+   "Poor: because EstimatedRTT is always smaller than every single sample"
+  ],
+  "exp": "Slides 86 and 88: the timeout must be longer than RTT but RTT varies; TimeoutInterval = EstimatedRTT + 4 × DevRTT, with a larger margin when variation is large.",
+  "slide": 86,
+  "ans": 0,
+  "opts": [
+   "Poor: samples vary, so timeouts would be premature; TCP adds 4 × DevRTT",
+   "Good: it is the shortest possible value that can still detect a loss",
+   "Good: DevRTT is never needed for any path, however much RTT varies",
+   "Poor: because EstimatedRTT is always smaller than every single sample"
+  ],
+  "n": 88,
+  "letter": "A"
+ },
+ {
+  "idx": 88,
+  "lv": 5,
+  "text": "A designer wants a larger safety margin when RTT samples vary a lot. Which approach does TCP take?",
+  "c": "Adding 4 × DevRTT, where DevRTT tracks SampleRTT’s deviation",
+  "w": [
+   "Subtracting DevRTT from EstimatedRTT to get a tighter timeout value",
+   "Setting the timeout to the smallest SampleRTT that has been seen so far",
+   "Using one fixed timeout of 500 ms for every connection on every path"
+  ],
+  "exp": "Slide 88: large variation in EstimatedRTT: want a larger safety margin; TimeoutInterval = EstimatedRTT + 4 × DevRTT.",
+  "slide": 88,
+  "ans": 3,
+  "opts": [
+   "Subtracting DevRTT from EstimatedRTT to get a tighter timeout value",
+   "Setting the timeout to the smallest SampleRTT that has been seen so far",
+   "Using one fixed timeout of 500 ms for every connection on every path",
+   "Adding 4 × DevRTT, where DevRTT tracks SampleRTT’s deviation"
+  ],
+  "n": 89,
+  "letter": "D"
+ },
+ {
+  "idx": 89,
+  "lv": 5,
+  "text": "A sender keeps waiting for a timeout after receiving the original ACK plus three duplicate ACKs for the same data. Evaluate this behavior.",
+  "c": "Wasteful: fast retransmit would resend the oldest unACKed segment at once",
+  "w": [
+   "Correct: only a timeout can ever reveal that a segment has been lost",
+   "Correct: duplicate ACKs should always be ignored by the sending side",
+   "Wasteful: because the sender should resend every unACKed segment at once"
+  ],
+  "exp": "Slide 93: upon three duplicate ACKs, resend the unACKed segment with the smallest seq #; likely lost, so don’t wait for timeout.",
+  "slide": 93,
+  "ans": 1,
+  "opts": [
+   "Correct: only a timeout can ever reveal that a segment has been lost",
+   "Wasteful: fast retransmit would resend the oldest unACKed segment at once",
+   "Correct: duplicate ACKs should always be ignored by the sending side",
+   "Wasteful: because the sender should resend every unACKed segment at once"
+  ],
+  "n": 90,
+  "letter": "B"
+ },
+ {
+  "idx": 91,
+  "lv": 5,
+  "text": "Judge the claim that a two-way handshake always works to establish a connection.",
+  "c": "Incorrect: delays, retransmissions and reordering can leave half-open connections",
+  "w": [
+   "Correct: two messages are always enough for both sides to agree on state",
+   "Correct: no problem arises even when some of the messages get lost",
+   "Incorrect: because a two-way handshake in fact needs exactly three messages"
+  ],
+  "exp": "Slides 102–105: variable delays, retransmitted messages and reordering; the scenarios show a half-open connection and duplicate data accepted.",
+  "slide": 102,
+  "ans": 2,
+  "opts": [
+   "Correct: two messages are always enough for both sides to agree on state",
+   "Correct: no problem arises even when some of the messages get lost",
+   "Incorrect: delays, retransmissions and reordering can leave half-open connections",
+   "Incorrect: because a two-way handshake in fact needs exactly three messages"
+  ],
+  "n": 91,
+  "letter": "C"
+ },
+ {
+  "idx": 92,
+  "lv": 5,
+  "text": "A student claims that the client’s final ACK in TCP’s 3-way handshake is unnecessary. Judge this claim.",
+  "c": "Not supported: ACK(y) tells the server the client is live and may carry data",
+  "w": [
+   "Supported: the server is already sure the client is live after the SYN",
+   "Supported: the final ACK only ever acknowledges data from the server",
+   "Not supported: because that ACK must carry the server’s port number"
+  ],
+  "exp": "Slide 106: received ACK(y) indicates the client is live; the client’s ACK for the SYNACK may contain client-to-server data.",
+  "slide": 106,
+  "ans": 2,
+  "opts": [
+   "Supported: the server is already sure the client is live after the SYN",
+   "Supported: the final ACK only ever acknowledges data from the server",
+   "Not supported: ACK(y) tells the server the client is live and may carry data",
+   "Not supported: because that ACK must carry the server’s port number"
+  ],
+  "n": 92,
+  "letter": "C"
+ },
+ {
+  "idx": 93,
+  "lv": 5,
+  "text": "A manager proposes enlarging the receiver’s buffer to fix network congestion. Judge this proposal.",
+  "c": "Misdirected: flow control covers one receiver; congestion involves router queues",
+  "w": [
+   "Correct: a larger receiver buffer removes the queueing inside routers",
+   "Correct: congestion control and flow control are really the same problem",
+   "Misdirected: because receiver buffers can never be changed in any way"
+  ],
+  "exp": "Slide 110: congestion control: too many senders, sending too fast; flow control: one sender too fast for one receiver.",
+  "slide": 110,
+  "ans": 3,
+  "opts": [
+   "Correct: a larger receiver buffer removes the queueing inside routers",
+   "Correct: congestion control and flow control are really the same problem",
+   "Misdirected: because receiver buffers can never be changed in any way",
+   "Misdirected: flow control covers one receiver; congestion involves router queues"
+  ],
+  "n": 93,
+  "letter": "D"
+ },
+ {
+  "idx": 94,
+  "lv": 5,
+  "text": "Evaluate the claim that a flow can raise its throughput above the link capacity by sending faster.",
+  "c": "Incorrect: throughput can never exceed capacity, and delay grows near capacity",
+  "w": [
+   "Correct: sending faster always raises throughput without any limit",
+   "Correct: extra packets are simply carried in parallel on the same link",
+   "Incorrect: because throughput is always zero once a link is in use"
+  ],
+  "exp": "Slide 120: throughput can never exceed capacity; delay increases as capacity is approached; loss and un-needed duplicates decrease effective throughput.",
+  "slide": 120,
+  "ans": 0,
+  "opts": [
+   "Incorrect: throughput can never exceed capacity, and delay grows near capacity",
+   "Correct: sending faster always raises throughput without any limit",
+   "Correct: extra packets are simply carried in parallel on the same link",
+   "Incorrect: because throughput is always zero once a link is in use"
+  ],
+  "n": 94,
+  "letter": "A"
+ },
+ {
+  "idx": 95,
+  "lv": 5,
+  "text": "Why does the slide consider AIMD a good choice despite its sawtooth behavior?",
+  "c": "It is distributed and asynchronous, and shown to optimize flow rates network-wide",
+  "w": [
+   "It never causes a packet loss at any router along any path",
+   "It keeps every connection at exactly the same window size at all times",
+   "It needs explicit rate feedback from every router along the path"
+  ],
+  "exp": "Slide 125: AIMD — a distributed, asynchronous algorithm — has been shown to optimize congested flow rates network wide and have desirable stability properties.",
+  "slide": 125,
+  "ans": 2,
+  "opts": [
+   "It never causes a packet loss at any router along any path",
+   "It keeps every connection at exactly the same window size at all times",
+   "It is distributed and asynchronous, and shown to optimize flow rates network-wide",
+   "It needs explicit rate feedback from every router along the path"
+  ],
+  "n": 95,
+  "letter": "C"
+ },
+ {
+  "idx": 96,
+  "lv": 5,
+  "text": "A critic says TCP CUBIC is a niche protocol. Which evidence from the slides refutes this?",
+  "c": "It is the default in Linux and popular with Web servers",
+  "w": [
+   "It is used only on Google’s own internal backbone network",
+   "It has replaced UDP in every one of the modern applications",
+   "It is used only inside data center networks and nowhere else"
+  ],
+  "exp": "Slide 131: TCP CUBIC is the default in Linux, the most popular TCP for popular Web servers (BBR, a delay-based TCP, is deployed on Google’s internal backbone, slide 135).",
+  "slide": 131,
+  "ans": 2,
+  "opts": [
+   "It is used only on Google’s own internal backbone network",
+   "It has replaced UDP in every one of the modern applications",
+   "It is the default in Linux and popular with Web servers",
+   "It is used only inside data center networks and nowhere else"
+  ],
+  "n": 96,
+  "letter": "C"
+ },
+ {
+  "idx": 90,
+  "lv": 5,
+  "text": "A designer wants a TCP flow to avoid filling the bottleneck queue. Which approach in the slides supports this goal?",
+  "c": "Delay-based control: keep the rate just high enough to keep the bottleneck busy",
+  "w": [
+   "Increase the rate until loss occurs, then halve it, as classic TCP does",
+   "Open many parallel connections so as to claim a bigger share of capacity",
+   "Disable congestion control and send as fast as the sender possibly can"
+  ],
+  "exp": "Slides 132–134: the goal is to keep the end-end path just full but not fuller; delay-based approaches use RTTmin and measured throughput (cwnd/RTTmin) to do this.",
+  "slide": 132,
+  "ans": 0,
+  "opts": [
+   "Delay-based control: keep the rate just high enough to keep the bottleneck busy",
+   "Increase the rate until loss occurs, then halve it, as classic TCP does",
+   "Open many parallel connections so as to claim a bigger share of capacity",
+   "Disable congestion control and send as fast as the sender possibly can"
+  ],
+  "n": 97,
+  "letter": "A"
+ },
+ {
+  "idx": 97,
+  "lv": 5,
+  "text": "Which criticism of loss-based TCP (classic, CUBIC) is supported by the bottleneck-link slides?",
+  "c": "It keeps a queue at the bottleneck that is rarely empty and sometimes overflows",
+  "w": [
+   "It never manages to fill the bottleneck link, even when it is idle",
+   "It reduces its RTT as its sending rate rises over the connection",
+   "It requires every router to mark packets before it can send at all"
+  ],
+  "exp": "Slides 132–133: TCP increases the sending rate until loss occurs at the bottleneck link; the packet queue is almost never empty and sometimes overflows; goal: keep the pipe just full, but not fuller.",
+  "slide": 132,
+  "ans": 3,
+  "opts": [
+   "It never manages to fill the bottleneck link, even when it is idle",
+   "It reduces its RTT as its sending rate rises over the connection",
+   "It requires every router to mark packets before it can send at all",
+   "It keeps a queue at the bottleneck that is rarely empty and sometimes overflows"
+  ],
+  "n": 98,
+  "letter": "D"
+ },
+ {
+  "idx": 98,
+  "lv": 5,
+  "text": "A student concludes that TCP is always fair to competing flows. Judge this conclusion.",
+  "c": "Overstated: TCP is fair only under idealized assumptions; UDP or parallel flows take more",
+  "w": [
+   "Correct: TCP is fair under every condition the slides describe",
+   "Correct: the Internet polices fairness strictly between all competing flows",
+   "Overstated: because TCP is in fact never fair to any competing flow"
+  ],
+  "exp": "Slides 138–139: yes under idealized assumptions (same RTT, fixed number of sessions in congestion avoidance); there is no “Internet police”; parallel connections get a larger share.",
+  "slide": 138,
+  "ans": 1,
+  "opts": [
+   "Correct: TCP is fair under every condition the slides describe",
+   "Overstated: TCP is fair only under idealized assumptions; UDP or parallel flows take more",
+   "Correct: the Internet polices fairness strictly between all competing flows",
+   "Overstated: because TCP is in fact never fair to any competing flow"
+  ],
+  "n": 99,
+  "letter": "B"
+ },
+ {
+  "idx": 99,
+  "lv": 5,
+  "text": "A team claims QUIC offers no benefit over HTTP/2 over TCP. Judge this claim.",
+  "c": "Incorrect: QUIC uses one handshake and streams that avoid HOL blocking",
+  "w": [
+   "Correct: both QUIC and TCP with TLS need exactly two serial handshakes",
+   "Correct: QUIC runs in the network layer and so cannot gain anything",
+   "Incorrect: because QUIC is just a replacement for UDP in the kernel"
+  ],
+  "exp": "Slides 142–145: QUIC runs over UDP in the application layer; one handshake instead of two serial ones (TCP + TLS); multiple streams multiplexed without HOL blocking.",
+  "slide": 142,
+  "ans": 3,
+  "opts": [
+   "Correct: both QUIC and TCP with TLS need exactly two serial handshakes",
+   "Correct: QUIC runs in the network layer and so cannot gain anything",
+   "Incorrect: because QUIC is just a replacement for UDP in the kernel",
+   "Incorrect: QUIC uses one handshake and streams that avoid HOL blocking"
+  ],
+  "n": 100,
+  "letter": "D"
+ }
+]
